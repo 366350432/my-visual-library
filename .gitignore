@@ -1,5 +1,5 @@
 _vendor/
-assets/*/raw/
+images/*/raw/
 __pycache__/
 *.py[cod]
 *.tmp

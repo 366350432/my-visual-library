@@ -8,7 +8,7 @@
 
 这是一个**从零新建**的个人库：把 `yang0/handraw-style`（小林漫画那套）和 awesome 开源仓库的内容拉进来，重新编号、重新分类，再接上你自己的模式 A / B+C 工作流，揉成一套能真正出图的库。
 
-不是原库的副本，也不是在旧骨架上打补丁。上游原始文件在 `_vendor/`（本地只读，已 gitignore）；筛出来的提示词原文放进 `prompts/`（随仓库走），参考图按你的编号放进 `assets/`（随仓库走）。
+不是原库的副本，也不是在旧骨架上打补丁。上游原始文件在 `_vendor/`（本地只读，已 gitignore）；筛出来的提示词原文放进 `prompts/`（随仓库走），参考图按你的编号放进 `images/`（随仓库走）。
 
 ## 核心解决的问题
 
@@ -26,13 +26,13 @@
 
 | 松弛钢笔速写 `V-373` | 彩色蜡笔 `V-374` | 克莱因蓝海报 `V-375` | 胶片人像 `V-376` |
 | :---: | :---: | :---: | :---: |
-| <img src="assets/V-373.png" width="180" alt="V-373"> | <img src="assets/V-374.png" width="180" alt="V-374"> | <img src="assets/V-375.png" width="180" alt="V-375"> | <img src="assets/V-376.png" width="180" alt="V-376"> |
+| <img src="images/V-373.png" width="180" alt="V-373"> | <img src="images/V-374.png" width="180" alt="V-374"> | <img src="images/V-375.png" width="180" alt="V-375"> | <img src="images/V-376.png" width="180" alt="V-376"> |
 
 | 风格 `FG-001` Gemma Correll | 模板 `YM-018` Pastel Jellyfish Poster |
 | :---: | :---: |
-| <img src="assets/styles/FG-001.webp" width="220" alt="FG-001"> | <img src="assets/templates/YM-018.jpg" width="220" alt="YM-018"> |
+| <img src="images/styles/FG-001.webp" width="220" alt="FG-001"> | <img src="images/templates/YM-018.jpg" width="220" alt="YM-018"> |
 
-以上图片都在仓库 `assets/` 目录里，GitHub 上可直接点开。全部 693 张按编号存放，路径规则见 [`MANIFEST.md`](MANIFEST.md)。
+以上图片都在仓库 `images/` 目录里，GitHub 上可直接点开。全部 693 张按编号存放，路径规则见 [`MANIFEST.md`](MANIFEST.md)。
 
 ## 两层结构
 
@@ -54,7 +54,7 @@
 帮我安装这个 Skill：https://github.com/366350432/my-visual-library
 ```
 
-安装后**根目录必须保持完整**：`assets/`、`prompts/`、`catalog/` 要和 `SKILL.md` 待在一起，不要只拷贝单个 Markdown 文件。
+安装后**根目录必须保持完整**：`images/`、`prompts/`、`catalog/` 要和 `SKILL.md` 待在一起，不要只拷贝单个 Markdown 文件。
 
 ## 怎么用
 
@@ -85,16 +85,16 @@ V-185，主题：一只猫在窗台晒太阳
 
 先说明一件事：**GitHub 网页不会执行 `gallery/*.html`**。你点开只会看到 HTML 源码，图片也不会渲染——这不是图没上传，是 GitHub 的 blob 页面本来就不跑网页。
 
-仓库里实际有 **693 张图**，都在 `assets/`，在 GitHub 上直接点文件就能看。要看完整画廊，三种方式：
+仓库里实际有 **693 张图**，都在 `images/`，在 GitHub 上直接点文件就能看。要看完整画廊，三种方式：
 
 1. **克隆到本地，双击** `gallery/index.html` 或 `gallery/upstream/index.html`，不需要起服务。
 2. **开启 GitHub Pages**：仓库 `Settings → Pages → Source: Deploy from a branch → main / (root) → Save`。根目录的 `index.html` 会自动跳到检索页，之后访问 `https://366350432.github.io/my-visual-library/` 即可在线看。
-3. 直接在 GitHub 上浏览 `assets/` 目录，按编号找图。
+3. 直接在 GitHub 上浏览 `images/` 目录，按编号找图。
 
 两个画廊的分工：
 
 - `gallery/index.html`：本库融合检索页，按 A～I 类目切换、搜编号/名称/提示词/上游原编号。
-- `gallery/upstream/index.html`：上游小林原版画廊，6 页——风格总览、版式、色彩、资产、教程、角色。图片路径已改指本库 `assets/`，587 处引用全部校验存在；缩略图内嵌 base64，离线可刷。
+- `gallery/upstream/index.html`：上游小林原版画廊，6 页——风格总览、版式、色彩、资产、教程、角色。图片路径已改指本库 `images/`，587 处引用全部校验存在；缩略图内嵌 base64，离线可刷。
 
 四库图鉴入口在 [`INDEX.md`](INDEX.md)。
 
@@ -119,7 +119,7 @@ my-visual-library/
 │  └─ entries.json + {styles,layouts,colors,templates}.json
 ├─ scripts/
 │  ├─ build.py / build_catalog.py
-├─ assets/                       # 582 张按新编号命名的参考图
+├─ images/                       # 582 张按新编号命名的参考图
 │  ├─ styles/ layouts/ brand/ templates/
 │  └─ grids/ extra/
 ├─ prompts/                      # 上游提示词原文，随仓库走
@@ -132,7 +132,7 @@ my-visual-library/
 
 1. 判断归档到哪层：四库走 `catalog/{styles,layouts,colors,templates}.csv`，检索层走 `catalog/entries.csv`；
 2. 新编号取该类最大值 +1：`BS-152`、`FG-377`、`PP-041`、`YM-021`、`V-589`；已发布编号不复用；
-3. 参考图放进 `assets/` 对应子目录，文件名用编号，如 `assets/styles/FG-377.webp`；
+3. 参考图放进 `images/` 对应子目录，文件名用编号，如 `images/styles/FG-377.webp`；
 4. 两个脚本都跑一遍：`python scripts/build.py` 和 `python scripts/build_catalog.py`，加 `--check` 可只校验；
 5. 确认无误后提交 Git。
 

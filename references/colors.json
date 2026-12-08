@@ -12,7 +12,7 @@
       "prompt_cn": "主题色：克莱因蓝（克莱因蓝）。",
       "prompt_en": "Monochrome theme color: 克莱因蓝.",
       "usage": "纯粹之蓝 通向无限",
-      "reference_image": "assets/brand/PP-001.webp",
+      "reference_image": "images/brand/PP-001.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-01"
@@ -27,7 +27,7 @@
       "prompt_cn": "主题色：马若雷勒蓝（马若雷勒蓝）。",
       "prompt_en": "Monochrome theme color: 马若雷勒蓝.",
       "usage": "热带的阳光 也偏爱这抹蓝",
-      "reference_image": "assets/brand/PP-002.webp",
+      "reference_image": "images/brand/PP-002.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-02"
@@ -42,7 +42,7 @@
       "prompt_cn": "主题色：普鲁士蓝（普鲁士蓝）。",
       "prompt_en": "Monochrome theme color: 普鲁士蓝.",
       "usage": "理性的深邃 沉淀思想",
-      "reference_image": "assets/brand/PP-003.webp",
+      "reference_image": "images/brand/PP-003.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-03"
@@ -57,7 +57,7 @@
       "prompt_cn": "主题色：钴蓝（钴蓝）。",
       "prompt_en": "Monochrome theme color: 钴蓝.",
       "usage": "清晰而充满生命力 日常亦可动人",
-      "reference_image": "assets/brand/PP-004.webp",
+      "reference_image": "images/brand/PP-004.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-04"
@@ -72,7 +72,7 @@
       "prompt_cn": "主题色：群青（群青）。",
       "prompt_en": "Monochrome theme color: 群青.",
       "usage": "跨越时光的蓝 诗意而永恒",
-      "reference_image": "assets/brand/PP-005.webp",
+      "reference_image": "images/brand/PP-005.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-05"
@@ -87,7 +87,7 @@
       "prompt_cn": "主题色：孔雀蓝（孔雀蓝）。",
       "prompt_en": "Monochrome theme color: 孔雀蓝.",
       "usage": "优雅而神秘 生而独特",
-      "reference_image": "assets/brand/PP-006.webp",
+      "reference_image": "images/brand/PP-006.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-06"
@@ -102,7 +102,7 @@
       "prompt_cn": "主题色：蒂芙尼蓝（蒂芙尼蓝）。",
       "prompt_en": "Monochrome theme color: 蒂芙尼蓝.",
       "usage": "把美好封存 让日常闪闪发光",
-      "reference_image": "assets/brand/PP-007.webp",
+      "reference_image": "images/brand/PP-007.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-07"
@@ -117,7 +117,7 @@
       "prompt_cn": "主题色：湖蓝（湖蓝）。",
       "prompt_en": "Monochrome theme color: 湖蓝.",
       "usage": "盛夏的光影 让心也变得轻盈",
-      "reference_image": "assets/brand/PP-008.webp",
+      "reference_image": "images/brand/PP-008.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-08"
@@ -132,7 +132,7 @@
       "prompt_cn": "主题色：薄荷绿（薄荷绿）。",
       "prompt_en": "Monochrome theme color: 薄荷绿.",
       "usage": "清新的气息 让生活更干净",
-      "reference_image": "assets/brand/PP-009.webp",
+      "reference_image": "images/brand/PP-009.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-09"
@@ -147,7 +147,7 @@
       "prompt_cn": "主题色：鼠尾草绿（鼠尾草绿）。",
       "prompt_en": "Monochrome theme color: 鼠尾草绿.",
       "usage": "柔和的力量 让生活回归本真",
-      "reference_image": "assets/brand/PP-010.webp",
+      "reference_image": "images/brand/PP-010.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-10"
@@ -162,7 +162,7 @@
       "prompt_cn": "主题色：祖母绿（祖母绿）。",
       "prompt_en": "Monochrome theme color: 祖母绿.",
       "usage": "深邃而珍贵 映照出更好的自己",
-      "reference_image": "assets/brand/PP-011.webp",
+      "reference_image": "images/brand/PP-011.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-11"
@@ -177,7 +177,7 @@
       "prompt_cn": "主题色：橄榄绿（橄榄绿）。",
       "prompt_en": "Monochrome theme color: 橄榄绿.",
       "usage": "来自地中海的风 让生活更从容",
-      "reference_image": "assets/brand/PP-012.webp",
+      "reference_image": "images/brand/PP-012.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-12"
@@ -192,7 +192,7 @@
       "prompt_cn": "主题色：维罗纳绿（维罗纳绿）。",
       "prompt_en": "Monochrome theme color: 维罗纳绿.",
       "usage": "古典的优雅 穿越时光而来",
-      "reference_image": "assets/brand/PP-013.webp",
+      "reference_image": "images/brand/PP-013.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-13"
@@ -207,7 +207,7 @@
       "prompt_cn": "主题色：森林绿（森林绿）。",
       "prompt_en": "Monochrome theme color: 森林绿.",
       "usage": "林间的宁静 让心灵回归自然",
-      "reference_image": "assets/brand/PP-014.webp",
+      "reference_image": "images/brand/PP-014.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-14"
@@ -222,7 +222,7 @@
       "prompt_cn": "主题色：朱砂红（朱砂红）。",
       "prompt_en": "Monochrome theme color: 朱砂红.",
       "usage": "东方的温度 点亮生活的诗意",
-      "reference_image": "assets/brand/PP-015.webp",
+      "reference_image": "images/brand/PP-015.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-15"
@@ -237,7 +237,7 @@
       "prompt_cn": "主题色：中国红（中国红）。",
       "prompt_en": "Monochrome theme color: 中国红.",
       "usage": "喜悦的色彩 连接每一个团圆",
-      "reference_image": "assets/brand/PP-016.webp",
+      "reference_image": "images/brand/PP-016.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-16"
@@ -252,7 +252,7 @@
       "prompt_cn": "主题色：勃艮第红（勃艮第红）。",
       "prompt_en": "Monochrome theme color: 勃艮第红.",
       "usage": "醇厚的时光 沉淀生活的品味",
-      "reference_image": "assets/brand/PP-017.webp",
+      "reference_image": "images/brand/PP-017.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-17"
@@ -267,7 +267,7 @@
       "prompt_cn": "主题色：庞贝红（庞贝红）。",
       "prompt_en": "Monochrome theme color: 庞贝红.",
       "usage": "历史的回响 赋予当下新的力量",
-      "reference_image": "assets/brand/PP-018.webp",
+      "reference_image": "images/brand/PP-018.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-18"
@@ -282,7 +282,7 @@
       "prompt_cn": "主题色：玫瑰红（玫瑰红）。",
       "prompt_en": "Monochrome theme color: 玫瑰红.",
       "usage": "热烈的浪漫 永不凋零",
-      "reference_image": "assets/brand/PP-019.webp",
+      "reference_image": "images/brand/PP-019.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-19"
@@ -297,7 +297,7 @@
       "prompt_cn": "主题色：洋红（洋红）。",
       "prompt_en": "Monochrome theme color: 洋红.",
       "usage": "自信的姿态 走向更大的世界",
-      "reference_image": "assets/brand/PP-020.webp",
+      "reference_image": "images/brand/PP-020.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-20"
@@ -312,7 +312,7 @@
       "prompt_cn": "主题色：珊瑚粉（珊瑚粉）。",
       "prompt_en": "Monochrome theme color: 珊瑚粉.",
       "usage": "海风的温柔 治愈所有疲惫",
-      "reference_image": "assets/brand/PP-021.webp",
+      "reference_image": "images/brand/PP-021.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-21"
@@ -327,7 +327,7 @@
       "prompt_cn": "主题色：灰粉（灰粉）。",
       "prompt_en": "Monochrome theme color: 灰粉.",
       "usage": "温柔的力量 让日常更美好",
-      "reference_image": "assets/brand/PP-022.webp",
+      "reference_image": "images/brand/PP-022.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-22"
@@ -342,7 +342,7 @@
       "prompt_cn": "主题色：薰衣草紫（薰衣草紫）。",
       "prompt_en": "Monochrome theme color: 薰衣草紫.",
       "usage": "浪漫的宁静 让心灵自由呼吸",
-      "reference_image": "assets/brand/PP-023.webp",
+      "reference_image": "images/brand/PP-023.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-23"
@@ -357,7 +357,7 @@
       "prompt_cn": "主题色：帝王紫（帝王紫）。",
       "prompt_en": "Monochrome theme color: 帝王紫.",
       "usage": "高贵的气度 成就非凡的自己",
-      "reference_image": "assets/brand/PP-024.webp",
+      "reference_image": "images/brand/PP-024.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-24"
@@ -372,7 +372,7 @@
       "prompt_cn": "主题色：爱马仕橙（爱马仕橙）。",
       "prompt_en": "Monochrome theme color: 爱马仕橙.",
       "usage": "优雅的热爱 成就更好的自己",
-      "reference_image": "assets/brand/PP-025.webp",
+      "reference_image": "images/brand/PP-025.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-25"
@@ -387,7 +387,7 @@
       "prompt_cn": "主题色：柿子橙（柿子橙）。",
       "prompt_en": "Monochrome theme color: 柿子橙.",
       "usage": "温暖的时光 总是带来好心情",
-      "reference_image": "assets/brand/PP-026.webp",
+      "reference_image": "images/brand/PP-026.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-26"
@@ -402,7 +402,7 @@
       "prompt_cn": "主题色：那不勒斯黄（那不勒斯黄）。",
       "prompt_en": "Monochrome theme color: 那不勒斯黄.",
       "usage": "柔和的光线 让平凡的日子也变得美好",
-      "reference_image": "assets/brand/PP-027.webp",
+      "reference_image": "images/brand/PP-027.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-27"
@@ -417,7 +417,7 @@
       "prompt_cn": "主题色：芥末黄（芥末黄）。",
       "prompt_en": "Monochrome theme color: 芥末黄.",
       "usage": "复古的格调 让生活更有质感",
-      "reference_image": "assets/brand/PP-028.webp",
+      "reference_image": "images/brand/PP-028.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-28"
@@ -432,7 +432,7 @@
       "prompt_cn": "主题色：赭石（赭石）。",
       "prompt_en": "Monochrome theme color: 赭石.",
       "usage": "大地的沉静 孕育永恒的美",
-      "reference_image": "assets/brand/PP-029.webp",
+      "reference_image": "images/brand/PP-029.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-29"
@@ -447,7 +447,7 @@
       "prompt_cn": "主题色：象牙白（象牙白）。",
       "prompt_en": "Monochrome theme color: 象牙白.",
       "usage": "纯粹而柔软 让心回归宁静",
-      "reference_image": "assets/brand/PP-030.webp",
+      "reference_image": "images/brand/PP-030.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-30"
@@ -462,7 +462,7 @@
       "prompt_cn": "主题色：佩恩灰（佩恩灰）。",
       "prompt_en": "Monochrome theme color: 佩恩灰.",
       "usage": "冷静而深邃 沉淀思绪",
-      "reference_image": "assets/brand/PP-031.webp",
+      "reference_image": "images/brand/PP-031.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-31"
@@ -477,7 +477,7 @@
       "prompt_cn": "主题色：炭黑（炭黑）。",
       "prompt_en": "Monochrome theme color: 炭黑.",
       "usage": "克制而有力 现代而坚定",
-      "reference_image": "assets/brand/PP-032.webp",
+      "reference_image": "images/brand/PP-032.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-32"
@@ -492,7 +492,7 @@
       "prompt_cn": "主题色：暖灰（暖灰）。",
       "prompt_en": "Monochrome theme color: 暖灰.",
       "usage": "温和而耐看 让生活松弛下来",
-      "reference_image": "assets/brand/PP-033.webp",
+      "reference_image": "images/brand/PP-033.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-33"
@@ -507,7 +507,7 @@
       "prompt_cn": "主题色：奶油白（奶油白）。",
       "prompt_en": "Monochrome theme color: 奶油白.",
       "usage": "轻柔而纯净 留下呼吸感",
-      "reference_image": "assets/brand/PP-034.webp",
+      "reference_image": "images/brand/PP-034.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-34"
@@ -522,7 +522,7 @@
       "prompt_cn": "主题色：石板灰（石板灰）。",
       "prompt_en": "Monochrome theme color: 石板灰.",
       "usage": "理性而利落 充满建筑感",
-      "reference_image": "assets/brand/PP-035.webp",
+      "reference_image": "images/brand/PP-035.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-35"
@@ -537,7 +537,7 @@
       "prompt_cn": "主题色：米驼色（米驼色）。",
       "prompt_en": "Monochrome theme color: 米驼色.",
       "usage": "自然而高级 温柔又克制",
-      "reference_image": "assets/brand/PP-036.webp",
+      "reference_image": "images/brand/PP-036.webp",
       "source": "yang0/handraw-style COLORS.md",
       "status": "active",
       "aliases": "C-36"

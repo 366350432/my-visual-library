@@ -30,7 +30,7 @@ Send this to your AI assistant:
 Install this Skill: https://github.com/366350432/my-visual-library
 ```
 
-Keep the repository root intact: `SKILL.md`, `assets/`, `prompts/` and
+Keep the repository root intact: `SKILL.md`, `images/`, `prompts/` and
 `catalog/` must stay together.
 
 ## Usage

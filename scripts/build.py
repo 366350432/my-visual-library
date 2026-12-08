@@ -23,7 +23,7 @@ CATALOG = ROOT / "catalog" / "entries.csv"
 GALLERY = ROOT / "GALLERY.md"
 INDEX = ROOT / "references" / "entries.json"
 BROWSER = ROOT / "gallery" / "index.html"
-ASSETS = ROOT / "assets"
+ASSETS = ROOT / "images"
 
 FIELDS = [
     "id", "fused_category", "category_name", "source_type", "origin_id",
@@ -106,7 +106,7 @@ def reference_for(entry_id: str, row: dict | None = None) -> str:
     for suffix in (".png", ".webp", ".jpg", ".jpeg"):
         path = ASSETS / f"{entry_id}{suffix}"
         if path.is_file():
-            return f"assets/{path.name}"
+            return f"images/{path.name}"
     return ""
 
 

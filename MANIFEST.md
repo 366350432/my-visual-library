@@ -20,15 +20,15 @@
 
 | 目录 | 内容 | 数量 |
 | :--- | :--- | ---: |
-| `assets/styles/` | 风格单图，按 FG 编号命名 | 372 |
-| `assets/grids/` | 四宫格 + 分类拼图 | 66 |
-| `assets/layouts/` | 版式图，按 BS 编号命名 | 150 |
-| `assets/brand/` | 色彩图，按 PP 编号命名 | 36 |
-| `assets/templates/` | 案例图，按 YM 编号命名 | 20 |
-| `assets/extra/` | 角色与影调补充图 | 17 |
-| `assets/V-373.png`～`V-376.png` | 自有风格参考图 | 4 |
+| `images/styles/` | 风格单图，按 FG 编号命名 | 372 |
+| `images/grids/` | 四宫格 + 分类拼图 | 66 |
+| `images/layouts/` | 版式图，按 BS 编号命名 | 150 |
+| `images/brand/` | 色彩图，按 PP 编号命名 | 36 |
+| `images/templates/` | 案例图，按 YM 编号命名 | 20 |
+| `images/extra/` | 角色与影调补充图 | 17 |
+| `images/V-373.png`～`V-376.png` | 自有风格参考图 | 4 |
 
-`assets/*/raw/` 为原始生成图，已 gitignore，不进入仓库。
+`images/*/raw/` 为原始生成图，已 gitignore，不进入仓库。
 
 ## 提示词原文
 
@@ -46,7 +46,7 @@
 | 页面 | 内容 |
 | :--- | :--- |
 | `gallery/index.html` | 本库融合检索页，由 `scripts/build.py` 生成 |
-| `gallery/upstream/index.html` 等 6 页 | 小林原版画廊（风格 / 版式 / 色彩 / 资产 / 教程 / 角色），图片路径已重指向本库 `assets/`，587 处引用校验通过 |
+| `gallery/upstream/index.html` 等 6 页 | 小林原版画廊（风格 / 版式 / 色彩 / 资产 / 教程 / 角色），图片路径已重指向本库 `images/`，587 处引用校验通过 |
 
 ## 校验
 

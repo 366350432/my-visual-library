@@ -13,7 +13,7 @@
     "scenario_family": "",
     "original_id": "FA-001;#001",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-001.webp"
+    "reference_image": "images/styles/FG-001.webp"
   },
   {
     "id": "V-002",
@@ -29,7 +29,7 @@
     "scenario_family": "",
     "original_id": "FA-002;#002",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-002.webp"
+    "reference_image": "images/styles/FG-002.webp"
   },
   {
     "id": "V-003",
@@ -45,7 +45,7 @@
     "scenario_family": "",
     "original_id": "FA-003;#003",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-003.webp"
+    "reference_image": "images/styles/FG-003.webp"
   },
   {
     "id": "V-004",
@@ -61,7 +61,7 @@
     "scenario_family": "",
     "original_id": "FA-004;#004",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-004.webp"
+    "reference_image": "images/styles/FG-004.webp"
   },
   {
     "id": "V-005",
@@ -77,7 +77,7 @@
     "scenario_family": "",
     "original_id": "FA-005;#005",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-005.webp"
+    "reference_image": "images/styles/FG-005.webp"
   },
   {
     "id": "V-006",
@@ -93,7 +93,7 @@
     "scenario_family": "",
     "original_id": "FA-006;#006",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-006.webp"
+    "reference_image": "images/styles/FG-006.webp"
   },
   {
     "id": "V-007",
@@ -109,7 +109,7 @@
     "scenario_family": "",
     "original_id": "FA-007;#007",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-007.webp"
+    "reference_image": "images/styles/FG-007.webp"
   },
   {
     "id": "V-008",
@@ -125,7 +125,7 @@
     "scenario_family": "",
     "original_id": "FA-008;#008",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-008.webp"
+    "reference_image": "images/styles/FG-008.webp"
   },
   {
     "id": "V-009",
@@ -141,7 +141,7 @@
     "scenario_family": "",
     "original_id": "FA-009;#009",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-009.webp"
+    "reference_image": "images/styles/FG-009.webp"
   },
   {
     "id": "V-010",
@@ -157,7 +157,7 @@
     "scenario_family": "",
     "original_id": "FA-010;#010",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-010.webp"
+    "reference_image": "images/styles/FG-010.webp"
   },
   {
     "id": "V-011",
@@ -173,7 +173,7 @@
     "scenario_family": "",
     "original_id": "FA-011;#011",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-011.webp"
+    "reference_image": "images/styles/FG-011.webp"
   },
   {
     "id": "V-012",
@@ -189,7 +189,7 @@
     "scenario_family": "",
     "original_id": "FA-012;#012",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-012.webp"
+    "reference_image": "images/styles/FG-012.webp"
   },
   {
     "id": "V-013",
@@ -205,7 +205,7 @@
     "scenario_family": "",
     "original_id": "FA-013;#013",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-013.webp"
+    "reference_image": "images/styles/FG-013.webp"
   },
   {
     "id": "V-014",
@@ -221,7 +221,7 @@
     "scenario_family": "",
     "original_id": "FA-014;#014",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-014.webp"
+    "reference_image": "images/styles/FG-014.webp"
   },
   {
     "id": "V-015",
@@ -237,7 +237,7 @@
     "scenario_family": "",
     "original_id": "FA-015;#015",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-015.webp"
+    "reference_image": "images/styles/FG-015.webp"
   },
   {
     "id": "V-016",
@@ -253,7 +253,7 @@
     "scenario_family": "",
     "original_id": "FA-016;#016",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-016.webp"
+    "reference_image": "images/styles/FG-016.webp"
   },
   {
     "id": "V-017",
@@ -269,7 +269,7 @@
     "scenario_family": "",
     "original_id": "FA-017;#017",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-017.webp"
+    "reference_image": "images/styles/FG-017.webp"
   },
   {
     "id": "V-018",
@@ -285,7 +285,7 @@
     "scenario_family": "",
     "original_id": "FA-018;#018",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-018.webp"
+    "reference_image": "images/styles/FG-018.webp"
   },
   {
     "id": "V-019",
@@ -301,7 +301,7 @@
     "scenario_family": "",
     "original_id": "FA-019;#019",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-019.webp"
+    "reference_image": "images/styles/FG-019.webp"
   },
   {
     "id": "V-020",
@@ -317,7 +317,7 @@
     "scenario_family": "",
     "original_id": "FA-020;#020",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-020.webp"
+    "reference_image": "images/styles/FG-020.webp"
   },
   {
     "id": "V-021",
@@ -333,7 +333,7 @@
     "scenario_family": "",
     "original_id": "FA-021;#021",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-021.webp"
+    "reference_image": "images/styles/FG-021.webp"
   },
   {
     "id": "V-022",
@@ -349,7 +349,7 @@
     "scenario_family": "",
     "original_id": "FA-022;#022",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-022.webp"
+    "reference_image": "images/styles/FG-022.webp"
   },
   {
     "id": "V-023",
@@ -365,7 +365,7 @@
     "scenario_family": "",
     "original_id": "FA-023;#023",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-023.webp"
+    "reference_image": "images/styles/FG-023.webp"
   },
   {
     "id": "V-024",
@@ -381,7 +381,7 @@
     "scenario_family": "",
     "original_id": "FA-024;#024",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-024.webp"
+    "reference_image": "images/styles/FG-024.webp"
   },
   {
     "id": "V-025",
@@ -397,7 +397,7 @@
     "scenario_family": "",
     "original_id": "FA-025;#025",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-025.webp"
+    "reference_image": "images/styles/FG-025.webp"
   },
   {
     "id": "V-026",
@@ -413,7 +413,7 @@
     "scenario_family": "",
     "original_id": "FA-026;#026",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-026.webp"
+    "reference_image": "images/styles/FG-026.webp"
   },
   {
     "id": "V-027",
@@ -429,7 +429,7 @@
     "scenario_family": "",
     "original_id": "FA-027;#027",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-027.webp"
+    "reference_image": "images/styles/FG-027.webp"
   },
   {
     "id": "V-028",
@@ -445,7 +445,7 @@
     "scenario_family": "",
     "original_id": "FA-028;#028",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-028.webp"
+    "reference_image": "images/styles/FG-028.webp"
   },
   {
     "id": "V-029",
@@ -461,7 +461,7 @@
     "scenario_family": "",
     "original_id": "FA-029;#029",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-029.webp"
+    "reference_image": "images/styles/FG-029.webp"
   },
   {
     "id": "V-030",
@@ -477,7 +477,7 @@
     "scenario_family": "",
     "original_id": "FA-030;#030",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-030.webp"
+    "reference_image": "images/styles/FG-030.webp"
   },
   {
     "id": "V-031",
@@ -493,7 +493,7 @@
     "scenario_family": "",
     "original_id": "FA-031;#031",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-031.webp"
+    "reference_image": "images/styles/FG-031.webp"
   },
   {
     "id": "V-032",
@@ -509,7 +509,7 @@
     "scenario_family": "",
     "original_id": "FA-032;#032",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-032.webp"
+    "reference_image": "images/styles/FG-032.webp"
   },
   {
     "id": "V-033",
@@ -525,7 +525,7 @@
     "scenario_family": "",
     "original_id": "FA-033;#033",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-033.webp"
+    "reference_image": "images/styles/FG-033.webp"
   },
   {
     "id": "V-034",
@@ -541,7 +541,7 @@
     "scenario_family": "",
     "original_id": "FA-034;#034",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-034.webp"
+    "reference_image": "images/styles/FG-034.webp"
   },
   {
     "id": "V-035",
@@ -557,7 +557,7 @@
     "scenario_family": "",
     "original_id": "FA-035;#035",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-035.webp"
+    "reference_image": "images/styles/FG-035.webp"
   },
   {
     "id": "V-036",
@@ -573,7 +573,7 @@
     "scenario_family": "",
     "original_id": "FA-036;#229",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-036.webp"
+    "reference_image": "images/styles/FG-036.webp"
   },
   {
     "id": "V-037",
@@ -589,7 +589,7 @@
     "scenario_family": "",
     "original_id": "FA-037;#231",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-037.webp"
+    "reference_image": "images/styles/FG-037.webp"
   },
   {
     "id": "V-038",
@@ -605,7 +605,7 @@
     "scenario_family": "",
     "original_id": "FA-038;#253",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-038.webp"
+    "reference_image": "images/styles/FG-038.webp"
   },
   {
     "id": "V-039",
@@ -621,7 +621,7 @@
     "scenario_family": "",
     "original_id": "FA-039;#274",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-039.webp"
+    "reference_image": "images/styles/FG-039.webp"
   },
   {
     "id": "V-040",
@@ -637,7 +637,7 @@
     "scenario_family": "",
     "original_id": "FA-040;#279",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-040.webp"
+    "reference_image": "images/styles/FG-040.webp"
   },
   {
     "id": "V-041",
@@ -653,7 +653,7 @@
     "scenario_family": "",
     "original_id": "FB-001;#036",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-041.webp"
+    "reference_image": "images/styles/FG-041.webp"
   },
   {
     "id": "V-042",
@@ -669,7 +669,7 @@
     "scenario_family": "",
     "original_id": "FB-002;#037",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-042.webp"
+    "reference_image": "images/styles/FG-042.webp"
   },
   {
     "id": "V-043",
@@ -685,7 +685,7 @@
     "scenario_family": "",
     "original_id": "FB-003;#038",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-043.webp"
+    "reference_image": "images/styles/FG-043.webp"
   },
   {
     "id": "V-044",
@@ -701,7 +701,7 @@
     "scenario_family": "",
     "original_id": "FB-004;#039",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-044.webp"
+    "reference_image": "images/styles/FG-044.webp"
   },
   {
     "id": "V-045",
@@ -717,7 +717,7 @@
     "scenario_family": "",
     "original_id": "FB-005;#040",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-045.webp"
+    "reference_image": "images/styles/FG-045.webp"
   },
   {
     "id": "V-046",
@@ -733,7 +733,7 @@
     "scenario_family": "",
     "original_id": "FB-006;#041",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-046.webp"
+    "reference_image": "images/styles/FG-046.webp"
   },
   {
     "id": "V-047",
@@ -749,7 +749,7 @@
     "scenario_family": "",
     "original_id": "FB-007;#042",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-047.webp"
+    "reference_image": "images/styles/FG-047.webp"
   },
   {
     "id": "V-048",
@@ -765,7 +765,7 @@
     "scenario_family": "",
     "original_id": "FB-008;#043",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-048.webp"
+    "reference_image": "images/styles/FG-048.webp"
   },
   {
     "id": "V-049",
@@ -781,7 +781,7 @@
     "scenario_family": "",
     "original_id": "FB-009;#044",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-049.webp"
+    "reference_image": "images/styles/FG-049.webp"
   },
   {
     "id": "V-050",
@@ -797,7 +797,7 @@
     "scenario_family": "",
     "original_id": "FB-010;#045",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-050.webp"
+    "reference_image": "images/styles/FG-050.webp"
   },
   {
     "id": "V-051",
@@ -813,7 +813,7 @@
     "scenario_family": "",
     "original_id": "FB-011;#046",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-051.webp"
+    "reference_image": "images/styles/FG-051.webp"
   },
   {
     "id": "V-052",
@@ -829,7 +829,7 @@
     "scenario_family": "",
     "original_id": "FB-012;#047",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-052.webp"
+    "reference_image": "images/styles/FG-052.webp"
   },
   {
     "id": "V-053",
@@ -845,7 +845,7 @@
     "scenario_family": "",
     "original_id": "FB-013;#048",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-053.webp"
+    "reference_image": "images/styles/FG-053.webp"
   },
   {
     "id": "V-054",
@@ -861,7 +861,7 @@
     "scenario_family": "",
     "original_id": "FB-014;#049",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-054.webp"
+    "reference_image": "images/styles/FG-054.webp"
   },
   {
     "id": "V-055",
@@ -877,7 +877,7 @@
     "scenario_family": "",
     "original_id": "FB-015;#050",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-055.webp"
+    "reference_image": "images/styles/FG-055.webp"
   },
   {
     "id": "V-056",
@@ -893,7 +893,7 @@
     "scenario_family": "",
     "original_id": "FB-016;#051",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-056.webp"
+    "reference_image": "images/styles/FG-056.webp"
   },
   {
     "id": "V-057",
@@ -909,7 +909,7 @@
     "scenario_family": "",
     "original_id": "FB-017;#052",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-057.webp"
+    "reference_image": "images/styles/FG-057.webp"
   },
   {
     "id": "V-058",
@@ -925,7 +925,7 @@
     "scenario_family": "",
     "original_id": "FB-018;#053",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-058.webp"
+    "reference_image": "images/styles/FG-058.webp"
   },
   {
     "id": "V-059",
@@ -941,7 +941,7 @@
     "scenario_family": "",
     "original_id": "FB-019;#054",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-059.webp"
+    "reference_image": "images/styles/FG-059.webp"
   },
   {
     "id": "V-060",
@@ -957,7 +957,7 @@
     "scenario_family": "",
     "original_id": "FB-020;#218",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-060.webp"
+    "reference_image": "images/styles/FG-060.webp"
   },
   {
     "id": "V-061",
@@ -973,7 +973,7 @@
     "scenario_family": "",
     "original_id": "FB-021;#219",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-061.webp"
+    "reference_image": "images/styles/FG-061.webp"
   },
   {
     "id": "V-062",
@@ -989,7 +989,7 @@
     "scenario_family": "",
     "original_id": "FB-022;#222",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-062.webp"
+    "reference_image": "images/styles/FG-062.webp"
   },
   {
     "id": "V-063",
@@ -1005,7 +1005,7 @@
     "scenario_family": "",
     "original_id": "FB-023;#223",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-063.webp"
+    "reference_image": "images/styles/FG-063.webp"
   },
   {
     "id": "V-064",
@@ -1021,7 +1021,7 @@
     "scenario_family": "",
     "original_id": "FB-024;#226",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-064.webp"
+    "reference_image": "images/styles/FG-064.webp"
   },
   {
     "id": "V-065",
@@ -1037,7 +1037,7 @@
     "scenario_family": "",
     "original_id": "FB-025;#230",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-065.webp"
+    "reference_image": "images/styles/FG-065.webp"
   },
   {
     "id": "V-066",
@@ -1053,7 +1053,7 @@
     "scenario_family": "",
     "original_id": "FB-026;#233",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-066.webp"
+    "reference_image": "images/styles/FG-066.webp"
   },
   {
     "id": "V-067",
@@ -1069,7 +1069,7 @@
     "scenario_family": "",
     "original_id": "FB-027;#235",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-067.webp"
+    "reference_image": "images/styles/FG-067.webp"
   },
   {
     "id": "V-068",
@@ -1085,7 +1085,7 @@
     "scenario_family": "",
     "original_id": "FB-028;#243",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-068.webp"
+    "reference_image": "images/styles/FG-068.webp"
   },
   {
     "id": "V-069",
@@ -1101,7 +1101,7 @@
     "scenario_family": "",
     "original_id": "FB-029;#251",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-069.webp"
+    "reference_image": "images/styles/FG-069.webp"
   },
   {
     "id": "V-070",
@@ -1117,7 +1117,7 @@
     "scenario_family": "",
     "original_id": "FB-030;#252",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-070.webp"
+    "reference_image": "images/styles/FG-070.webp"
   },
   {
     "id": "V-071",
@@ -1133,7 +1133,7 @@
     "scenario_family": "",
     "original_id": "FB-031;#254",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-071.webp"
+    "reference_image": "images/styles/FG-071.webp"
   },
   {
     "id": "V-072",
@@ -1149,7 +1149,7 @@
     "scenario_family": "",
     "original_id": "FB-032;#258",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-072.webp"
+    "reference_image": "images/styles/FG-072.webp"
   },
   {
     "id": "V-073",
@@ -1165,7 +1165,7 @@
     "scenario_family": "",
     "original_id": "FB-033;#266",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-073.webp"
+    "reference_image": "images/styles/FG-073.webp"
   },
   {
     "id": "V-074",
@@ -1181,7 +1181,7 @@
     "scenario_family": "",
     "original_id": "FB-034;#280",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-074.webp"
+    "reference_image": "images/styles/FG-074.webp"
   },
   {
     "id": "V-075",
@@ -1197,7 +1197,7 @@
     "scenario_family": "",
     "original_id": "FB-035;#291",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-075.webp"
+    "reference_image": "images/styles/FG-075.webp"
   },
   {
     "id": "V-076",
@@ -1213,7 +1213,7 @@
     "scenario_family": "",
     "original_id": "FB-036;#292",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-076.webp"
+    "reference_image": "images/styles/FG-076.webp"
   },
   {
     "id": "V-077",
@@ -1229,7 +1229,7 @@
     "scenario_family": "",
     "original_id": "FB-037;#293",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-077.webp"
+    "reference_image": "images/styles/FG-077.webp"
   },
   {
     "id": "V-078",
@@ -1245,7 +1245,7 @@
     "scenario_family": "",
     "original_id": "FB-038;#294",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-078.webp"
+    "reference_image": "images/styles/FG-078.webp"
   },
   {
     "id": "V-079",
@@ -1261,7 +1261,7 @@
     "scenario_family": "",
     "original_id": "FB-039;#295",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-079.webp"
+    "reference_image": "images/styles/FG-079.webp"
   },
   {
     "id": "V-080",
@@ -1277,7 +1277,7 @@
     "scenario_family": "",
     "original_id": "FB-040;#296",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-080.webp"
+    "reference_image": "images/styles/FG-080.webp"
   },
   {
     "id": "V-081",
@@ -1293,7 +1293,7 @@
     "scenario_family": "",
     "original_id": "FB-041;#297",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-081.webp"
+    "reference_image": "images/styles/FG-081.webp"
   },
   {
     "id": "V-082",
@@ -1309,7 +1309,7 @@
     "scenario_family": "",
     "original_id": "FB-042;#298",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-082.webp"
+    "reference_image": "images/styles/FG-082.webp"
   },
   {
     "id": "V-083",
@@ -1325,7 +1325,7 @@
     "scenario_family": "",
     "original_id": "FB-043;#299",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-083.webp"
+    "reference_image": "images/styles/FG-083.webp"
   },
   {
     "id": "V-084",
@@ -1341,7 +1341,7 @@
     "scenario_family": "",
     "original_id": "FB-044;#300",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-084.webp"
+    "reference_image": "images/styles/FG-084.webp"
   },
   {
     "id": "V-085",
@@ -1357,7 +1357,7 @@
     "scenario_family": "",
     "original_id": "FB-045;#301",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-085.webp"
+    "reference_image": "images/styles/FG-085.webp"
   },
   {
     "id": "V-086",
@@ -1373,7 +1373,7 @@
     "scenario_family": "",
     "original_id": "FB-046;#302",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-086.webp"
+    "reference_image": "images/styles/FG-086.webp"
   },
   {
     "id": "V-087",
@@ -1389,7 +1389,7 @@
     "scenario_family": "",
     "original_id": "FB-047;#303",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-087.webp"
+    "reference_image": "images/styles/FG-087.webp"
   },
   {
     "id": "V-088",
@@ -1405,7 +1405,7 @@
     "scenario_family": "",
     "original_id": "FB-048;#304",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-088.webp"
+    "reference_image": "images/styles/FG-088.webp"
   },
   {
     "id": "V-089",
@@ -1421,7 +1421,7 @@
     "scenario_family": "",
     "original_id": "FB-049;#305",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-089.webp"
+    "reference_image": "images/styles/FG-089.webp"
   },
   {
     "id": "V-090",
@@ -1437,7 +1437,7 @@
     "scenario_family": "",
     "original_id": "FB-050;#306",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-090.webp"
+    "reference_image": "images/styles/FG-090.webp"
   },
   {
     "id": "V-091",
@@ -1453,7 +1453,7 @@
     "scenario_family": "",
     "original_id": "FB-051;#307",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-091.webp"
+    "reference_image": "images/styles/FG-091.webp"
   },
   {
     "id": "V-092",
@@ -1469,7 +1469,7 @@
     "scenario_family": "",
     "original_id": "FB-052;#308",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-092.webp"
+    "reference_image": "images/styles/FG-092.webp"
   },
   {
     "id": "V-093",
@@ -1485,7 +1485,7 @@
     "scenario_family": "",
     "original_id": "FB-053;#309",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-093.webp"
+    "reference_image": "images/styles/FG-093.webp"
   },
   {
     "id": "V-094",
@@ -1501,7 +1501,7 @@
     "scenario_family": "",
     "original_id": "FB-054;#310",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-094.webp"
+    "reference_image": "images/styles/FG-094.webp"
   },
   {
     "id": "V-095",
@@ -1517,7 +1517,7 @@
     "scenario_family": "",
     "original_id": "FB-055;#311",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-095.webp"
+    "reference_image": "images/styles/FG-095.webp"
   },
   {
     "id": "V-096",
@@ -1533,7 +1533,7 @@
     "scenario_family": "",
     "original_id": "FB-056;#312",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-096.webp"
+    "reference_image": "images/styles/FG-096.webp"
   },
   {
     "id": "V-097",
@@ -1549,7 +1549,7 @@
     "scenario_family": "",
     "original_id": "FB-057;#313",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-097.webp"
+    "reference_image": "images/styles/FG-097.webp"
   },
   {
     "id": "V-098",
@@ -1565,7 +1565,7 @@
     "scenario_family": "",
     "original_id": "FB-058;#314",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-098.webp"
+    "reference_image": "images/styles/FG-098.webp"
   },
   {
     "id": "V-099",
@@ -1581,7 +1581,7 @@
     "scenario_family": "",
     "original_id": "FB-059;#315",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-099.webp"
+    "reference_image": "images/styles/FG-099.webp"
   },
   {
     "id": "V-100",
@@ -1597,7 +1597,7 @@
     "scenario_family": "",
     "original_id": "FB-060;#316",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-100.webp"
+    "reference_image": "images/styles/FG-100.webp"
   },
   {
     "id": "V-101",
@@ -1613,7 +1613,7 @@
     "scenario_family": "",
     "original_id": "FB-061;#317",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-101.webp"
+    "reference_image": "images/styles/FG-101.webp"
   },
   {
     "id": "V-102",
@@ -1629,7 +1629,7 @@
     "scenario_family": "",
     "original_id": "FB-062;#318",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-102.webp"
+    "reference_image": "images/styles/FG-102.webp"
   },
   {
     "id": "V-103",
@@ -1645,7 +1645,7 @@
     "scenario_family": "",
     "original_id": "FB-063;#319",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-103.webp"
+    "reference_image": "images/styles/FG-103.webp"
   },
   {
     "id": "V-104",
@@ -1661,7 +1661,7 @@
     "scenario_family": "",
     "original_id": "FB-064;#320",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-104.webp"
+    "reference_image": "images/styles/FG-104.webp"
   },
   {
     "id": "V-105",
@@ -1677,7 +1677,7 @@
     "scenario_family": "",
     "original_id": "FB-065;#321",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-105.webp"
+    "reference_image": "images/styles/FG-105.webp"
   },
   {
     "id": "V-106",
@@ -1693,7 +1693,7 @@
     "scenario_family": "",
     "original_id": "FB-066;#322",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-106.webp"
+    "reference_image": "images/styles/FG-106.webp"
   },
   {
     "id": "V-107",
@@ -1709,7 +1709,7 @@
     "scenario_family": "",
     "original_id": "FC-001;#055",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-107.webp"
+    "reference_image": "images/styles/FG-107.webp"
   },
   {
     "id": "V-108",
@@ -1725,7 +1725,7 @@
     "scenario_family": "",
     "original_id": "FC-002;#056",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-108.webp"
+    "reference_image": "images/styles/FG-108.webp"
   },
   {
     "id": "V-109",
@@ -1741,7 +1741,7 @@
     "scenario_family": "",
     "original_id": "FC-003;#057",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-109.webp"
+    "reference_image": "images/styles/FG-109.webp"
   },
   {
     "id": "V-110",
@@ -1757,7 +1757,7 @@
     "scenario_family": "",
     "original_id": "FC-004;#058",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-110.webp"
+    "reference_image": "images/styles/FG-110.webp"
   },
   {
     "id": "V-111",
@@ -1773,7 +1773,7 @@
     "scenario_family": "",
     "original_id": "FC-005;#059",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-111.webp"
+    "reference_image": "images/styles/FG-111.webp"
   },
   {
     "id": "V-112",
@@ -1789,7 +1789,7 @@
     "scenario_family": "",
     "original_id": "FC-006;#060",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-112.webp"
+    "reference_image": "images/styles/FG-112.webp"
   },
   {
     "id": "V-113",
@@ -1805,7 +1805,7 @@
     "scenario_family": "",
     "original_id": "FC-007;#061",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-113.webp"
+    "reference_image": "images/styles/FG-113.webp"
   },
   {
     "id": "V-114",
@@ -1821,7 +1821,7 @@
     "scenario_family": "",
     "original_id": "FC-008;#062",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-114.webp"
+    "reference_image": "images/styles/FG-114.webp"
   },
   {
     "id": "V-115",
@@ -1837,7 +1837,7 @@
     "scenario_family": "",
     "original_id": "FC-009;#063",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-115.webp"
+    "reference_image": "images/styles/FG-115.webp"
   },
   {
     "id": "V-116",
@@ -1853,7 +1853,7 @@
     "scenario_family": "",
     "original_id": "FC-010;#064",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-116.webp"
+    "reference_image": "images/styles/FG-116.webp"
   },
   {
     "id": "V-117",
@@ -1869,7 +1869,7 @@
     "scenario_family": "",
     "original_id": "FC-011;#065",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-117.webp"
+    "reference_image": "images/styles/FG-117.webp"
   },
   {
     "id": "V-118",
@@ -1885,7 +1885,7 @@
     "scenario_family": "",
     "original_id": "FC-012;#066",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-118.webp"
+    "reference_image": "images/styles/FG-118.webp"
   },
   {
     "id": "V-119",
@@ -1901,7 +1901,7 @@
     "scenario_family": "",
     "original_id": "FC-013;#067",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-119.webp"
+    "reference_image": "images/styles/FG-119.webp"
   },
   {
     "id": "V-120",
@@ -1917,7 +1917,7 @@
     "scenario_family": "",
     "original_id": "FC-014;#068",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-120.webp"
+    "reference_image": "images/styles/FG-120.webp"
   },
   {
     "id": "V-121",
@@ -1933,7 +1933,7 @@
     "scenario_family": "",
     "original_id": "FC-015;#069",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-121.webp"
+    "reference_image": "images/styles/FG-121.webp"
   },
   {
     "id": "V-122",
@@ -1949,7 +1949,7 @@
     "scenario_family": "",
     "original_id": "FC-016;#070",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-122.webp"
+    "reference_image": "images/styles/FG-122.webp"
   },
   {
     "id": "V-123",
@@ -1965,7 +1965,7 @@
     "scenario_family": "",
     "original_id": "FC-017;#071",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-123.webp"
+    "reference_image": "images/styles/FG-123.webp"
   },
   {
     "id": "V-124",
@@ -1981,7 +1981,7 @@
     "scenario_family": "",
     "original_id": "FC-018;#072",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-124.webp"
+    "reference_image": "images/styles/FG-124.webp"
   },
   {
     "id": "V-125",
@@ -1997,7 +1997,7 @@
     "scenario_family": "",
     "original_id": "FC-019;#073",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-125.webp"
+    "reference_image": "images/styles/FG-125.webp"
   },
   {
     "id": "V-126",
@@ -2013,7 +2013,7 @@
     "scenario_family": "",
     "original_id": "FC-020;#074",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-126.webp"
+    "reference_image": "images/styles/FG-126.webp"
   },
   {
     "id": "V-127",
@@ -2029,7 +2029,7 @@
     "scenario_family": "",
     "original_id": "FC-021;#075",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-127.webp"
+    "reference_image": "images/styles/FG-127.webp"
   },
   {
     "id": "V-128",
@@ -2045,7 +2045,7 @@
     "scenario_family": "",
     "original_id": "FC-022;#076",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-128.webp"
+    "reference_image": "images/styles/FG-128.webp"
   },
   {
     "id": "V-129",
@@ -2061,7 +2061,7 @@
     "scenario_family": "",
     "original_id": "FC-023;#077",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-129.webp"
+    "reference_image": "images/styles/FG-129.webp"
   },
   {
     "id": "V-130",
@@ -2077,7 +2077,7 @@
     "scenario_family": "",
     "original_id": "FC-024;#078",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-130.webp"
+    "reference_image": "images/styles/FG-130.webp"
   },
   {
     "id": "V-131",
@@ -2093,7 +2093,7 @@
     "scenario_family": "",
     "original_id": "FC-025;#079",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-131.webp"
+    "reference_image": "images/styles/FG-131.webp"
   },
   {
     "id": "V-132",
@@ -2109,7 +2109,7 @@
     "scenario_family": "",
     "original_id": "FC-026;#080",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-132.webp"
+    "reference_image": "images/styles/FG-132.webp"
   },
   {
     "id": "V-133",
@@ -2125,7 +2125,7 @@
     "scenario_family": "",
     "original_id": "FC-027;#081",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-133.webp"
+    "reference_image": "images/styles/FG-133.webp"
   },
   {
     "id": "V-134",
@@ -2141,7 +2141,7 @@
     "scenario_family": "",
     "original_id": "FC-028;#082",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-134.webp"
+    "reference_image": "images/styles/FG-134.webp"
   },
   {
     "id": "V-135",
@@ -2157,7 +2157,7 @@
     "scenario_family": "",
     "original_id": "FC-029;#276",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-135.webp"
+    "reference_image": "images/styles/FG-135.webp"
   },
   {
     "id": "V-136",
@@ -2173,7 +2173,7 @@
     "scenario_family": "",
     "original_id": "FC-030;#287",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-136.webp"
+    "reference_image": "images/styles/FG-136.webp"
   },
   {
     "id": "V-137",
@@ -2189,7 +2189,7 @@
     "scenario_family": "",
     "original_id": "FC-031;#288",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-137.webp"
+    "reference_image": "images/styles/FG-137.webp"
   },
   {
     "id": "V-138",
@@ -2205,7 +2205,7 @@
     "scenario_family": "",
     "original_id": "FC-032;#328",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-138.webp"
+    "reference_image": "images/styles/FG-138.webp"
   },
   {
     "id": "V-139",
@@ -2221,7 +2221,7 @@
     "scenario_family": "",
     "original_id": "FC-033;#371",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-139.webp"
+    "reference_image": "images/styles/FG-139.webp"
   },
   {
     "id": "V-140",
@@ -2237,7 +2237,7 @@
     "scenario_family": "",
     "original_id": "FD-001;#083",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-140.webp"
+    "reference_image": "images/styles/FG-140.webp"
   },
   {
     "id": "V-141",
@@ -2253,7 +2253,7 @@
     "scenario_family": "",
     "original_id": "FD-002;#084",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-141.webp"
+    "reference_image": "images/styles/FG-141.webp"
   },
   {
     "id": "V-142",
@@ -2269,7 +2269,7 @@
     "scenario_family": "",
     "original_id": "FD-003;#085",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-142.webp"
+    "reference_image": "images/styles/FG-142.webp"
   },
   {
     "id": "V-143",
@@ -2285,7 +2285,7 @@
     "scenario_family": "",
     "original_id": "FD-004;#086",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-143.webp"
+    "reference_image": "images/styles/FG-143.webp"
   },
   {
     "id": "V-144",
@@ -2301,7 +2301,7 @@
     "scenario_family": "",
     "original_id": "FD-005;#087",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-144.webp"
+    "reference_image": "images/styles/FG-144.webp"
   },
   {
     "id": "V-145",
@@ -2317,7 +2317,7 @@
     "scenario_family": "",
     "original_id": "FD-006;#088",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-145.webp"
+    "reference_image": "images/styles/FG-145.webp"
   },
   {
     "id": "V-146",
@@ -2333,7 +2333,7 @@
     "scenario_family": "",
     "original_id": "FD-007;#089",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-146.webp"
+    "reference_image": "images/styles/FG-146.webp"
   },
   {
     "id": "V-147",
@@ -2349,7 +2349,7 @@
     "scenario_family": "",
     "original_id": "FD-008;#090",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-147.webp"
+    "reference_image": "images/styles/FG-147.webp"
   },
   {
     "id": "V-148",
@@ -2365,7 +2365,7 @@
     "scenario_family": "",
     "original_id": "FD-009;#091",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-148.webp"
+    "reference_image": "images/styles/FG-148.webp"
   },
   {
     "id": "V-149",
@@ -2381,7 +2381,7 @@
     "scenario_family": "",
     "original_id": "FD-010;#092",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-149.webp"
+    "reference_image": "images/styles/FG-149.webp"
   },
   {
     "id": "V-150",
@@ -2397,7 +2397,7 @@
     "scenario_family": "",
     "original_id": "FD-011;#093",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-150.webp"
+    "reference_image": "images/styles/FG-150.webp"
   },
   {
     "id": "V-151",
@@ -2413,7 +2413,7 @@
     "scenario_family": "",
     "original_id": "FD-012;#094",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-151.webp"
+    "reference_image": "images/styles/FG-151.webp"
   },
   {
     "id": "V-152",
@@ -2429,7 +2429,7 @@
     "scenario_family": "",
     "original_id": "FD-013;#095",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-152.webp"
+    "reference_image": "images/styles/FG-152.webp"
   },
   {
     "id": "V-153",
@@ -2445,7 +2445,7 @@
     "scenario_family": "",
     "original_id": "FD-014;#096",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-153.webp"
+    "reference_image": "images/styles/FG-153.webp"
   },
   {
     "id": "V-154",
@@ -2461,7 +2461,7 @@
     "scenario_family": "",
     "original_id": "FD-015;#097",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-154.webp"
+    "reference_image": "images/styles/FG-154.webp"
   },
   {
     "id": "V-155",
@@ -2477,7 +2477,7 @@
     "scenario_family": "",
     "original_id": "FD-016;#098",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-155.webp"
+    "reference_image": "images/styles/FG-155.webp"
   },
   {
     "id": "V-156",
@@ -2493,7 +2493,7 @@
     "scenario_family": "",
     "original_id": "FD-017;#099",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-156.webp"
+    "reference_image": "images/styles/FG-156.webp"
   },
   {
     "id": "V-157",
@@ -2509,7 +2509,7 @@
     "scenario_family": "",
     "original_id": "FD-018;#100",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-157.webp"
+    "reference_image": "images/styles/FG-157.webp"
   },
   {
     "id": "V-158",
@@ -2525,7 +2525,7 @@
     "scenario_family": "",
     "original_id": "FD-019;#101",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-158.webp"
+    "reference_image": "images/styles/FG-158.webp"
   },
   {
     "id": "V-159",
@@ -2541,7 +2541,7 @@
     "scenario_family": "",
     "original_id": "FD-020;#102",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-159.webp"
+    "reference_image": "images/styles/FG-159.webp"
   },
   {
     "id": "V-160",
@@ -2557,7 +2557,7 @@
     "scenario_family": "",
     "original_id": "FD-021;#103",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-160.webp"
+    "reference_image": "images/styles/FG-160.webp"
   },
   {
     "id": "V-161",
@@ -2573,7 +2573,7 @@
     "scenario_family": "",
     "original_id": "FD-022;#104",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-161.webp"
+    "reference_image": "images/styles/FG-161.webp"
   },
   {
     "id": "V-162",
@@ -2589,7 +2589,7 @@
     "scenario_family": "",
     "original_id": "FD-023;#105",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-162.webp"
+    "reference_image": "images/styles/FG-162.webp"
   },
   {
     "id": "V-163",
@@ -2605,7 +2605,7 @@
     "scenario_family": "",
     "original_id": "FD-024;#106",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-163.webp"
+    "reference_image": "images/styles/FG-163.webp"
   },
   {
     "id": "V-164",
@@ -2621,7 +2621,7 @@
     "scenario_family": "",
     "original_id": "FD-025;#107",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-164.webp"
+    "reference_image": "images/styles/FG-164.webp"
   },
   {
     "id": "V-165",
@@ -2637,7 +2637,7 @@
     "scenario_family": "",
     "original_id": "FD-026;#108",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-165.webp"
+    "reference_image": "images/styles/FG-165.webp"
   },
   {
     "id": "V-166",
@@ -2653,7 +2653,7 @@
     "scenario_family": "",
     "original_id": "FD-027;#109",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-166.webp"
+    "reference_image": "images/styles/FG-166.webp"
   },
   {
     "id": "V-167",
@@ -2669,7 +2669,7 @@
     "scenario_family": "",
     "original_id": "FD-028;#110",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-167.webp"
+    "reference_image": "images/styles/FG-167.webp"
   },
   {
     "id": "V-168",
@@ -2685,7 +2685,7 @@
     "scenario_family": "",
     "original_id": "FD-029;#111",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-168.webp"
+    "reference_image": "images/styles/FG-168.webp"
   },
   {
     "id": "V-169",
@@ -2701,7 +2701,7 @@
     "scenario_family": "",
     "original_id": "FD-030;#112",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-169.webp"
+    "reference_image": "images/styles/FG-169.webp"
   },
   {
     "id": "V-170",
@@ -2717,7 +2717,7 @@
     "scenario_family": "",
     "original_id": "FD-031;#113",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-170.webp"
+    "reference_image": "images/styles/FG-170.webp"
   },
   {
     "id": "V-171",
@@ -2733,7 +2733,7 @@
     "scenario_family": "",
     "original_id": "FD-032;#114",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-171.webp"
+    "reference_image": "images/styles/FG-171.webp"
   },
   {
     "id": "V-172",
@@ -2749,7 +2749,7 @@
     "scenario_family": "",
     "original_id": "FD-033;#115",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-172.webp"
+    "reference_image": "images/styles/FG-172.webp"
   },
   {
     "id": "V-173",
@@ -2765,7 +2765,7 @@
     "scenario_family": "",
     "original_id": "FD-034;#116",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-173.webp"
+    "reference_image": "images/styles/FG-173.webp"
   },
   {
     "id": "V-174",
@@ -2781,7 +2781,7 @@
     "scenario_family": "",
     "original_id": "FD-035;#117",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-174.webp"
+    "reference_image": "images/styles/FG-174.webp"
   },
   {
     "id": "V-175",
@@ -2797,7 +2797,7 @@
     "scenario_family": "",
     "original_id": "FD-036;#118",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-175.webp"
+    "reference_image": "images/styles/FG-175.webp"
   },
   {
     "id": "V-176",
@@ -2813,7 +2813,7 @@
     "scenario_family": "",
     "original_id": "FD-037;#119",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-176.webp"
+    "reference_image": "images/styles/FG-176.webp"
   },
   {
     "id": "V-177",
@@ -2829,7 +2829,7 @@
     "scenario_family": "",
     "original_id": "FD-038;#120",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-177.webp"
+    "reference_image": "images/styles/FG-177.webp"
   },
   {
     "id": "V-178",
@@ -2845,7 +2845,7 @@
     "scenario_family": "",
     "original_id": "FD-039;#121",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-178.webp"
+    "reference_image": "images/styles/FG-178.webp"
   },
   {
     "id": "V-179",
@@ -2861,7 +2861,7 @@
     "scenario_family": "",
     "original_id": "FD-040;#122",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-179.webp"
+    "reference_image": "images/styles/FG-179.webp"
   },
   {
     "id": "V-180",
@@ -2877,7 +2877,7 @@
     "scenario_family": "",
     "original_id": "FD-041;#123",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-180.webp"
+    "reference_image": "images/styles/FG-180.webp"
   },
   {
     "id": "V-181",
@@ -2893,7 +2893,7 @@
     "scenario_family": "",
     "original_id": "FD-042;#260",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-181.webp"
+    "reference_image": "images/styles/FG-181.webp"
   },
   {
     "id": "V-182",
@@ -2909,7 +2909,7 @@
     "scenario_family": "",
     "original_id": "FE-001;#124",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-182.webp"
+    "reference_image": "images/styles/FG-182.webp"
   },
   {
     "id": "V-183",
@@ -2925,7 +2925,7 @@
     "scenario_family": "",
     "original_id": "FE-002;#125",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-183.webp"
+    "reference_image": "images/styles/FG-183.webp"
   },
   {
     "id": "V-184",
@@ -2941,7 +2941,7 @@
     "scenario_family": "",
     "original_id": "FE-003;#126",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-184.webp"
+    "reference_image": "images/styles/FG-184.webp"
   },
   {
     "id": "V-185",
@@ -2957,7 +2957,7 @@
     "scenario_family": "",
     "original_id": "FE-004;#127",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-185.webp"
+    "reference_image": "images/styles/FG-185.webp"
   },
   {
     "id": "V-186",
@@ -2973,7 +2973,7 @@
     "scenario_family": "",
     "original_id": "FE-005;#128",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-186.webp"
+    "reference_image": "images/styles/FG-186.webp"
   },
   {
     "id": "V-187",
@@ -2989,7 +2989,7 @@
     "scenario_family": "",
     "original_id": "FE-006;#129",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-187.webp"
+    "reference_image": "images/styles/FG-187.webp"
   },
   {
     "id": "V-188",
@@ -3005,7 +3005,7 @@
     "scenario_family": "",
     "original_id": "FE-007;#130",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-188.webp"
+    "reference_image": "images/styles/FG-188.webp"
   },
   {
     "id": "V-189",
@@ -3021,7 +3021,7 @@
     "scenario_family": "",
     "original_id": "FE-008;#131",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-189.webp"
+    "reference_image": "images/styles/FG-189.webp"
   },
   {
     "id": "V-190",
@@ -3037,7 +3037,7 @@
     "scenario_family": "",
     "original_id": "FE-009;#132",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-190.webp"
+    "reference_image": "images/styles/FG-190.webp"
   },
   {
     "id": "V-191",
@@ -3053,7 +3053,7 @@
     "scenario_family": "",
     "original_id": "FE-010;#133",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-191.webp"
+    "reference_image": "images/styles/FG-191.webp"
   },
   {
     "id": "V-192",
@@ -3069,7 +3069,7 @@
     "scenario_family": "",
     "original_id": "FE-011;#134",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-192.webp"
+    "reference_image": "images/styles/FG-192.webp"
   },
   {
     "id": "V-193",
@@ -3085,7 +3085,7 @@
     "scenario_family": "",
     "original_id": "FE-012;#135",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-193.webp"
+    "reference_image": "images/styles/FG-193.webp"
   },
   {
     "id": "V-194",
@@ -3101,7 +3101,7 @@
     "scenario_family": "",
     "original_id": "FE-013;#136",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-194.webp"
+    "reference_image": "images/styles/FG-194.webp"
   },
   {
     "id": "V-195",
@@ -3117,7 +3117,7 @@
     "scenario_family": "",
     "original_id": "FE-014;#137",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-195.webp"
+    "reference_image": "images/styles/FG-195.webp"
   },
   {
     "id": "V-196",
@@ -3133,7 +3133,7 @@
     "scenario_family": "",
     "original_id": "FE-015;#138",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-196.webp"
+    "reference_image": "images/styles/FG-196.webp"
   },
   {
     "id": "V-197",
@@ -3149,7 +3149,7 @@
     "scenario_family": "",
     "original_id": "FE-016;#139",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-197.webp"
+    "reference_image": "images/styles/FG-197.webp"
   },
   {
     "id": "V-198",
@@ -3165,7 +3165,7 @@
     "scenario_family": "",
     "original_id": "FE-017;#140",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-198.webp"
+    "reference_image": "images/styles/FG-198.webp"
   },
   {
     "id": "V-199",
@@ -3181,7 +3181,7 @@
     "scenario_family": "",
     "original_id": "FE-018;#141",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-199.webp"
+    "reference_image": "images/styles/FG-199.webp"
   },
   {
     "id": "V-200",
@@ -3197,7 +3197,7 @@
     "scenario_family": "",
     "original_id": "FE-019;#142",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-200.webp"
+    "reference_image": "images/styles/FG-200.webp"
   },
   {
     "id": "V-201",
@@ -3213,7 +3213,7 @@
     "scenario_family": "",
     "original_id": "FE-020;#143",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-201.webp"
+    "reference_image": "images/styles/FG-201.webp"
   },
   {
     "id": "V-202",
@@ -3229,7 +3229,7 @@
     "scenario_family": "",
     "original_id": "FE-021;#144",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-202.webp"
+    "reference_image": "images/styles/FG-202.webp"
   },
   {
     "id": "V-203",
@@ -3245,7 +3245,7 @@
     "scenario_family": "",
     "original_id": "FE-022;#145",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-203.webp"
+    "reference_image": "images/styles/FG-203.webp"
   },
   {
     "id": "V-204",
@@ -3261,7 +3261,7 @@
     "scenario_family": "",
     "original_id": "FE-023;#146",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-204.webp"
+    "reference_image": "images/styles/FG-204.webp"
   },
   {
     "id": "V-205",
@@ -3277,7 +3277,7 @@
     "scenario_family": "",
     "original_id": "FE-024;#147",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-205.webp"
+    "reference_image": "images/styles/FG-205.webp"
   },
   {
     "id": "V-206",
@@ -3293,7 +3293,7 @@
     "scenario_family": "",
     "original_id": "FE-025;#148",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-206.webp"
+    "reference_image": "images/styles/FG-206.webp"
   },
   {
     "id": "V-207",
@@ -3309,7 +3309,7 @@
     "scenario_family": "",
     "original_id": "FE-026;#149",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-207.webp"
+    "reference_image": "images/styles/FG-207.webp"
   },
   {
     "id": "V-208",
@@ -3325,7 +3325,7 @@
     "scenario_family": "",
     "original_id": "FE-027;#150",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-208.webp"
+    "reference_image": "images/styles/FG-208.webp"
   },
   {
     "id": "V-209",
@@ -3341,7 +3341,7 @@
     "scenario_family": "",
     "original_id": "FE-028;#151",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-209.webp"
+    "reference_image": "images/styles/FG-209.webp"
   },
   {
     "id": "V-210",
@@ -3357,7 +3357,7 @@
     "scenario_family": "",
     "original_id": "FE-029;#152",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-210.webp"
+    "reference_image": "images/styles/FG-210.webp"
   },
   {
     "id": "V-211",
@@ -3373,7 +3373,7 @@
     "scenario_family": "",
     "original_id": "FE-030;#153",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-211.webp"
+    "reference_image": "images/styles/FG-211.webp"
   },
   {
     "id": "V-212",
@@ -3389,7 +3389,7 @@
     "scenario_family": "",
     "original_id": "FE-031;#154",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-212.webp"
+    "reference_image": "images/styles/FG-212.webp"
   },
   {
     "id": "V-213",
@@ -3405,7 +3405,7 @@
     "scenario_family": "",
     "original_id": "FE-032;#201",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-213.webp"
+    "reference_image": "images/styles/FG-213.webp"
   },
   {
     "id": "V-214",
@@ -3421,7 +3421,7 @@
     "scenario_family": "",
     "original_id": "FE-033;#202",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-214.webp"
+    "reference_image": "images/styles/FG-214.webp"
   },
   {
     "id": "V-215",
@@ -3437,7 +3437,7 @@
     "scenario_family": "",
     "original_id": "FE-034;#203",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-215.webp"
+    "reference_image": "images/styles/FG-215.webp"
   },
   {
     "id": "V-216",
@@ -3453,7 +3453,7 @@
     "scenario_family": "",
     "original_id": "FE-035;#204",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-216.webp"
+    "reference_image": "images/styles/FG-216.webp"
   },
   {
     "id": "V-217",
@@ -3469,7 +3469,7 @@
     "scenario_family": "",
     "original_id": "FE-036;#205",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-217.webp"
+    "reference_image": "images/styles/FG-217.webp"
   },
   {
     "id": "V-218",
@@ -3485,7 +3485,7 @@
     "scenario_family": "",
     "original_id": "FE-037;#206",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-218.webp"
+    "reference_image": "images/styles/FG-218.webp"
   },
   {
     "id": "V-219",
@@ -3501,7 +3501,7 @@
     "scenario_family": "",
     "original_id": "FE-038;#207",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-219.webp"
+    "reference_image": "images/styles/FG-219.webp"
   },
   {
     "id": "V-220",
@@ -3517,7 +3517,7 @@
     "scenario_family": "",
     "original_id": "FE-039;#208",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-220.webp"
+    "reference_image": "images/styles/FG-220.webp"
   },
   {
     "id": "V-221",
@@ -3533,7 +3533,7 @@
     "scenario_family": "",
     "original_id": "FE-040;#209",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-221.webp"
+    "reference_image": "images/styles/FG-221.webp"
   },
   {
     "id": "V-222",
@@ -3549,7 +3549,7 @@
     "scenario_family": "",
     "original_id": "FE-041;#210",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-222.webp"
+    "reference_image": "images/styles/FG-222.webp"
   },
   {
     "id": "V-223",
@@ -3565,7 +3565,7 @@
     "scenario_family": "",
     "original_id": "FE-042;#211",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-223.webp"
+    "reference_image": "images/styles/FG-223.webp"
   },
   {
     "id": "V-224",
@@ -3581,7 +3581,7 @@
     "scenario_family": "",
     "original_id": "FE-043;#212",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-224.webp"
+    "reference_image": "images/styles/FG-224.webp"
   },
   {
     "id": "V-225",
@@ -3597,7 +3597,7 @@
     "scenario_family": "",
     "original_id": "FE-044;#213",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-225.webp"
+    "reference_image": "images/styles/FG-225.webp"
   },
   {
     "id": "V-226",
@@ -3613,7 +3613,7 @@
     "scenario_family": "",
     "original_id": "FE-045;#214",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-226.webp"
+    "reference_image": "images/styles/FG-226.webp"
   },
   {
     "id": "V-227",
@@ -3629,7 +3629,7 @@
     "scenario_family": "",
     "original_id": "FE-046;#215",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-227.webp"
+    "reference_image": "images/styles/FG-227.webp"
   },
   {
     "id": "V-228",
@@ -3645,7 +3645,7 @@
     "scenario_family": "",
     "original_id": "FE-047;#216",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-228.webp"
+    "reference_image": "images/styles/FG-228.webp"
   },
   {
     "id": "V-229",
@@ -3661,7 +3661,7 @@
     "scenario_family": "",
     "original_id": "FE-048;#188",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-229.webp"
+    "reference_image": "images/styles/FG-229.webp"
   },
   {
     "id": "V-230",
@@ -3677,7 +3677,7 @@
     "scenario_family": "",
     "original_id": "FE-049;#189",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-230.webp"
+    "reference_image": "images/styles/FG-230.webp"
   },
   {
     "id": "V-231",
@@ -3693,7 +3693,7 @@
     "scenario_family": "",
     "original_id": "FE-050;#190",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-231.webp"
+    "reference_image": "images/styles/FG-231.webp"
   },
   {
     "id": "V-232",
@@ -3709,7 +3709,7 @@
     "scenario_family": "",
     "original_id": "FE-051;#191",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-232.webp"
+    "reference_image": "images/styles/FG-232.webp"
   },
   {
     "id": "V-233",
@@ -3725,7 +3725,7 @@
     "scenario_family": "",
     "original_id": "FE-052;#192",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-233.webp"
+    "reference_image": "images/styles/FG-233.webp"
   },
   {
     "id": "V-234",
@@ -3741,7 +3741,7 @@
     "scenario_family": "",
     "original_id": "FE-053;#193",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-234.webp"
+    "reference_image": "images/styles/FG-234.webp"
   },
   {
     "id": "V-235",
@@ -3757,7 +3757,7 @@
     "scenario_family": "",
     "original_id": "FE-054;#194",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-235.webp"
+    "reference_image": "images/styles/FG-235.webp"
   },
   {
     "id": "V-236",
@@ -3773,7 +3773,7 @@
     "scenario_family": "",
     "original_id": "FE-055;#195",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-236.webp"
+    "reference_image": "images/styles/FG-236.webp"
   },
   {
     "id": "V-237",
@@ -3789,7 +3789,7 @@
     "scenario_family": "",
     "original_id": "FE-056;#240",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-237.webp"
+    "reference_image": "images/styles/FG-237.webp"
   },
   {
     "id": "V-238",
@@ -3805,7 +3805,7 @@
     "scenario_family": "",
     "original_id": "FE-057;#242",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-238.webp"
+    "reference_image": "images/styles/FG-238.webp"
   },
   {
     "id": "V-239",
@@ -3821,7 +3821,7 @@
     "scenario_family": "",
     "original_id": "FE-058;#256",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-239.webp"
+    "reference_image": "images/styles/FG-239.webp"
   },
   {
     "id": "V-240",
@@ -3837,7 +3837,7 @@
     "scenario_family": "",
     "original_id": "FE-059;#257",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-240.webp"
+    "reference_image": "images/styles/FG-240.webp"
   },
   {
     "id": "V-241",
@@ -3853,7 +3853,7 @@
     "scenario_family": "",
     "original_id": "FE-060;#267",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-241.webp"
+    "reference_image": "images/styles/FG-241.webp"
   },
   {
     "id": "V-242",
@@ -3869,7 +3869,7 @@
     "scenario_family": "",
     "original_id": "FE-061;#268",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-242.webp"
+    "reference_image": "images/styles/FG-242.webp"
   },
   {
     "id": "V-243",
@@ -3885,7 +3885,7 @@
     "scenario_family": "",
     "original_id": "FE-062;#269",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-243.webp"
+    "reference_image": "images/styles/FG-243.webp"
   },
   {
     "id": "V-244",
@@ -3901,7 +3901,7 @@
     "scenario_family": "",
     "original_id": "FE-063;#270",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-244.webp"
+    "reference_image": "images/styles/FG-244.webp"
   },
   {
     "id": "V-245",
@@ -3917,7 +3917,7 @@
     "scenario_family": "",
     "original_id": "FE-064;#271",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-245.webp"
+    "reference_image": "images/styles/FG-245.webp"
   },
   {
     "id": "V-246",
@@ -3933,7 +3933,7 @@
     "scenario_family": "",
     "original_id": "FE-065;#277",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-246.webp"
+    "reference_image": "images/styles/FG-246.webp"
   },
   {
     "id": "V-247",
@@ -3949,7 +3949,7 @@
     "scenario_family": "",
     "original_id": "FE-066;#289",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-247.webp"
+    "reference_image": "images/styles/FG-247.webp"
   },
   {
     "id": "V-248",
@@ -3965,7 +3965,7 @@
     "scenario_family": "",
     "original_id": "FE-067;#290",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-248.webp"
+    "reference_image": "images/styles/FG-248.webp"
   },
   {
     "id": "V-249",
@@ -3981,7 +3981,7 @@
     "scenario_family": "",
     "original_id": "FE-068;#366",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-249.webp"
+    "reference_image": "images/styles/FG-249.webp"
   },
   {
     "id": "V-250",
@@ -3997,7 +3997,7 @@
     "scenario_family": "",
     "original_id": "FF-001;#217",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-250.webp"
+    "reference_image": "images/styles/FG-250.webp"
   },
   {
     "id": "V-251",
@@ -4013,7 +4013,7 @@
     "scenario_family": "",
     "original_id": "FF-002;#220",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-251.webp"
+    "reference_image": "images/styles/FG-251.webp"
   },
   {
     "id": "V-252",
@@ -4029,7 +4029,7 @@
     "scenario_family": "",
     "original_id": "FF-003;#221",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-252.webp"
+    "reference_image": "images/styles/FG-252.webp"
   },
   {
     "id": "V-253",
@@ -4045,7 +4045,7 @@
     "scenario_family": "",
     "original_id": "FF-004;#224",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-253.webp"
+    "reference_image": "images/styles/FG-253.webp"
   },
   {
     "id": "V-254",
@@ -4061,7 +4061,7 @@
     "scenario_family": "",
     "original_id": "FF-005;#225",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-254.webp"
+    "reference_image": "images/styles/FG-254.webp"
   },
   {
     "id": "V-255",
@@ -4077,7 +4077,7 @@
     "scenario_family": "",
     "original_id": "FF-006;#227",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-255.webp"
+    "reference_image": "images/styles/FG-255.webp"
   },
   {
     "id": "V-256",
@@ -4093,7 +4093,7 @@
     "scenario_family": "",
     "original_id": "FF-007;#228",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-256.webp"
+    "reference_image": "images/styles/FG-256.webp"
   },
   {
     "id": "V-257",
@@ -4109,7 +4109,7 @@
     "scenario_family": "",
     "original_id": "FF-008;#232",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-257.webp"
+    "reference_image": "images/styles/FG-257.webp"
   },
   {
     "id": "V-258",
@@ -4125,7 +4125,7 @@
     "scenario_family": "",
     "original_id": "FF-009;#234",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-258.webp"
+    "reference_image": "images/styles/FG-258.webp"
   },
   {
     "id": "V-259",
@@ -4141,7 +4141,7 @@
     "scenario_family": "",
     "original_id": "FF-010;#236",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-259.webp"
+    "reference_image": "images/styles/FG-259.webp"
   },
   {
     "id": "V-260",
@@ -4157,7 +4157,7 @@
     "scenario_family": "",
     "original_id": "FF-011;#237",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-260.webp"
+    "reference_image": "images/styles/FG-260.webp"
   },
   {
     "id": "V-261",
@@ -4173,7 +4173,7 @@
     "scenario_family": "",
     "original_id": "FF-012;#248",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-261.webp"
+    "reference_image": "images/styles/FG-261.webp"
   },
   {
     "id": "V-262",
@@ -4189,7 +4189,7 @@
     "scenario_family": "",
     "original_id": "FF-013;#249",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-262.webp"
+    "reference_image": "images/styles/FG-262.webp"
   },
   {
     "id": "V-263",
@@ -4205,7 +4205,7 @@
     "scenario_family": "",
     "original_id": "FF-014;#261",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-263.webp"
+    "reference_image": "images/styles/FG-263.webp"
   },
   {
     "id": "V-264",
@@ -4221,7 +4221,7 @@
     "scenario_family": "",
     "original_id": "FF-015;#272",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-264.webp"
+    "reference_image": "images/styles/FG-264.webp"
   },
   {
     "id": "V-265",
@@ -4237,7 +4237,7 @@
     "scenario_family": "",
     "original_id": "FF-016;#273",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-265.webp"
+    "reference_image": "images/styles/FG-265.webp"
   },
   {
     "id": "V-266",
@@ -4253,7 +4253,7 @@
     "scenario_family": "",
     "original_id": "FF-017;#278",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-266.webp"
+    "reference_image": "images/styles/FG-266.webp"
   },
   {
     "id": "V-267",
@@ -4269,7 +4269,7 @@
     "scenario_family": "",
     "original_id": "FF-018;#369",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-267.webp"
+    "reference_image": "images/styles/FG-267.webp"
   },
   {
     "id": "V-268",
@@ -4285,7 +4285,7 @@
     "scenario_family": "",
     "original_id": "FF-019;#370",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-268.webp"
+    "reference_image": "images/styles/FG-268.webp"
   },
   {
     "id": "V-269",
@@ -4301,7 +4301,7 @@
     "scenario_family": "",
     "original_id": "FG-001;#239",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-269.webp"
+    "reference_image": "images/styles/FG-269.webp"
   },
   {
     "id": "V-270",
@@ -4317,7 +4317,7 @@
     "scenario_family": "",
     "original_id": "FG-002;#241",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-270.webp"
+    "reference_image": "images/styles/FG-270.webp"
   },
   {
     "id": "V-271",
@@ -4333,7 +4333,7 @@
     "scenario_family": "",
     "original_id": "FG-003;#245",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-271.webp"
+    "reference_image": "images/styles/FG-271.webp"
   },
   {
     "id": "V-272",
@@ -4349,7 +4349,7 @@
     "scenario_family": "",
     "original_id": "FG-004;#246",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-272.webp"
+    "reference_image": "images/styles/FG-272.webp"
   },
   {
     "id": "V-273",
@@ -4365,7 +4365,7 @@
     "scenario_family": "",
     "original_id": "FG-005;#247",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-273.webp"
+    "reference_image": "images/styles/FG-273.webp"
   },
   {
     "id": "V-274",
@@ -4381,7 +4381,7 @@
     "scenario_family": "",
     "original_id": "FG-006;#250",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-274.webp"
+    "reference_image": "images/styles/FG-274.webp"
   },
   {
     "id": "V-275",
@@ -4397,7 +4397,7 @@
     "scenario_family": "",
     "original_id": "FG-007;#262",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-275.webp"
+    "reference_image": "images/styles/FG-275.webp"
   },
   {
     "id": "V-276",
@@ -4413,7 +4413,7 @@
     "scenario_family": "",
     "original_id": "FG-008;#263",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-276.webp"
+    "reference_image": "images/styles/FG-276.webp"
   },
   {
     "id": "V-277",
@@ -4429,7 +4429,7 @@
     "scenario_family": "",
     "original_id": "FG-009;#264",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-277.webp"
+    "reference_image": "images/styles/FG-277.webp"
   },
   {
     "id": "V-278",
@@ -4445,7 +4445,7 @@
     "scenario_family": "",
     "original_id": "FG-010;#265",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-278.webp"
+    "reference_image": "images/styles/FG-278.webp"
   },
   {
     "id": "V-279",
@@ -4461,7 +4461,7 @@
     "scenario_family": "",
     "original_id": "FG-011;#281",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-279.webp"
+    "reference_image": "images/styles/FG-279.webp"
   },
   {
     "id": "V-280",
@@ -4477,7 +4477,7 @@
     "scenario_family": "",
     "original_id": "FG-012;#282",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-280.webp"
+    "reference_image": "images/styles/FG-280.webp"
   },
   {
     "id": "V-281",
@@ -4493,7 +4493,7 @@
     "scenario_family": "",
     "original_id": "FG-013;#283",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-281.webp"
+    "reference_image": "images/styles/FG-281.webp"
   },
   {
     "id": "V-282",
@@ -4509,7 +4509,7 @@
     "scenario_family": "",
     "original_id": "FG-014;#284",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-282.webp"
+    "reference_image": "images/styles/FG-282.webp"
   },
   {
     "id": "V-283",
@@ -4525,7 +4525,7 @@
     "scenario_family": "",
     "original_id": "FG-015;#285",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-283.webp"
+    "reference_image": "images/styles/FG-283.webp"
   },
   {
     "id": "V-284",
@@ -4541,7 +4541,7 @@
     "scenario_family": "",
     "original_id": "FG-016;#286",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-284.webp"
+    "reference_image": "images/styles/FG-284.webp"
   },
   {
     "id": "V-285",
@@ -4557,7 +4557,7 @@
     "scenario_family": "",
     "original_id": "FG-017;#323",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-285.webp"
+    "reference_image": "images/styles/FG-285.webp"
   },
   {
     "id": "V-286",
@@ -4573,7 +4573,7 @@
     "scenario_family": "",
     "original_id": "FG-018;#324",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-286.webp"
+    "reference_image": "images/styles/FG-286.webp"
   },
   {
     "id": "V-287",
@@ -4589,7 +4589,7 @@
     "scenario_family": "",
     "original_id": "FG-019;#325",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-287.webp"
+    "reference_image": "images/styles/FG-287.webp"
   },
   {
     "id": "V-288",
@@ -4605,7 +4605,7 @@
     "scenario_family": "",
     "original_id": "FG-020;#326",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-288.webp"
+    "reference_image": "images/styles/FG-288.webp"
   },
   {
     "id": "V-289",
@@ -4621,7 +4621,7 @@
     "scenario_family": "",
     "original_id": "FG-021;#327",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-289.webp"
+    "reference_image": "images/styles/FG-289.webp"
   },
   {
     "id": "V-290",
@@ -4637,7 +4637,7 @@
     "scenario_family": "",
     "original_id": "FG-022;#329",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-290.webp"
+    "reference_image": "images/styles/FG-290.webp"
   },
   {
     "id": "V-291",
@@ -4653,7 +4653,7 @@
     "scenario_family": "",
     "original_id": "FG-023;#330",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-291.webp"
+    "reference_image": "images/styles/FG-291.webp"
   },
   {
     "id": "V-292",
@@ -4669,7 +4669,7 @@
     "scenario_family": "",
     "original_id": "FG-024;#367",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-292.webp"
+    "reference_image": "images/styles/FG-292.webp"
   },
   {
     "id": "V-293",
@@ -4685,7 +4685,7 @@
     "scenario_family": "",
     "original_id": "FG-025;#368",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-293.webp"
+    "reference_image": "images/styles/FG-293.webp"
   },
   {
     "id": "V-294",
@@ -4701,7 +4701,7 @@
     "scenario_family": "",
     "original_id": "FH-001;#155",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-294.webp"
+    "reference_image": "images/styles/FG-294.webp"
   },
   {
     "id": "V-295",
@@ -4717,7 +4717,7 @@
     "scenario_family": "",
     "original_id": "FH-002;#156",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-295.webp"
+    "reference_image": "images/styles/FG-295.webp"
   },
   {
     "id": "V-296",
@@ -4733,7 +4733,7 @@
     "scenario_family": "",
     "original_id": "FH-003;#157",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-296.webp"
+    "reference_image": "images/styles/FG-296.webp"
   },
   {
     "id": "V-297",
@@ -4749,7 +4749,7 @@
     "scenario_family": "",
     "original_id": "FH-004;#158",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-297.webp"
+    "reference_image": "images/styles/FG-297.webp"
   },
   {
     "id": "V-298",
@@ -4765,7 +4765,7 @@
     "scenario_family": "",
     "original_id": "FH-005;#159",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-298.webp"
+    "reference_image": "images/styles/FG-298.webp"
   },
   {
     "id": "V-299",
@@ -4781,7 +4781,7 @@
     "scenario_family": "",
     "original_id": "FH-006;#160",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-299.webp"
+    "reference_image": "images/styles/FG-299.webp"
   },
   {
     "id": "V-300",
@@ -4797,7 +4797,7 @@
     "scenario_family": "",
     "original_id": "FH-007;#161",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-300.webp"
+    "reference_image": "images/styles/FG-300.webp"
   },
   {
     "id": "V-301",
@@ -4813,7 +4813,7 @@
     "scenario_family": "",
     "original_id": "FH-008;#162",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-301.webp"
+    "reference_image": "images/styles/FG-301.webp"
   },
   {
     "id": "V-302",
@@ -4829,7 +4829,7 @@
     "scenario_family": "",
     "original_id": "FH-009;#163",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-302.webp"
+    "reference_image": "images/styles/FG-302.webp"
   },
   {
     "id": "V-303",
@@ -4845,7 +4845,7 @@
     "scenario_family": "",
     "original_id": "FH-010;#164",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-303.webp"
+    "reference_image": "images/styles/FG-303.webp"
   },
   {
     "id": "V-304",
@@ -4861,7 +4861,7 @@
     "scenario_family": "",
     "original_id": "FH-011;#165",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-304.webp"
+    "reference_image": "images/styles/FG-304.webp"
   },
   {
     "id": "V-305",
@@ -4877,7 +4877,7 @@
     "scenario_family": "",
     "original_id": "FH-012;#166",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-305.webp"
+    "reference_image": "images/styles/FG-305.webp"
   },
   {
     "id": "V-306",
@@ -4893,7 +4893,7 @@
     "scenario_family": "",
     "original_id": "FH-013;#167",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-306.webp"
+    "reference_image": "images/styles/FG-306.webp"
   },
   {
     "id": "V-307",
@@ -4909,7 +4909,7 @@
     "scenario_family": "",
     "original_id": "FH-014;#168",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-307.webp"
+    "reference_image": "images/styles/FG-307.webp"
   },
   {
     "id": "V-308",
@@ -4925,7 +4925,7 @@
     "scenario_family": "",
     "original_id": "FH-015;#169",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-308.webp"
+    "reference_image": "images/styles/FG-308.webp"
   },
   {
     "id": "V-309",
@@ -4941,7 +4941,7 @@
     "scenario_family": "",
     "original_id": "FH-016;#170",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-309.webp"
+    "reference_image": "images/styles/FG-309.webp"
   },
   {
     "id": "V-310",
@@ -4957,7 +4957,7 @@
     "scenario_family": "",
     "original_id": "FH-017;#171",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-310.webp"
+    "reference_image": "images/styles/FG-310.webp"
   },
   {
     "id": "V-311",
@@ -4973,7 +4973,7 @@
     "scenario_family": "",
     "original_id": "FH-018;#172",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-311.webp"
+    "reference_image": "images/styles/FG-311.webp"
   },
   {
     "id": "V-312",
@@ -4989,7 +4989,7 @@
     "scenario_family": "",
     "original_id": "FH-019;#173",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-312.webp"
+    "reference_image": "images/styles/FG-312.webp"
   },
   {
     "id": "V-313",
@@ -5005,7 +5005,7 @@
     "scenario_family": "",
     "original_id": "FH-020;#174",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-313.webp"
+    "reference_image": "images/styles/FG-313.webp"
   },
   {
     "id": "V-314",
@@ -5021,7 +5021,7 @@
     "scenario_family": "",
     "original_id": "FH-021;#175",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-314.webp"
+    "reference_image": "images/styles/FG-314.webp"
   },
   {
     "id": "V-315",
@@ -5037,7 +5037,7 @@
     "scenario_family": "",
     "original_id": "FH-022;#176",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-315.webp"
+    "reference_image": "images/styles/FG-315.webp"
   },
   {
     "id": "V-316",
@@ -5053,7 +5053,7 @@
     "scenario_family": "",
     "original_id": "FH-023;#177",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-316.webp"
+    "reference_image": "images/styles/FG-316.webp"
   },
   {
     "id": "V-317",
@@ -5069,7 +5069,7 @@
     "scenario_family": "",
     "original_id": "FH-024;#178",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-317.webp"
+    "reference_image": "images/styles/FG-317.webp"
   },
   {
     "id": "V-318",
@@ -5085,7 +5085,7 @@
     "scenario_family": "",
     "original_id": "FH-025;#179",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-318.webp"
+    "reference_image": "images/styles/FG-318.webp"
   },
   {
     "id": "V-319",
@@ -5101,7 +5101,7 @@
     "scenario_family": "",
     "original_id": "FH-026;#180",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-319.webp"
+    "reference_image": "images/styles/FG-319.webp"
   },
   {
     "id": "V-320",
@@ -5117,7 +5117,7 @@
     "scenario_family": "",
     "original_id": "FH-027;#181",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-320.webp"
+    "reference_image": "images/styles/FG-320.webp"
   },
   {
     "id": "V-321",
@@ -5133,7 +5133,7 @@
     "scenario_family": "",
     "original_id": "FH-028;#182",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-321.webp"
+    "reference_image": "images/styles/FG-321.webp"
   },
   {
     "id": "V-322",
@@ -5149,7 +5149,7 @@
     "scenario_family": "",
     "original_id": "FH-029;#183",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-322.webp"
+    "reference_image": "images/styles/FG-322.webp"
   },
   {
     "id": "V-323",
@@ -5165,7 +5165,7 @@
     "scenario_family": "",
     "original_id": "FH-030;#184",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-323.webp"
+    "reference_image": "images/styles/FG-323.webp"
   },
   {
     "id": "V-324",
@@ -5181,7 +5181,7 @@
     "scenario_family": "",
     "original_id": "FH-031;#185",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-324.webp"
+    "reference_image": "images/styles/FG-324.webp"
   },
   {
     "id": "V-325",
@@ -5197,7 +5197,7 @@
     "scenario_family": "",
     "original_id": "FH-032;#186",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-325.webp"
+    "reference_image": "images/styles/FG-325.webp"
   },
   {
     "id": "V-326",
@@ -5213,7 +5213,7 @@
     "scenario_family": "",
     "original_id": "FH-033;#187",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-326.webp"
+    "reference_image": "images/styles/FG-326.webp"
   },
   {
     "id": "V-327",
@@ -5229,7 +5229,7 @@
     "scenario_family": "",
     "original_id": "FH-034;#196",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-327.webp"
+    "reference_image": "images/styles/FG-327.webp"
   },
   {
     "id": "V-328",
@@ -5245,7 +5245,7 @@
     "scenario_family": "",
     "original_id": "FH-035;#197",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-328.webp"
+    "reference_image": "images/styles/FG-328.webp"
   },
   {
     "id": "V-329",
@@ -5261,7 +5261,7 @@
     "scenario_family": "",
     "original_id": "FH-036;#198",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-329.webp"
+    "reference_image": "images/styles/FG-329.webp"
   },
   {
     "id": "V-330",
@@ -5277,7 +5277,7 @@
     "scenario_family": "",
     "original_id": "FH-037;#199",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-330.webp"
+    "reference_image": "images/styles/FG-330.webp"
   },
   {
     "id": "V-331",
@@ -5293,7 +5293,7 @@
     "scenario_family": "",
     "original_id": "FH-038;#200",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-331.webp"
+    "reference_image": "images/styles/FG-331.webp"
   },
   {
     "id": "V-332",
@@ -5309,7 +5309,7 @@
     "scenario_family": "",
     "original_id": "FH-039;#238",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-332.webp"
+    "reference_image": "images/styles/FG-332.webp"
   },
   {
     "id": "V-333",
@@ -5325,7 +5325,7 @@
     "scenario_family": "",
     "original_id": "FH-040;#244",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-333.webp"
+    "reference_image": "images/styles/FG-333.webp"
   },
   {
     "id": "V-334",
@@ -5341,7 +5341,7 @@
     "scenario_family": "",
     "original_id": "FH-041;#255",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-334.webp"
+    "reference_image": "images/styles/FG-334.webp"
   },
   {
     "id": "V-335",
@@ -5357,7 +5357,7 @@
     "scenario_family": "",
     "original_id": "FH-042;#259",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-335.webp"
+    "reference_image": "images/styles/FG-335.webp"
   },
   {
     "id": "V-336",
@@ -5373,7 +5373,7 @@
     "scenario_family": "",
     "original_id": "FH-043;#275",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-336.webp"
+    "reference_image": "images/styles/FG-336.webp"
   },
   {
     "id": "V-337",
@@ -5389,7 +5389,7 @@
     "scenario_family": "",
     "original_id": "FH-044;#331",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-337.webp"
+    "reference_image": "images/styles/FG-337.webp"
   },
   {
     "id": "V-338",
@@ -5405,7 +5405,7 @@
     "scenario_family": "",
     "original_id": "FI-001;#332",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-338.webp"
+    "reference_image": "images/styles/FG-338.webp"
   },
   {
     "id": "V-339",
@@ -5421,7 +5421,7 @@
     "scenario_family": "",
     "original_id": "FI-002;#333",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-339.webp"
+    "reference_image": "images/styles/FG-339.webp"
   },
   {
     "id": "V-340",
@@ -5437,7 +5437,7 @@
     "scenario_family": "",
     "original_id": "FI-003;#334",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-340.webp"
+    "reference_image": "images/styles/FG-340.webp"
   },
   {
     "id": "V-341",
@@ -5453,7 +5453,7 @@
     "scenario_family": "",
     "original_id": "FI-004;#335",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-341.webp"
+    "reference_image": "images/styles/FG-341.webp"
   },
   {
     "id": "V-342",
@@ -5469,7 +5469,7 @@
     "scenario_family": "",
     "original_id": "FI-005;#336",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-342.webp"
+    "reference_image": "images/styles/FG-342.webp"
   },
   {
     "id": "V-343",
@@ -5485,7 +5485,7 @@
     "scenario_family": "",
     "original_id": "FI-006;#337",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-343.webp"
+    "reference_image": "images/styles/FG-343.webp"
   },
   {
     "id": "V-344",
@@ -5501,7 +5501,7 @@
     "scenario_family": "",
     "original_id": "FI-007;#338",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-344.webp"
+    "reference_image": "images/styles/FG-344.webp"
   },
   {
     "id": "V-345",
@@ -5517,7 +5517,7 @@
     "scenario_family": "",
     "original_id": "FI-008;#339",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-345.webp"
+    "reference_image": "images/styles/FG-345.webp"
   },
   {
     "id": "V-346",
@@ -5533,7 +5533,7 @@
     "scenario_family": "",
     "original_id": "FI-009;#340",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-346.webp"
+    "reference_image": "images/styles/FG-346.webp"
   },
   {
     "id": "V-347",
@@ -5549,7 +5549,7 @@
     "scenario_family": "",
     "original_id": "FI-010;#341",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-347.webp"
+    "reference_image": "images/styles/FG-347.webp"
   },
   {
     "id": "V-348",
@@ -5565,7 +5565,7 @@
     "scenario_family": "",
     "original_id": "FI-011;#342",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-348.webp"
+    "reference_image": "images/styles/FG-348.webp"
   },
   {
     "id": "V-349",
@@ -5581,7 +5581,7 @@
     "scenario_family": "",
     "original_id": "FI-012;#343",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-349.webp"
+    "reference_image": "images/styles/FG-349.webp"
   },
   {
     "id": "V-350",
@@ -5597,7 +5597,7 @@
     "scenario_family": "",
     "original_id": "FI-013;#344",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-350.webp"
+    "reference_image": "images/styles/FG-350.webp"
   },
   {
     "id": "V-351",
@@ -5613,7 +5613,7 @@
     "scenario_family": "",
     "original_id": "FI-014;#345",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-351.webp"
+    "reference_image": "images/styles/FG-351.webp"
   },
   {
     "id": "V-352",
@@ -5629,7 +5629,7 @@
     "scenario_family": "",
     "original_id": "FI-015;#346",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-352.webp"
+    "reference_image": "images/styles/FG-352.webp"
   },
   {
     "id": "V-353",
@@ -5645,7 +5645,7 @@
     "scenario_family": "",
     "original_id": "FI-016;#347",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-353.webp"
+    "reference_image": "images/styles/FG-353.webp"
   },
   {
     "id": "V-354",
@@ -5661,7 +5661,7 @@
     "scenario_family": "",
     "original_id": "FI-017;#348",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-354.webp"
+    "reference_image": "images/styles/FG-354.webp"
   },
   {
     "id": "V-355",
@@ -5677,7 +5677,7 @@
     "scenario_family": "",
     "original_id": "FI-018;#349",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-355.webp"
+    "reference_image": "images/styles/FG-355.webp"
   },
   {
     "id": "V-356",
@@ -5693,7 +5693,7 @@
     "scenario_family": "",
     "original_id": "FI-019;#350",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-356.webp"
+    "reference_image": "images/styles/FG-356.webp"
   },
   {
     "id": "V-357",
@@ -5709,7 +5709,7 @@
     "scenario_family": "",
     "original_id": "FI-020;#351",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-357.webp"
+    "reference_image": "images/styles/FG-357.webp"
   },
   {
     "id": "V-358",
@@ -5725,7 +5725,7 @@
     "scenario_family": "",
     "original_id": "FI-021;#352",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-358.webp"
+    "reference_image": "images/styles/FG-358.webp"
   },
   {
     "id": "V-359",
@@ -5741,7 +5741,7 @@
     "scenario_family": "",
     "original_id": "FI-022;#353",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-359.webp"
+    "reference_image": "images/styles/FG-359.webp"
   },
   {
     "id": "V-360",
@@ -5757,7 +5757,7 @@
     "scenario_family": "",
     "original_id": "FI-023;#354",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-360.webp"
+    "reference_image": "images/styles/FG-360.webp"
   },
   {
     "id": "V-361",
@@ -5773,7 +5773,7 @@
     "scenario_family": "",
     "original_id": "FI-024;#355",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-361.webp"
+    "reference_image": "images/styles/FG-361.webp"
   },
   {
     "id": "V-362",
@@ -5789,7 +5789,7 @@
     "scenario_family": "",
     "original_id": "FI-025;#356",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-362.webp"
+    "reference_image": "images/styles/FG-362.webp"
   },
   {
     "id": "V-363",
@@ -5805,7 +5805,7 @@
     "scenario_family": "",
     "original_id": "FI-026;#357",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-363.webp"
+    "reference_image": "images/styles/FG-363.webp"
   },
   {
     "id": "V-364",
@@ -5821,7 +5821,7 @@
     "scenario_family": "",
     "original_id": "FI-027;#358",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-364.webp"
+    "reference_image": "images/styles/FG-364.webp"
   },
   {
     "id": "V-365",
@@ -5837,7 +5837,7 @@
     "scenario_family": "",
     "original_id": "FI-028;#359",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-365.webp"
+    "reference_image": "images/styles/FG-365.webp"
   },
   {
     "id": "V-366",
@@ -5853,7 +5853,7 @@
     "scenario_family": "",
     "original_id": "FI-029;#360",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-366.webp"
+    "reference_image": "images/styles/FG-366.webp"
   },
   {
     "id": "V-367",
@@ -5869,7 +5869,7 @@
     "scenario_family": "",
     "original_id": "FI-030;#361",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-367.webp"
+    "reference_image": "images/styles/FG-367.webp"
   },
   {
     "id": "V-368",
@@ -5885,7 +5885,7 @@
     "scenario_family": "",
     "original_id": "FI-031;#362",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-368.webp"
+    "reference_image": "images/styles/FG-368.webp"
   },
   {
     "id": "V-369",
@@ -5901,7 +5901,7 @@
     "scenario_family": "",
     "original_id": "FI-032;#363",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-369.webp"
+    "reference_image": "images/styles/FG-369.webp"
   },
   {
     "id": "V-370",
@@ -5917,7 +5917,7 @@
     "scenario_family": "",
     "original_id": "FI-033;#364",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-370.webp"
+    "reference_image": "images/styles/FG-370.webp"
   },
   {
     "id": "V-371",
@@ -5933,7 +5933,7 @@
     "scenario_family": "",
     "original_id": "FI-034;#365",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-371.webp"
+    "reference_image": "images/styles/FG-371.webp"
   },
   {
     "id": "V-372",
@@ -5949,7 +5949,7 @@
     "scenario_family": "",
     "original_id": "FI-035;#372",
     "source": "yang0/handraw-style STYLES.md",
-    "reference_image": "assets/styles/FG-372.webp"
+    "reference_image": "images/styles/FG-372.webp"
   },
   {
     "id": "V-373",
@@ -5965,7 +5965,7 @@
     "scenario_family": "",
     "original_id": "S-H001",
     "source": "本地生成参考图",
-    "reference_image": "assets/V-373.png"
+    "reference_image": "images/V-373.png"
   },
   {
     "id": "V-374",
@@ -5981,7 +5981,7 @@
     "scenario_family": "",
     "original_id": "S-H002",
     "source": "本地生成参考图",
-    "reference_image": "assets/V-374.png"
+    "reference_image": "images/V-374.png"
   },
   {
     "id": "V-375",
@@ -5997,7 +5997,7 @@
     "scenario_family": "",
     "original_id": "S-P001",
     "source": "本地生成参考图",
-    "reference_image": "assets/V-375.png"
+    "reference_image": "images/V-375.png"
   },
   {
     "id": "V-376",
@@ -6013,7 +6013,7 @@
     "scenario_family": "",
     "original_id": "S-R001",
     "source": "本地生成参考图",
-    "reference_image": "assets/V-376.png"
+    "reference_image": "images/V-376.png"
   },
   {
     "id": "V-377",
@@ -6029,7 +6029,7 @@
     "scenario_family": "",
     "original_id": "SC-001",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-001.webp"
+    "reference_image": "images/layouts/BS-001.webp"
   },
   {
     "id": "V-378",
@@ -6045,7 +6045,7 @@
     "scenario_family": "",
     "original_id": "SC-002",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-002.webp"
+    "reference_image": "images/layouts/BS-002.webp"
   },
   {
     "id": "V-379",
@@ -6061,7 +6061,7 @@
     "scenario_family": "",
     "original_id": "SC-003",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-003.webp"
+    "reference_image": "images/layouts/BS-003.webp"
   },
   {
     "id": "V-380",
@@ -6077,7 +6077,7 @@
     "scenario_family": "",
     "original_id": "SC-004",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-004.webp"
+    "reference_image": "images/layouts/BS-004.webp"
   },
   {
     "id": "V-381",
@@ -6093,7 +6093,7 @@
     "scenario_family": "",
     "original_id": "SC-005",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-005.webp"
+    "reference_image": "images/layouts/BS-005.webp"
   },
   {
     "id": "V-382",
@@ -6109,7 +6109,7 @@
     "scenario_family": "",
     "original_id": "SC-006",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-006.webp"
+    "reference_image": "images/layouts/BS-006.webp"
   },
   {
     "id": "V-383",
@@ -6125,7 +6125,7 @@
     "scenario_family": "",
     "original_id": "SC-007",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-007.webp"
+    "reference_image": "images/layouts/BS-007.webp"
   },
   {
     "id": "V-384",
@@ -6141,7 +6141,7 @@
     "scenario_family": "",
     "original_id": "SC-008",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-008.webp"
+    "reference_image": "images/layouts/BS-008.webp"
   },
   {
     "id": "V-385",
@@ -6157,7 +6157,7 @@
     "scenario_family": "",
     "original_id": "SC-009",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-009.webp"
+    "reference_image": "images/layouts/BS-009.webp"
   },
   {
     "id": "V-386",
@@ -6173,7 +6173,7 @@
     "scenario_family": "",
     "original_id": "SC-010",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-010.webp"
+    "reference_image": "images/layouts/BS-010.webp"
   },
   {
     "id": "V-387",
@@ -6189,7 +6189,7 @@
     "scenario_family": "",
     "original_id": "SC-011",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-011.webp"
+    "reference_image": "images/layouts/BS-011.webp"
   },
   {
     "id": "V-388",
@@ -6205,7 +6205,7 @@
     "scenario_family": "",
     "original_id": "SC-012",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-012.webp"
+    "reference_image": "images/layouts/BS-012.webp"
   },
   {
     "id": "V-389",
@@ -6221,7 +6221,7 @@
     "scenario_family": "",
     "original_id": "SC-014",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-013.webp"
+    "reference_image": "images/layouts/BS-013.webp"
   },
   {
     "id": "V-390",
@@ -6237,7 +6237,7 @@
     "scenario_family": "",
     "original_id": "SC-015",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-014.webp"
+    "reference_image": "images/layouts/BS-014.webp"
   },
   {
     "id": "V-391",
@@ -6253,7 +6253,7 @@
     "scenario_family": "",
     "original_id": "SC-016",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-015.webp"
+    "reference_image": "images/layouts/BS-015.webp"
   },
   {
     "id": "V-392",
@@ -6269,7 +6269,7 @@
     "scenario_family": "",
     "original_id": "SC-017",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-016.webp"
+    "reference_image": "images/layouts/BS-016.webp"
   },
   {
     "id": "V-393",
@@ -6285,7 +6285,7 @@
     "scenario_family": "",
     "original_id": "SC-018",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-017.webp"
+    "reference_image": "images/layouts/BS-017.webp"
   },
   {
     "id": "V-394",
@@ -6301,7 +6301,7 @@
     "scenario_family": "",
     "original_id": "SC-019",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-018.webp"
+    "reference_image": "images/layouts/BS-018.webp"
   },
   {
     "id": "V-395",
@@ -6317,7 +6317,7 @@
     "scenario_family": "",
     "original_id": "SC-020",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-019.webp"
+    "reference_image": "images/layouts/BS-019.webp"
   },
   {
     "id": "V-396",
@@ -6333,7 +6333,7 @@
     "scenario_family": "",
     "original_id": "SC-021",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-020.webp"
+    "reference_image": "images/layouts/BS-020.webp"
   },
   {
     "id": "V-397",
@@ -6349,7 +6349,7 @@
     "scenario_family": "",
     "original_id": "SC-022",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-021.webp"
+    "reference_image": "images/layouts/BS-021.webp"
   },
   {
     "id": "V-398",
@@ -6365,7 +6365,7 @@
     "scenario_family": "",
     "original_id": "SC-023",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-022.webp"
+    "reference_image": "images/layouts/BS-022.webp"
   },
   {
     "id": "V-399",
@@ -6381,7 +6381,7 @@
     "scenario_family": "",
     "original_id": "SC-024",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-023.webp"
+    "reference_image": "images/layouts/BS-023.webp"
   },
   {
     "id": "V-400",
@@ -6397,7 +6397,7 @@
     "scenario_family": "",
     "original_id": "SC-025",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-024.webp"
+    "reference_image": "images/layouts/BS-024.webp"
   },
   {
     "id": "V-401",
@@ -6413,7 +6413,7 @@
     "scenario_family": "",
     "original_id": "IG-001",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-025.webp"
+    "reference_image": "images/layouts/BS-025.webp"
   },
   {
     "id": "V-402",
@@ -6429,7 +6429,7 @@
     "scenario_family": "",
     "original_id": "IG-002",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-026.webp"
+    "reference_image": "images/layouts/BS-026.webp"
   },
   {
     "id": "V-403",
@@ -6445,7 +6445,7 @@
     "scenario_family": "",
     "original_id": "IG-003",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-027.webp"
+    "reference_image": "images/layouts/BS-027.webp"
   },
   {
     "id": "V-404",
@@ -6461,7 +6461,7 @@
     "scenario_family": "",
     "original_id": "IG-004",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-028.webp"
+    "reference_image": "images/layouts/BS-028.webp"
   },
   {
     "id": "V-405",
@@ -6477,7 +6477,7 @@
     "scenario_family": "",
     "original_id": "IG-005",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-029.webp"
+    "reference_image": "images/layouts/BS-029.webp"
   },
   {
     "id": "V-406",
@@ -6493,7 +6493,7 @@
     "scenario_family": "",
     "original_id": "IG-006",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-030.webp"
+    "reference_image": "images/layouts/BS-030.webp"
   },
   {
     "id": "V-407",
@@ -6509,7 +6509,7 @@
     "scenario_family": "",
     "original_id": "IG-007",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-031.webp"
+    "reference_image": "images/layouts/BS-031.webp"
   },
   {
     "id": "V-408",
@@ -6525,7 +6525,7 @@
     "scenario_family": "",
     "original_id": "IG-008",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-032.webp"
+    "reference_image": "images/layouts/BS-032.webp"
   },
   {
     "id": "V-409",
@@ -6541,7 +6541,7 @@
     "scenario_family": "",
     "original_id": "IG-009",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-033.webp"
+    "reference_image": "images/layouts/BS-033.webp"
   },
   {
     "id": "V-410",
@@ -6557,7 +6557,7 @@
     "scenario_family": "",
     "original_id": "IG-010",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-034.webp"
+    "reference_image": "images/layouts/BS-034.webp"
   },
   {
     "id": "V-411",
@@ -6573,7 +6573,7 @@
     "scenario_family": "",
     "original_id": "IG-011",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-035.webp"
+    "reference_image": "images/layouts/BS-035.webp"
   },
   {
     "id": "V-412",
@@ -6589,7 +6589,7 @@
     "scenario_family": "",
     "original_id": "IG-012",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-036.webp"
+    "reference_image": "images/layouts/BS-036.webp"
   },
   {
     "id": "V-413",
@@ -6605,7 +6605,7 @@
     "scenario_family": "",
     "original_id": "IG-013",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-037.webp"
+    "reference_image": "images/layouts/BS-037.webp"
   },
   {
     "id": "V-414",
@@ -6621,7 +6621,7 @@
     "scenario_family": "",
     "original_id": "IG-014",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-038.webp"
+    "reference_image": "images/layouts/BS-038.webp"
   },
   {
     "id": "V-415",
@@ -6637,7 +6637,7 @@
     "scenario_family": "",
     "original_id": "IG-015",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-039.webp"
+    "reference_image": "images/layouts/BS-039.webp"
   },
   {
     "id": "V-416",
@@ -6653,7 +6653,7 @@
     "scenario_family": "",
     "original_id": "IG-016",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-040.webp"
+    "reference_image": "images/layouts/BS-040.webp"
   },
   {
     "id": "V-417",
@@ -6669,7 +6669,7 @@
     "scenario_family": "",
     "original_id": "IG-017",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-041.webp"
+    "reference_image": "images/layouts/BS-041.webp"
   },
   {
     "id": "V-418",
@@ -6685,7 +6685,7 @@
     "scenario_family": "",
     "original_id": "IG-018",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-042.webp"
+    "reference_image": "images/layouts/BS-042.webp"
   },
   {
     "id": "V-419",
@@ -6701,7 +6701,7 @@
     "scenario_family": "",
     "original_id": "IG-019",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-043.webp"
+    "reference_image": "images/layouts/BS-043.webp"
   },
   {
     "id": "V-420",
@@ -6717,7 +6717,7 @@
     "scenario_family": "",
     "original_id": "IG-020",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-044.webp"
+    "reference_image": "images/layouts/BS-044.webp"
   },
   {
     "id": "V-421",
@@ -6733,7 +6733,7 @@
     "scenario_family": "",
     "original_id": "IG-021",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-045.webp"
+    "reference_image": "images/layouts/BS-045.webp"
   },
   {
     "id": "V-422",
@@ -6749,7 +6749,7 @@
     "scenario_family": "",
     "original_id": "IG-022",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-046.webp"
+    "reference_image": "images/layouts/BS-046.webp"
   },
   {
     "id": "V-423",
@@ -6765,7 +6765,7 @@
     "scenario_family": "",
     "original_id": "IG-023",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-047.webp"
+    "reference_image": "images/layouts/BS-047.webp"
   },
   {
     "id": "V-424",
@@ -6781,7 +6781,7 @@
     "scenario_family": "",
     "original_id": "IG-024",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-048.webp"
+    "reference_image": "images/layouts/BS-048.webp"
   },
   {
     "id": "V-425",
@@ -6797,7 +6797,7 @@
     "scenario_family": "",
     "original_id": "IG-025",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-049.webp"
+    "reference_image": "images/layouts/BS-049.webp"
   },
   {
     "id": "V-426",
@@ -6813,7 +6813,7 @@
     "scenario_family": "",
     "original_id": "IG-026",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-050.webp"
+    "reference_image": "images/layouts/BS-050.webp"
   },
   {
     "id": "V-427",
@@ -6829,7 +6829,7 @@
     "scenario_family": "",
     "original_id": "IG-027",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-051.webp"
+    "reference_image": "images/layouts/BS-051.webp"
   },
   {
     "id": "V-428",
@@ -6845,7 +6845,7 @@
     "scenario_family": "",
     "original_id": "IG-028",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-052.webp"
+    "reference_image": "images/layouts/BS-052.webp"
   },
   {
     "id": "V-429",
@@ -6861,7 +6861,7 @@
     "scenario_family": "",
     "original_id": "IG-029",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-053.webp"
+    "reference_image": "images/layouts/BS-053.webp"
   },
   {
     "id": "V-430",
@@ -6877,7 +6877,7 @@
     "scenario_family": "",
     "original_id": "IG-030",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-054.webp"
+    "reference_image": "images/layouts/BS-054.webp"
   },
   {
     "id": "V-431",
@@ -6893,7 +6893,7 @@
     "scenario_family": "",
     "original_id": "IG-031",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-055.webp"
+    "reference_image": "images/layouts/BS-055.webp"
   },
   {
     "id": "V-432",
@@ -6909,7 +6909,7 @@
     "scenario_family": "",
     "original_id": "IG-032",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-056.webp"
+    "reference_image": "images/layouts/BS-056.webp"
   },
   {
     "id": "V-433",
@@ -6925,7 +6925,7 @@
     "scenario_family": "",
     "original_id": "IG-033",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-057.webp"
+    "reference_image": "images/layouts/BS-057.webp"
   },
   {
     "id": "V-434",
@@ -6941,7 +6941,7 @@
     "scenario_family": "",
     "original_id": "IG-034",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-058.webp"
+    "reference_image": "images/layouts/BS-058.webp"
   },
   {
     "id": "V-435",
@@ -6957,7 +6957,7 @@
     "scenario_family": "",
     "original_id": "IG-035",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-059.webp"
+    "reference_image": "images/layouts/BS-059.webp"
   },
   {
     "id": "V-436",
@@ -6973,7 +6973,7 @@
     "scenario_family": "",
     "original_id": "IG-036",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-060.webp"
+    "reference_image": "images/layouts/BS-060.webp"
   },
   {
     "id": "V-437",
@@ -6989,7 +6989,7 @@
     "scenario_family": "",
     "original_id": "IG-037",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-061.webp"
+    "reference_image": "images/layouts/BS-061.webp"
   },
   {
     "id": "V-438",
@@ -7005,7 +7005,7 @@
     "scenario_family": "",
     "original_id": "IG-038",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-062.webp"
+    "reference_image": "images/layouts/BS-062.webp"
   },
   {
     "id": "V-439",
@@ -7021,7 +7021,7 @@
     "scenario_family": "",
     "original_id": "SB-001",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-063.webp"
+    "reference_image": "images/layouts/BS-063.webp"
   },
   {
     "id": "V-440",
@@ -7037,7 +7037,7 @@
     "scenario_family": "",
     "original_id": "SB-002",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-064.webp"
+    "reference_image": "images/layouts/BS-064.webp"
   },
   {
     "id": "V-441",
@@ -7053,7 +7053,7 @@
     "scenario_family": "",
     "original_id": "SB-003",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-065.webp"
+    "reference_image": "images/layouts/BS-065.webp"
   },
   {
     "id": "V-442",
@@ -7069,7 +7069,7 @@
     "scenario_family": "",
     "original_id": "SB-004",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-066.webp"
+    "reference_image": "images/layouts/BS-066.webp"
   },
   {
     "id": "V-443",
@@ -7085,7 +7085,7 @@
     "scenario_family": "",
     "original_id": "SB-005",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-067.webp"
+    "reference_image": "images/layouts/BS-067.webp"
   },
   {
     "id": "V-444",
@@ -7101,7 +7101,7 @@
     "scenario_family": "",
     "original_id": "SB-006",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-068.webp"
+    "reference_image": "images/layouts/BS-068.webp"
   },
   {
     "id": "V-445",
@@ -7117,7 +7117,7 @@
     "scenario_family": "",
     "original_id": "SB-007",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-069.webp"
+    "reference_image": "images/layouts/BS-069.webp"
   },
   {
     "id": "V-446",
@@ -7133,7 +7133,7 @@
     "scenario_family": "",
     "original_id": "SB-008",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-070.webp"
+    "reference_image": "images/layouts/BS-070.webp"
   },
   {
     "id": "V-447",
@@ -7149,7 +7149,7 @@
     "scenario_family": "",
     "original_id": "SB-009",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-071.webp"
+    "reference_image": "images/layouts/BS-071.webp"
   },
   {
     "id": "V-448",
@@ -7165,7 +7165,7 @@
     "scenario_family": "",
     "original_id": "SB-010",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-072.webp"
+    "reference_image": "images/layouts/BS-072.webp"
   },
   {
     "id": "V-449",
@@ -7181,7 +7181,7 @@
     "scenario_family": "",
     "original_id": "SB-011",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-073.webp"
+    "reference_image": "images/layouts/BS-073.webp"
   },
   {
     "id": "V-450",
@@ -7197,7 +7197,7 @@
     "scenario_family": "",
     "original_id": "SB-012",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-074.webp"
+    "reference_image": "images/layouts/BS-074.webp"
   },
   {
     "id": "V-451",
@@ -7213,7 +7213,7 @@
     "scenario_family": "",
     "original_id": "SB-013",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-075.webp"
+    "reference_image": "images/layouts/BS-075.webp"
   },
   {
     "id": "V-452",
@@ -7229,7 +7229,7 @@
     "scenario_family": "",
     "original_id": "SB-014",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-076.webp"
+    "reference_image": "images/layouts/BS-076.webp"
   },
   {
     "id": "V-453",
@@ -7245,7 +7245,7 @@
     "scenario_family": "",
     "original_id": "SB-015",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-077.webp"
+    "reference_image": "images/layouts/BS-077.webp"
   },
   {
     "id": "V-454",
@@ -7261,7 +7261,7 @@
     "scenario_family": "",
     "original_id": "SB-016",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-078.webp"
+    "reference_image": "images/layouts/BS-078.webp"
   },
   {
     "id": "V-455",
@@ -7277,7 +7277,7 @@
     "scenario_family": "",
     "original_id": "SB-017",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-079.webp"
+    "reference_image": "images/layouts/BS-079.webp"
   },
   {
     "id": "V-456",
@@ -7293,7 +7293,7 @@
     "scenario_family": "",
     "original_id": "SB-018",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-080.webp"
+    "reference_image": "images/layouts/BS-080.webp"
   },
   {
     "id": "V-457",
@@ -7309,7 +7309,7 @@
     "scenario_family": "",
     "original_id": "SB-019",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-081.webp"
+    "reference_image": "images/layouts/BS-081.webp"
   },
   {
     "id": "V-458",
@@ -7325,7 +7325,7 @@
     "scenario_family": "",
     "original_id": "SB-020",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-082.webp"
+    "reference_image": "images/layouts/BS-082.webp"
   },
   {
     "id": "V-459",
@@ -7341,7 +7341,7 @@
     "scenario_family": "",
     "original_id": "SB-021",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-083.webp"
+    "reference_image": "images/layouts/BS-083.webp"
   },
   {
     "id": "V-460",
@@ -7357,7 +7357,7 @@
     "scenario_family": "",
     "original_id": "SB-022",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-084.webp"
+    "reference_image": "images/layouts/BS-084.webp"
   },
   {
     "id": "V-461",
@@ -7373,7 +7373,7 @@
     "scenario_family": "",
     "original_id": "SB-023",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-085.webp"
+    "reference_image": "images/layouts/BS-085.webp"
   },
   {
     "id": "V-462",
@@ -7389,7 +7389,7 @@
     "scenario_family": "",
     "original_id": "SB-024",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-086.webp"
+    "reference_image": "images/layouts/BS-086.webp"
   },
   {
     "id": "V-463",
@@ -7405,7 +7405,7 @@
     "scenario_family": "",
     "original_id": "SB-025",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-087.webp"
+    "reference_image": "images/layouts/BS-087.webp"
   },
   {
     "id": "V-464",
@@ -7421,7 +7421,7 @@
     "scenario_family": "",
     "original_id": "SB-026",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-088.webp"
+    "reference_image": "images/layouts/BS-088.webp"
   },
   {
     "id": "V-465",
@@ -7437,7 +7437,7 @@
     "scenario_family": "",
     "original_id": "SB-027",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-089.webp"
+    "reference_image": "images/layouts/BS-089.webp"
   },
   {
     "id": "V-466",
@@ -7453,7 +7453,7 @@
     "scenario_family": "",
     "original_id": "SB-028",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-090.webp"
+    "reference_image": "images/layouts/BS-090.webp"
   },
   {
     "id": "V-467",
@@ -7469,7 +7469,7 @@
     "scenario_family": "",
     "original_id": "SB-029",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-091.webp"
+    "reference_image": "images/layouts/BS-091.webp"
   },
   {
     "id": "V-468",
@@ -7485,7 +7485,7 @@
     "scenario_family": "",
     "original_id": "SB-030",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-092.webp"
+    "reference_image": "images/layouts/BS-092.webp"
   },
   {
     "id": "V-469",
@@ -7501,7 +7501,7 @@
     "scenario_family": "",
     "original_id": "SB-031",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-093.webp"
+    "reference_image": "images/layouts/BS-093.webp"
   },
   {
     "id": "V-470",
@@ -7517,7 +7517,7 @@
     "scenario_family": "",
     "original_id": "SB-032",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-094.webp"
+    "reference_image": "images/layouts/BS-094.webp"
   },
   {
     "id": "V-471",
@@ -7533,7 +7533,7 @@
     "scenario_family": "",
     "original_id": "SB-033",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-095.webp"
+    "reference_image": "images/layouts/BS-095.webp"
   },
   {
     "id": "V-472",
@@ -7549,7 +7549,7 @@
     "scenario_family": "",
     "original_id": "SB-034",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-096.webp"
+    "reference_image": "images/layouts/BS-096.webp"
   },
   {
     "id": "V-473",
@@ -7565,7 +7565,7 @@
     "scenario_family": "",
     "original_id": "SB-035",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-097.webp"
+    "reference_image": "images/layouts/BS-097.webp"
   },
   {
     "id": "V-474",
@@ -7581,7 +7581,7 @@
     "scenario_family": "",
     "original_id": "SB-036",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-098.webp"
+    "reference_image": "images/layouts/BS-098.webp"
   },
   {
     "id": "V-475",
@@ -7597,7 +7597,7 @@
     "scenario_family": "",
     "original_id": "SB-037",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-099.webp"
+    "reference_image": "images/layouts/BS-099.webp"
   },
   {
     "id": "V-476",
@@ -7613,7 +7613,7 @@
     "scenario_family": "",
     "original_id": "SB-038",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-100.webp"
+    "reference_image": "images/layouts/BS-100.webp"
   },
   {
     "id": "V-477",
@@ -7629,7 +7629,7 @@
     "scenario_family": "",
     "original_id": "SB-039",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-101.webp"
+    "reference_image": "images/layouts/BS-101.webp"
   },
   {
     "id": "V-478",
@@ -7645,7 +7645,7 @@
     "scenario_family": "",
     "original_id": "SB-040",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-102.webp"
+    "reference_image": "images/layouts/BS-102.webp"
   },
   {
     "id": "V-479",
@@ -7661,7 +7661,7 @@
     "scenario_family": "",
     "original_id": "SB-041",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-103.webp"
+    "reference_image": "images/layouts/BS-103.webp"
   },
   {
     "id": "V-480",
@@ -7677,7 +7677,7 @@
     "scenario_family": "",
     "original_id": "SB-042",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-104.webp"
+    "reference_image": "images/layouts/BS-104.webp"
   },
   {
     "id": "V-481",
@@ -7693,7 +7693,7 @@
     "scenario_family": "",
     "original_id": "SB-043",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-105.webp"
+    "reference_image": "images/layouts/BS-105.webp"
   },
   {
     "id": "V-482",
@@ -7709,7 +7709,7 @@
     "scenario_family": "",
     "original_id": "SB-044",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-106.webp"
+    "reference_image": "images/layouts/BS-106.webp"
   },
   {
     "id": "V-483",
@@ -7725,7 +7725,7 @@
     "scenario_family": "",
     "original_id": "SB-045",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-107.webp"
+    "reference_image": "images/layouts/BS-107.webp"
   },
   {
     "id": "V-484",
@@ -7741,7 +7741,7 @@
     "scenario_family": "",
     "original_id": "SB-046",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-108.webp"
+    "reference_image": "images/layouts/BS-108.webp"
   },
   {
     "id": "V-485",
@@ -7757,7 +7757,7 @@
     "scenario_family": "",
     "original_id": "SB-047",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-109.webp"
+    "reference_image": "images/layouts/BS-109.webp"
   },
   {
     "id": "V-486",
@@ -7773,7 +7773,7 @@
     "scenario_family": "",
     "original_id": "SB-048",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-110.webp"
+    "reference_image": "images/layouts/BS-110.webp"
   },
   {
     "id": "V-487",
@@ -7789,7 +7789,7 @@
     "scenario_family": "",
     "original_id": "SB-049",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-111.webp"
+    "reference_image": "images/layouts/BS-111.webp"
   },
   {
     "id": "V-488",
@@ -7805,7 +7805,7 @@
     "scenario_family": "",
     "original_id": "SB-050",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-112.webp"
+    "reference_image": "images/layouts/BS-112.webp"
   },
   {
     "id": "V-489",
@@ -7821,7 +7821,7 @@
     "scenario_family": "",
     "original_id": "SB-051",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-113.webp"
+    "reference_image": "images/layouts/BS-113.webp"
   },
   {
     "id": "V-490",
@@ -7837,7 +7837,7 @@
     "scenario_family": "",
     "original_id": "SB-052",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-114.webp"
+    "reference_image": "images/layouts/BS-114.webp"
   },
   {
     "id": "V-491",
@@ -7853,7 +7853,7 @@
     "scenario_family": "",
     "original_id": "SB-053",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-115.webp"
+    "reference_image": "images/layouts/BS-115.webp"
   },
   {
     "id": "V-492",
@@ -7869,7 +7869,7 @@
     "scenario_family": "",
     "original_id": "SB-054",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-116.webp"
+    "reference_image": "images/layouts/BS-116.webp"
   },
   {
     "id": "V-493",
@@ -7885,7 +7885,7 @@
     "scenario_family": "",
     "original_id": "SB-055",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-117.webp"
+    "reference_image": "images/layouts/BS-117.webp"
   },
   {
     "id": "V-494",
@@ -7901,7 +7901,7 @@
     "scenario_family": "",
     "original_id": "SB-056",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-118.webp"
+    "reference_image": "images/layouts/BS-118.webp"
   },
   {
     "id": "V-495",
@@ -7917,7 +7917,7 @@
     "scenario_family": "",
     "original_id": "SB-057",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-119.webp"
+    "reference_image": "images/layouts/BS-119.webp"
   },
   {
     "id": "V-496",
@@ -7933,7 +7933,7 @@
     "scenario_family": "",
     "original_id": "SB-058",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-120.webp"
+    "reference_image": "images/layouts/BS-120.webp"
   },
   {
     "id": "V-497",
@@ -7949,7 +7949,7 @@
     "scenario_family": "",
     "original_id": "SB-059",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-121.webp"
+    "reference_image": "images/layouts/BS-121.webp"
   },
   {
     "id": "V-498",
@@ -7965,7 +7965,7 @@
     "scenario_family": "",
     "original_id": "SB-060",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-122.webp"
+    "reference_image": "images/layouts/BS-122.webp"
   },
   {
     "id": "V-499",
@@ -7981,7 +7981,7 @@
     "scenario_family": "",
     "original_id": "SB-061",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-123.webp"
+    "reference_image": "images/layouts/BS-123.webp"
   },
   {
     "id": "V-500",
@@ -7997,7 +7997,7 @@
     "scenario_family": "",
     "original_id": "SB-062",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-124.webp"
+    "reference_image": "images/layouts/BS-124.webp"
   },
   {
     "id": "V-501",
@@ -8013,7 +8013,7 @@
     "scenario_family": "",
     "original_id": "SB-063",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-125.webp"
+    "reference_image": "images/layouts/BS-125.webp"
   },
   {
     "id": "V-502",
@@ -8029,7 +8029,7 @@
     "scenario_family": "",
     "original_id": "SB-064",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-126.webp"
+    "reference_image": "images/layouts/BS-126.webp"
   },
   {
     "id": "V-503",
@@ -8045,7 +8045,7 @@
     "scenario_family": "",
     "original_id": "SB-065",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-127.webp"
+    "reference_image": "images/layouts/BS-127.webp"
   },
   {
     "id": "V-504",
@@ -8061,7 +8061,7 @@
     "scenario_family": "",
     "original_id": "SB-066",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-128.webp"
+    "reference_image": "images/layouts/BS-128.webp"
   },
   {
     "id": "V-505",
@@ -8077,7 +8077,7 @@
     "scenario_family": "",
     "original_id": "SB-067",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-129.webp"
+    "reference_image": "images/layouts/BS-129.webp"
   },
   {
     "id": "V-506",
@@ -8093,7 +8093,7 @@
     "scenario_family": "",
     "original_id": "SB-068",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-130.webp"
+    "reference_image": "images/layouts/BS-130.webp"
   },
   {
     "id": "V-507",
@@ -8109,7 +8109,7 @@
     "scenario_family": "",
     "original_id": "SB-069",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-131.webp"
+    "reference_image": "images/layouts/BS-131.webp"
   },
   {
     "id": "V-508",
@@ -8125,7 +8125,7 @@
     "scenario_family": "",
     "original_id": "SB-070",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-132.webp"
+    "reference_image": "images/layouts/BS-132.webp"
   },
   {
     "id": "V-509",
@@ -8141,7 +8141,7 @@
     "scenario_family": "",
     "original_id": "SB-071",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-133.webp"
+    "reference_image": "images/layouts/BS-133.webp"
   },
   {
     "id": "V-510",
@@ -8157,7 +8157,7 @@
     "scenario_family": "",
     "original_id": "IP-001",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-134.webp"
+    "reference_image": "images/layouts/BS-134.webp"
   },
   {
     "id": "V-511",
@@ -8173,7 +8173,7 @@
     "scenario_family": "",
     "original_id": "IP-002",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-135.webp"
+    "reference_image": "images/layouts/BS-135.webp"
   },
   {
     "id": "V-512",
@@ -8189,7 +8189,7 @@
     "scenario_family": "",
     "original_id": "IP-003",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-136.webp"
+    "reference_image": "images/layouts/BS-136.webp"
   },
   {
     "id": "V-513",
@@ -8205,7 +8205,7 @@
     "scenario_family": "",
     "original_id": "IP-004",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-137.webp"
+    "reference_image": "images/layouts/BS-137.webp"
   },
   {
     "id": "V-514",
@@ -8221,7 +8221,7 @@
     "scenario_family": "",
     "original_id": "IP-005",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-138.webp"
+    "reference_image": "images/layouts/BS-138.webp"
   },
   {
     "id": "V-515",
@@ -8237,7 +8237,7 @@
     "scenario_family": "",
     "original_id": "IP-006",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-139.webp"
+    "reference_image": "images/layouts/BS-139.webp"
   },
   {
     "id": "V-516",
@@ -8253,7 +8253,7 @@
     "scenario_family": "",
     "original_id": "IP-007",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-140.webp"
+    "reference_image": "images/layouts/BS-140.webp"
   },
   {
     "id": "V-517",
@@ -8269,7 +8269,7 @@
     "scenario_family": "",
     "original_id": "IP-008",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-141.webp"
+    "reference_image": "images/layouts/BS-141.webp"
   },
   {
     "id": "V-518",
@@ -8285,7 +8285,7 @@
     "scenario_family": "",
     "original_id": "IP-009",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-142.webp"
+    "reference_image": "images/layouts/BS-142.webp"
   },
   {
     "id": "V-519",
@@ -8301,7 +8301,7 @@
     "scenario_family": "",
     "original_id": "IP-010",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-143.webp"
+    "reference_image": "images/layouts/BS-143.webp"
   },
   {
     "id": "V-520",
@@ -8317,7 +8317,7 @@
     "scenario_family": "",
     "original_id": "IP-011",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-144.webp"
+    "reference_image": "images/layouts/BS-144.webp"
   },
   {
     "id": "V-521",
@@ -8333,7 +8333,7 @@
     "scenario_family": "",
     "original_id": "IP-012",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-145.webp"
+    "reference_image": "images/layouts/BS-145.webp"
   },
   {
     "id": "V-522",
@@ -8349,7 +8349,7 @@
     "scenario_family": "",
     "original_id": "IP-013",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-146.webp"
+    "reference_image": "images/layouts/BS-146.webp"
   },
   {
     "id": "V-523",
@@ -8365,7 +8365,7 @@
     "scenario_family": "",
     "original_id": "EC-001",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-147.webp"
+    "reference_image": "images/layouts/BS-147.webp"
   },
   {
     "id": "V-524",
@@ -8381,7 +8381,7 @@
     "scenario_family": "",
     "original_id": "EC-002",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-148.webp"
+    "reference_image": "images/layouts/BS-148.webp"
   },
   {
     "id": "V-525",
@@ -8397,7 +8397,7 @@
     "scenario_family": "",
     "original_id": "EC-003",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-149.webp"
+    "reference_image": "images/layouts/BS-149.webp"
   },
   {
     "id": "V-526",
@@ -8413,7 +8413,7 @@
     "scenario_family": "",
     "original_id": "EC-004",
     "source": "yang0/handraw-style LAYOUTS.md",
-    "reference_image": "assets/layouts/BS-150.webp"
+    "reference_image": "images/layouts/BS-150.webp"
   },
   {
     "id": "V-527",
@@ -8445,7 +8445,7 @@
     "scenario_family": "",
     "original_id": "C-01",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-001.webp"
+    "reference_image": "images/brand/PP-001.webp"
   },
   {
     "id": "V-529",
@@ -8461,7 +8461,7 @@
     "scenario_family": "",
     "original_id": "C-02",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-002.webp"
+    "reference_image": "images/brand/PP-002.webp"
   },
   {
     "id": "V-530",
@@ -8477,7 +8477,7 @@
     "scenario_family": "",
     "original_id": "C-03",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-003.webp"
+    "reference_image": "images/brand/PP-003.webp"
   },
   {
     "id": "V-531",
@@ -8493,7 +8493,7 @@
     "scenario_family": "",
     "original_id": "C-04",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-004.webp"
+    "reference_image": "images/brand/PP-004.webp"
   },
   {
     "id": "V-532",
@@ -8509,7 +8509,7 @@
     "scenario_family": "",
     "original_id": "C-05",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-005.webp"
+    "reference_image": "images/brand/PP-005.webp"
   },
   {
     "id": "V-533",
@@ -8525,7 +8525,7 @@
     "scenario_family": "",
     "original_id": "C-06",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-006.webp"
+    "reference_image": "images/brand/PP-006.webp"
   },
   {
     "id": "V-534",
@@ -8541,7 +8541,7 @@
     "scenario_family": "",
     "original_id": "C-07",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-007.webp"
+    "reference_image": "images/brand/PP-007.webp"
   },
   {
     "id": "V-535",
@@ -8557,7 +8557,7 @@
     "scenario_family": "",
     "original_id": "C-08",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-008.webp"
+    "reference_image": "images/brand/PP-008.webp"
   },
   {
     "id": "V-536",
@@ -8573,7 +8573,7 @@
     "scenario_family": "",
     "original_id": "C-09",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-009.webp"
+    "reference_image": "images/brand/PP-009.webp"
   },
   {
     "id": "V-537",
@@ -8589,7 +8589,7 @@
     "scenario_family": "",
     "original_id": "C-10",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-010.webp"
+    "reference_image": "images/brand/PP-010.webp"
   },
   {
     "id": "V-538",
@@ -8605,7 +8605,7 @@
     "scenario_family": "",
     "original_id": "C-11",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-011.webp"
+    "reference_image": "images/brand/PP-011.webp"
   },
   {
     "id": "V-539",
@@ -8621,7 +8621,7 @@
     "scenario_family": "",
     "original_id": "C-12",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-012.webp"
+    "reference_image": "images/brand/PP-012.webp"
   },
   {
     "id": "V-540",
@@ -8637,7 +8637,7 @@
     "scenario_family": "",
     "original_id": "C-13",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-013.webp"
+    "reference_image": "images/brand/PP-013.webp"
   },
   {
     "id": "V-541",
@@ -8653,7 +8653,7 @@
     "scenario_family": "",
     "original_id": "C-14",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-014.webp"
+    "reference_image": "images/brand/PP-014.webp"
   },
   {
     "id": "V-542",
@@ -8669,7 +8669,7 @@
     "scenario_family": "",
     "original_id": "C-15",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-015.webp"
+    "reference_image": "images/brand/PP-015.webp"
   },
   {
     "id": "V-543",
@@ -8685,7 +8685,7 @@
     "scenario_family": "",
     "original_id": "C-16",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-016.webp"
+    "reference_image": "images/brand/PP-016.webp"
   },
   {
     "id": "V-544",
@@ -8701,7 +8701,7 @@
     "scenario_family": "",
     "original_id": "C-17",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-017.webp"
+    "reference_image": "images/brand/PP-017.webp"
   },
   {
     "id": "V-545",
@@ -8717,7 +8717,7 @@
     "scenario_family": "",
     "original_id": "C-18",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-018.webp"
+    "reference_image": "images/brand/PP-018.webp"
   },
   {
     "id": "V-546",
@@ -8733,7 +8733,7 @@
     "scenario_family": "",
     "original_id": "C-19",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-019.webp"
+    "reference_image": "images/brand/PP-019.webp"
   },
   {
     "id": "V-547",
@@ -8749,7 +8749,7 @@
     "scenario_family": "",
     "original_id": "C-20",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-020.webp"
+    "reference_image": "images/brand/PP-020.webp"
   },
   {
     "id": "V-548",
@@ -8765,7 +8765,7 @@
     "scenario_family": "",
     "original_id": "C-21",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-021.webp"
+    "reference_image": "images/brand/PP-021.webp"
   },
   {
     "id": "V-549",
@@ -8781,7 +8781,7 @@
     "scenario_family": "",
     "original_id": "C-22",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-022.webp"
+    "reference_image": "images/brand/PP-022.webp"
   },
   {
     "id": "V-550",
@@ -8797,7 +8797,7 @@
     "scenario_family": "",
     "original_id": "C-23",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-023.webp"
+    "reference_image": "images/brand/PP-023.webp"
   },
   {
     "id": "V-551",
@@ -8813,7 +8813,7 @@
     "scenario_family": "",
     "original_id": "C-24",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-024.webp"
+    "reference_image": "images/brand/PP-024.webp"
   },
   {
     "id": "V-552",
@@ -8829,7 +8829,7 @@
     "scenario_family": "",
     "original_id": "C-25",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-025.webp"
+    "reference_image": "images/brand/PP-025.webp"
   },
   {
     "id": "V-553",
@@ -8845,7 +8845,7 @@
     "scenario_family": "",
     "original_id": "C-26",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-026.webp"
+    "reference_image": "images/brand/PP-026.webp"
   },
   {
     "id": "V-554",
@@ -8861,7 +8861,7 @@
     "scenario_family": "",
     "original_id": "C-27",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-027.webp"
+    "reference_image": "images/brand/PP-027.webp"
   },
   {
     "id": "V-555",
@@ -8877,7 +8877,7 @@
     "scenario_family": "",
     "original_id": "C-28",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-028.webp"
+    "reference_image": "images/brand/PP-028.webp"
   },
   {
     "id": "V-556",
@@ -8893,7 +8893,7 @@
     "scenario_family": "",
     "original_id": "C-29",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-029.webp"
+    "reference_image": "images/brand/PP-029.webp"
   },
   {
     "id": "V-557",
@@ -8909,7 +8909,7 @@
     "scenario_family": "",
     "original_id": "C-30",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-030.webp"
+    "reference_image": "images/brand/PP-030.webp"
   },
   {
     "id": "V-558",
@@ -8925,7 +8925,7 @@
     "scenario_family": "",
     "original_id": "C-31",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-031.webp"
+    "reference_image": "images/brand/PP-031.webp"
   },
   {
     "id": "V-559",
@@ -8941,7 +8941,7 @@
     "scenario_family": "",
     "original_id": "C-32",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-032.webp"
+    "reference_image": "images/brand/PP-032.webp"
   },
   {
     "id": "V-560",
@@ -8957,7 +8957,7 @@
     "scenario_family": "",
     "original_id": "C-33",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-033.webp"
+    "reference_image": "images/brand/PP-033.webp"
   },
   {
     "id": "V-561",
@@ -8973,7 +8973,7 @@
     "scenario_family": "",
     "original_id": "C-34",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-034.webp"
+    "reference_image": "images/brand/PP-034.webp"
   },
   {
     "id": "V-562",
@@ -8989,7 +8989,7 @@
     "scenario_family": "",
     "original_id": "C-35",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-035.webp"
+    "reference_image": "images/brand/PP-035.webp"
   },
   {
     "id": "V-563",
@@ -9005,7 +9005,7 @@
     "scenario_family": "",
     "original_id": "C-36",
     "source": "yang0/handraw-style COLORS.md",
-    "reference_image": "assets/brand/PP-036.webp"
+    "reference_image": "images/brand/PP-036.webp"
   },
   {
     "id": "V-564",
@@ -9101,7 +9101,7 @@
     "scenario_family": "电商主图",
     "original_id": "case-113",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-001.jpg"
+    "reference_image": "images/templates/YM-001.jpg"
   },
   {
     "id": "V-570",
@@ -9117,7 +9117,7 @@
     "scenario_family": "电商主图",
     "original_id": "case-114",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-002.jpg"
+    "reference_image": "images/templates/YM-002.jpg"
   },
   {
     "id": "V-571",
@@ -9133,7 +9133,7 @@
     "scenario_family": "海报",
     "original_id": "case-115",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-003.jpg"
+    "reference_image": "images/templates/YM-003.jpg"
   },
   {
     "id": "V-572",
@@ -9149,7 +9149,7 @@
     "scenario_family": "电商主图",
     "original_id": "case-116",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-004.jpg"
+    "reference_image": "images/templates/YM-004.jpg"
   },
   {
     "id": "V-573",
@@ -9165,7 +9165,7 @@
     "scenario_family": "电商主图",
     "original_id": "case-117",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-005.jpg"
+    "reference_image": "images/templates/YM-005.jpg"
   },
   {
     "id": "V-574",
@@ -9181,7 +9181,7 @@
     "scenario_family": "电商主图",
     "original_id": "case-118",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-006.jpg"
+    "reference_image": "images/templates/YM-006.jpg"
   },
   {
     "id": "V-575",
@@ -9197,7 +9197,7 @@
     "scenario_family": "电商主图",
     "original_id": "case-1",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-007.jpg"
+    "reference_image": "images/templates/YM-007.jpg"
   },
   {
     "id": "V-576",
@@ -9213,7 +9213,7 @@
     "scenario_family": "电商主图",
     "original_id": "case-152",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-008.jpg"
+    "reference_image": "images/templates/YM-008.jpg"
   },
   {
     "id": "V-577",
@@ -9229,7 +9229,7 @@
     "scenario_family": "电商主图",
     "original_id": "case-153",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-009.jpg"
+    "reference_image": "images/templates/YM-009.jpg"
   },
   {
     "id": "V-578",
@@ -9245,7 +9245,7 @@
     "scenario_family": "电商主图",
     "original_id": "case-154",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-010.jpg"
+    "reference_image": "images/templates/YM-010.jpg"
   },
   {
     "id": "V-579",
@@ -9261,7 +9261,7 @@
     "scenario_family": "UI / 信息图",
     "original_id": "case-155",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-011.jpg"
+    "reference_image": "images/templates/YM-011.jpg"
   },
   {
     "id": "V-580",
@@ -9277,7 +9277,7 @@
     "scenario_family": "电商主图",
     "original_id": "case-156",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-012.jpg"
+    "reference_image": "images/templates/YM-012.jpg"
   },
   {
     "id": "V-581",
@@ -9293,7 +9293,7 @@
     "scenario_family": "海报",
     "original_id": "case-90",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-013.jpg"
+    "reference_image": "images/templates/YM-013.jpg"
   },
   {
     "id": "V-582",
@@ -9309,7 +9309,7 @@
     "scenario_family": "角色与品牌",
     "original_id": "case-112",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-014.jpg"
+    "reference_image": "images/templates/YM-014.jpg"
   },
   {
     "id": "V-583",
@@ -9325,7 +9325,7 @@
     "scenario_family": "UI / 信息图",
     "original_id": "case-108",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-015.jpg"
+    "reference_image": "images/templates/YM-015.jpg"
   },
   {
     "id": "V-584",
@@ -9341,7 +9341,7 @@
     "scenario_family": "角色与品牌",
     "original_id": "case-107",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-016.jpg"
+    "reference_image": "images/templates/YM-016.jpg"
   },
   {
     "id": "V-585",
@@ -9357,7 +9357,7 @@
     "scenario_family": "海报",
     "original_id": "case-166",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-017.jpg"
+    "reference_image": "images/templates/YM-017.jpg"
   },
   {
     "id": "V-586",
@@ -9373,7 +9373,7 @@
     "scenario_family": "海报",
     "original_id": "case-167",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-018.jpg"
+    "reference_image": "images/templates/YM-018.jpg"
   },
   {
     "id": "V-587",
@@ -9389,7 +9389,7 @@
     "scenario_family": "广告创意",
     "original_id": "case-143",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-019.jpg"
+    "reference_image": "images/templates/YM-019.jpg"
   },
   {
     "id": "V-588",
@@ -9405,6 +9405,6 @@
     "scenario_family": "广告创意",
     "original_id": "case-17",
     "source": "EvoLinkAI/awesome-gpt-image-2-API-and-Prompts",
-    "reference_image": "assets/templates/YM-020.jpg"
+    "reference_image": "images/templates/YM-020.jpg"
   }
 ]

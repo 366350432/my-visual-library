@@ -13,7 +13,7 @@
 | `status` | 是 | `active` / `draft` / `deprecated` | 草稿不主动推荐，废弃保留行 |
 | `aliases` | 否 | 分号分隔 | 历史编号或常用别名 |
 | `source` | 否 | 文本 / URL | 来源，方便追溯 |
-| `reference_image` | 否 | 仓库相对路径 | 如 `assets/styles/S-H001.png` |
+| `reference_image` | 否 | 仓库相对路径 | 如 `images/styles/S-H001.png` |
 
 ## 风格 `styles.csv`
 
