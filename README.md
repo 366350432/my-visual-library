@@ -2,9 +2,23 @@
 
 一个**从零新建**的库：把 `yang0/handraw-style`（小林漫画那套）和 awesome 开源仓库的内容拉进来，重新编号、重新分类，揉成一套自己的库。
 
-不是原库的副本，也不是在旧骨架上打补丁。上游文件只放在 `_vendor/` 本地只读，已 gitignore，不会进你的仓库；进入 `catalog/entries.csv` 的 588 条都是重新编号、重新分类后的版本。
+不是原库的副本，也不是在旧骨架上打补丁。上游文件只放在 `_vendor/` 本地只读，已 gitignore，不会进你的仓库。
 
-## 数据规模
+库分两层：**调用层**是你的四分类（BS/FG/PP/YM），负责真正出图；**检索层**是融合目录 `V-001`～`V-588`，负责找灵感。两层互不改写，详细规则见 [`SKILL.md`](SKILL.md)。
+
+## 两层结构
+
+| 层 | 分类 | 库码 | 数据源 | 现存条目 |
+| :--- | :--- | :--- | :--- | ---: |
+| 调用层 | 版式结构库 | `BS` | `catalog/layouts.csv` | 151 |
+| 调用层 | 风格质感库 | `FG` | `catalog/styles.csv` | 376 |
+| 调用层 | 品牌资产库 | `PP` | `catalog/colors.csv` | 40 |
+| 调用层 | 运营场景模板库 | `YM` | `catalog/templates.csv` | 21 |
+| 检索层 | 融合目录 A～I | `V` | `catalog/entries.csv` | 588 |
+
+品牌资产库目前只有 36 个标准色 + 4 条 draft 占位（产品多角度、人物形象、品牌字体、卖点图标）。真实产品精修图、LOGO、固定人物形象需要你提供后归档进去，Skill 会明确提示"需用真实素材垫图"，不会假装库里有。
+
+## 数据规模（检索层）
 
 | 类目 | 名称 | 条目 |
 | :--- | :--- | ---: |
@@ -39,14 +53,25 @@
 ```text
 my-visual-library/
 ├─ README.md
-├─ SKILL.md                 # 给 AI 的调用规则
-├─ GALLERY.md               # 588 条完整目录，按 A～I 分组
+├─ SKILL.md                 # 给 AI 的调用规则：模式 A / B+C + 四库调用
+├─ METHOD.md                # 库的设计方法
+├─ GALLERY.md               # 检索层：588 条完整目录，按 A～I 分组
+├─ INDEX.md                 # 调用层：四库总索引
+├─ STYLES.md / LAYOUTS.md / COLORS.md / TEMPLATES.md   # 四库图鉴，生成物
 ├─ catalog/
-│  └─ entries.csv           # 唯一数据源
+│  ├─ entries.csv           # 检索层唯一数据源
+│  ├─ styles.csv            # 风格质感库 FG
+│  ├─ layouts.csv           # 版式结构库 BS
+│  ├─ colors.csv            # 品牌资产库 PP
+│  ├─ templates.csv         # 运营场景模板库 YM
+│  └─ schema.md             # 字段规范
 ├─ references/
 │  ├─ TAXONOMY.md           # 融合分类规则
-│  └─ entries.json          # 机器索引
-├─ scripts/build.py         # 校验 + 生成三个生成物
+│  ├─ entries.json          # 检索层机器索引
+│  └─ {styles,layouts,colors,templates}.json
+├─ scripts/
+│  ├─ build.py              # 检索层校验 + 生成
+│  └─ build_catalog.py      # 调用层校验 + 生成
 ├─ gallery/index.html       # 离线检索页，双击即可打开
 ├─ assets/                  # 参考图，按编号命名
 ├─ _vendor/                 # 上游只读，gitignore
@@ -55,21 +80,34 @@ my-visual-library/
 
 ## 怎么用
 
-装成 Skill 后，报编号或类目即可：
+装成 Skill 后，三条入口：
+
+**模式 A · 专业反推**（给懂设计的人）
+
+```text
+反推这张图，只反推光影和产品质感
+```
+
+输出全维度或局部反推表 + 完整中英双语提示词，满意的可以说"更新参考库"归档。
+
+**模式 B+C · 一站式**（全角色可用）
+
+```text
+一站式做一张母婴洗衣液平销主图，走参考库出 3 套方案
+```
+
+先采集六项信息（产品 / 品牌 / 目标人群 / 投放场景 / 卖点文案 / 视觉方向），并确认是否垫图；再从四库里出 3 套差异化策划，你只回复序号。定稿后必须你说"生成"才出图，交付时附七分区评审表，改动按"分区 + 要求"定位。
+
+**检索层 · 找灵感**
 
 ```text
 V-185，主题：一只猫在窗台晒太阳
-```
-
-或者按类目找：
-
-```text
 从 E 类国潮文化与传统里挑一个风格，主题：中秋礼盒
 ```
 
 AI 会按 `SKILL.md` 输出中英双语提示词，并给出上游原编号供你核对。
 
-想自己翻库，直接双击 `gallery/index.html`：支持按 A～I 类目切换、搜编号/名称/提示词/上游原编号，离线可用。
+想自己翻库，直接双击 `gallery/index.html`：支持按 A～I 类目切换、搜编号/名称/提示词/上游原编号，离线可用。四库图鉴在 `INDEX.md` 里逐个链接。
 
 ## 参考图
 
@@ -86,12 +124,13 @@ AI 会按 `SKILL.md` 输出中英双语提示词，并给出上游原编号供�
 
 ## 怎么改
 
-1. 编辑 `catalog/entries.csv`，新增行用 `V-589` 起；
-2. 参考图放进 `assets/`，文件名用编号，如 `V-589.png`；
-3. 跑 `python scripts/build.py --check` 只校验，或 `python scripts/build.py` 校验并重建 `GALLERY.md`、`entries.json`、`gallery/index.html`；
-4. 提交 Git。
+1. 判断归档到哪层：四库走 `catalog/{styles,layouts,colors,templates}.csv`，检索层走 `catalog/entries.csv`；
+2. 新编号取该类最大值 +1：`BS-152`、`FG-377`、`PP-041`、`YM-021`、`V-589`；已发布编号不复用；
+3. 参考图放进 `assets/`，文件名用编号，如 `V-589.png`；
+4. 两个脚本都跑一遍：`python scripts/build.py` 和 `python scripts/build_catalog.py`，加 `--check` 可只校验；
+5. 确认无误后提交 Git。
 
-校验会检查编号连续且不重复、类目 A～I 与名称一致、来源与原编号齐全、中英提示词不双空。
+校验会检查编号格式与重复、必填字段、状态值、色值、画幅比例、参考图是否存在；检索层还会检查编号连续、类目 A～I 与名称一致、来源与原编号齐全。
 
 `_vendor/` 永远只读，不要手改，也不要提交。
 

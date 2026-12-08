@@ -24,7 +24,7 @@
 
 ## 编号与字段
 
-统一目录 `UNIFIED.md` / `catalog/unified.csv` 中，每条记录包含：
+检索层目录 `GALLERY.md` / `catalog/entries.csv` 中，每条记录包含：
 
 - `id`：新编号 `V-001` 起，稳定序号。
 - `fused_category`：融合类目码 A～I。
@@ -37,7 +37,8 @@
 
 ## 与四库的关系
 
-四库（BS/FG/PP/YM）是**调用层**：出图时报编号用。
-融合分类（A～I）是**检索层**：找参考、找灵感、决定用哪个风格编号时用。
+四库（BS/FG/PP/YM）是**调用层**：出图、垫图、套模板时用，数据在 `catalog/{layouts,styles,colors,templates}.csv`。
+融合分类（A～I）是**检索层**：找参考、找灵感、决定用哪个风格编号时用，数据在 `catalog/entries.csv`。
 
 两者不互相改写。四库的 `category` 仍保留小林原分类码与 awesome 场景分类，融合分类只是另加一层视图。
+两套模式都写在 `SKILL.md` 里：模式 A 做专业反推，模式 B+C 做一站式策划并调用四库。
