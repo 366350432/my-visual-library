@@ -22,6 +22,18 @@
 | 一站式出图不知道选什么 | **模式 B+C**：六项采集 → 三套差异化方案 → 你只回序号 → 说"生成"才出图。 |
 | 改图牵一发动全身 | **七分区评审表**：改动按"分区 + 要求"定位，不破坏已通过的部分。 |
 
+## 效果预览
+
+| 松弛钢笔速写 `V-373` | 彩色蜡笔 `V-374` | 克莱因蓝海报 `V-375` | 胶片人像 `V-376` |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/V-373.png" width="180" alt="V-373"> | <img src="assets/V-374.png" width="180" alt="V-374"> | <img src="assets/V-375.png" width="180" alt="V-375"> | <img src="assets/V-376.png" width="180" alt="V-376"> |
+
+| 风格 `FG-001` Gemma Correll | 模板 `YM-018` Pastel Jellyfish Poster |
+| :---: | :---: |
+| <img src="assets/styles/FG-001.webp" width="220" alt="FG-001"> | <img src="assets/templates/YM-018.jpg" width="220" alt="YM-018"> |
+
+以上图片都在仓库 `assets/` 目录里，GitHub 上可直接点开。全部 693 张按编号存放，路径规则见 [`MANIFEST.md`](MANIFEST.md)。
+
 ## 两层结构
 
 | 层 | 分类 | 库码 | 数据源 | 条目 | 参考图 |
@@ -69,13 +81,22 @@ V-185，主题：一只猫在窗台晒太阳
 从 E 类国潮文化与传统里挑一个风格，主题：中秋礼盒
 ```
 
-**本地画廊（双击即用，不用起服务）**
+## 本地画廊怎么看
 
-- `gallery/index.html`：本库的融合检索页，按 A～I 类目切换、搜编号/名称/提示词/上游原编号，离线可用。
-- `gallery/upstream/index.html`：上游小林原版画廊，6 个页面——风格总览、版式、色彩、资产、教程、角色。页面里的图片路径已改成指向本库 `assets/` 的新编号文件，587 处引用全部校验存在；缩略图脚本内嵌 base64，无需联网。
-- 四库图鉴入口在 [`INDEX.md`](INDEX.md)。
+先说明一件事：**GitHub 网页不会执行 `gallery/*.html`**。你点开只会看到 HTML 源码，图片也不会渲染——这不是图没上传，是 GitHub 的 blob 页面本来就不跑网页。
 
-两个画廊都在 `gallery/` 下，检索页顶部有跳到上游画廊的链接。
+仓库里实际有 **693 张图**，都在 `assets/`，在 GitHub 上直接点文件就能看。要看完整画廊，三种方式：
+
+1. **克隆到本地，双击** `gallery/index.html` 或 `gallery/upstream/index.html`，不需要起服务。
+2. **开启 GitHub Pages**：仓库 `Settings → Pages → Source: Deploy from a branch → main / (root) → Save`。根目录的 `index.html` 会自动跳到检索页，之后访问 `https://366350432.github.io/my-visual-library/` 即可在线看。
+3. 直接在 GitHub 上浏览 `assets/` 目录，按编号找图。
+
+两个画廊的分工：
+
+- `gallery/index.html`：本库融合检索页，按 A～I 类目切换、搜编号/名称/提示词/上游原编号。
+- `gallery/upstream/index.html`：上游小林原版画廊，6 页——风格总览、版式、色彩、资产、教程、角色。图片路径已改指本库 `assets/`，587 处引用全部校验存在；缩略图内嵌 base64，离线可刷。
+
+四库图鉴入口在 [`INDEX.md`](INDEX.md)。
 
 ## 仓库结构
 
