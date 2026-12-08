@@ -41,6 +41,13 @@
 
 `_vendor/` 保存完整上游副本，只读且 gitignore；`prompts/` 是筛选后随仓库发布的原文。
 
+## 本地画廊
+
+| 页面 | 内容 |
+| :--- | :--- |
+| `gallery/index.html` | 本库融合检索页，由 `scripts/build.py` 生成 |
+| `gallery/upstream/index.html` 等 6 页 | 小林原版画廊（风格 / 版式 / 色彩 / 资产 / 教程 / 角色），图片路径已重指向本库 `assets/`，587 处引用校验通过 |
+
 ## 校验
 
 ```bash

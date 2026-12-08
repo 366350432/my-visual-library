@@ -41,7 +41,10 @@ Keep the repository root intact: `SKILL.md`, `assets/`, `prompts/` and
   confirm before generation → seven-section review sheet.
 - **Retrieval**: call `V-185` or a category such as `E` and get bilingual prompts.
 
-Open `gallery/index.html` for an offline searchable gallery.
+Open `gallery/index.html` for an offline searchable gallery, or
+`gallery/upstream/index.html` for the original six-page handraw-style gallery
+(styles / layouts / colors / assets / tutorials / characters). Its image paths
+were rewritten to this library's numbered assets and work offline.
 
 ## Rebuild
 

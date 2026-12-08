@@ -175,6 +175,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   header { padding: 28px 32px 18px; border-bottom: 1px solid var(--line); background: var(--panel); }
   h1 { margin: 0 0 6px; font-size: 22px; letter-spacing: .02em; }
   .sub { color: var(--muted); }
+  .sub a { color: var(--accent); text-decoration: none; }
   .toolbar { padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
   input { flex: 1 1 320px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px;
     background: var(--panel); color: var(--ink); font: inherit; outline: none; }
@@ -197,6 +198,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <header>
   <h1>我的视觉参考库</h1>
   <div class="sub">__COUNT__ 条 · 编号 V-001～V-__LAST__ · 小林审美 × awesome 场景融合分类 · 生成物，请勿手改</div>
+  <div class="sub"><a href="upstream/index.html">打开上游原版画廊（6 页：风格 / 版式 / 色彩 / 资产 / 教程 / 角色）</a></div>
 </header>
 <div class="toolbar">
   <input id="q" type="search" placeholder="搜编号 / 名称 / 提示词 / 上游原编号，例如 V-373、胶片、hero">

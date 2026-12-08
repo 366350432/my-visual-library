@@ -10,6 +10,7 @@
 
 - `assets/styles/` 372 张、`assets/layouts/` 150 张、`assets/brand/` 36 张、`assets/templates/` 20 张、`assets/grids/` 66 张、`assets/extra/` 17 张、自有 PNG 4 张。
 - `prompts/` 70 个文件，覆盖四个上游来源的提示词原文。
+- `gallery/` 含本库检索页与上游 6 页画廊；上游页面中 587 处 `../../assets/...` 引用逐条校验存在，缩略图内嵌 base64，离线可打开。
 - `_vendor/` 已 gitignore，`assets/*/raw/` 已 gitignore，未进入跟踪文件。
 
 ## 依赖与边界
