@@ -97,6 +97,8 @@ AI 会按 `SKILL.md` 输出中英双语提示词，并给出上游原编号供�
 
 ## 来源与署名
 
+仓库自身的许可证是 `LICENSE`（MIT）；`LICENSE.md` 只记录上游条目的署名与协议，两者不冲突。
+
 - `yang0/handraw-style`（MIT + 署名要求）— 风格、版式、色彩
 - `EvoLinkAI/awesome-gpt-image-2-API-and-Prompts`（CC0）— 电商与广告案例
 - `buluslan/gpt-image2-ecommerce`（MIT）— 平台合规与主图场景
