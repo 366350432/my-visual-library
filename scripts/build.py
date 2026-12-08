@@ -28,7 +28,7 @@ ASSETS = ROOT / "assets"
 FIELDS = [
     "id", "fused_category", "category_name", "source_type", "origin_id",
     "name", "prompt_cn", "prompt_en", "style_family", "layout_family",
-    "scenario_family", "original_id", "source",
+    "scenario_family", "original_id", "source", "reference_image",
 ]
 
 CATEGORIES = OrderedDict([
@@ -83,6 +83,9 @@ def validate(rows: list[dict]) -> list[str]:
             errors.append(f"{entry_id}: 缺少上游原编号")
         if not row["source"]:
             errors.append(f"{entry_id}: 缺少来源")
+        declared_image = row.get("reference_image", "").strip()
+        if declared_image and not (ROOT / declared_image).is_file():
+            errors.append(f"{entry_id}: 参考图不存在 {declared_image}")
 
     expected = [f"V-{number:03d}" for number in range(1, len(rows) + 1)]
     if sorted(ids) != expected:
@@ -96,7 +99,10 @@ def validate(rows: list[dict]) -> list[str]:
     return errors
 
 
-def reference_for(entry_id: str) -> str:
+def reference_for(entry_id: str, row: dict | None = None) -> str:
+    declared = (row or {}).get("reference_image", "").strip()
+    if declared and (ROOT / declared).is_file():
+        return declared
     for suffix in (".png", ".webp", ".jpg", ".jpeg"):
         path = ASSETS / f"{entry_id}{suffix}"
         if path.is_file():
@@ -135,7 +141,7 @@ def build_gallery(rows: list[dict]) -> str:
                 row["scenario_family"] or "—",
                 row["original_id"].replace("|", "\\|"),
                 row["source_type"],
-                f"[有]({reference_for(row['id'])})" if reference_for(row["id"]) else "—",
+                f"[有]({reference_for(row['id'], row)})" if reference_for(row["id"], row) else "—",
             ]
             lines.append("| " + " | ".join(cells) + " |")
         lines.append("")
@@ -147,7 +153,7 @@ def build_index(rows: list[dict]) -> str:
     payload = []
     for row in rows:
         item = dict(row)
-        item["reference_image"] = reference_for(row["id"])
+        item["reference_image"] = reference_for(row["id"], row)
         payload.append(item)
     return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
 
@@ -263,7 +269,7 @@ def build_browser(rows: list[dict]) -> str:
             "scenario_family": row["scenario_family"],
             "original_id": row["original_id"],
             "source": row["source"],
-            "reference_image": reference_for(row["id"]),
+            "reference_image": reference_for(row["id"], row),
         }
         for row in rows
     ], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

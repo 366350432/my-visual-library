@@ -36,6 +36,8 @@ description: 个人视觉参考库与出图工作流。支持模式 A 专业反�
 - 检索层：`GALLERY.md`、`references/entries.json`、`gallery/index.html` ← `scripts/build.py`
 - 调用层：`STYLES.md`、`LAYOUTS.md`、`COLORS.md`、`TEMPLATES.md`、`INDEX.md`、`references/{styles,layouts,colors,templates}.json` ← `scripts/build_catalog.py`
 
+`prompts/` 存四个上游来源的提示词原文，`assets/` 存按新编号命名的参考图；两者都是只读素材，新增走第 7 节归档流程，不要手改已有文件。
+
 改完数据必须跑：
 
 ```bash
@@ -160,8 +162,19 @@ Same structure, model-facing.
 
 ## 6. 参考图与垫图
 
-- 当前仅 4 条有参考图：`V-373` / `FG-901` 松弛钢笔速写、`V-374` / `FG-902` 彩色蜡笔、`V-375` / `FG-903` 克莱因蓝海报、`V-376` / `FG-904` 胶片人像，文件在 `assets/V-37x.png`。
-- 其余条目明确无参考图；以对应 JSON 的 `reference_image` 字段为准，不要凭类目猜，更不要假装有。
+参考图已按新编号归位，共 582 条有图：
+
+| 库 | 目录 | 命名 |
+| :--- | :--- | :--- |
+| 风格质感 `FG` | `assets/styles/` | `FG-001.webp`～`FG-372.webp` |
+| 版式结构 `BS` | `assets/layouts/` | `BS-001.webp`～`BS-150.webp` |
+| 品牌资产 `PP` | `assets/brand/` | `PP-001.webp`～`PP-036.webp` |
+| 运营模板 `YM` | `assets/templates/` | `YM-001.jpg`～`YM-020.jpg` |
+| 检索层 `V` | 见 `reference_image` 字段 | 指向上面的实际文件 |
+
+- 4 条自有风格另有独立参考图：`assets/V-373.png`～`V-376.png`（松弛钢笔速写 / 彩色蜡笔 / 克莱因蓝海报 / 胶片人像）。
+- `assets/grids/` 有四宫格与分类拼图，`assets/extra/` 有角色与影调补充图，用于锁画风，不对应具体编号。
+- 6 条明确无图：`BS-151`、`YM-000`、`PP-037`～`PP-040`。以对应 JSON 的 `reference_image` 字段为准，不要凭类目猜，更不要假装有。
 - 垫图优先级：**品牌资产库真实素材（严格保留）> 用户新参考图 > 库内风格参考图**。
 - 风格参考图权重 0.6～0.8；品牌产品图 / LOGO / 标准色属于硬约束，按"不得改变"处理。
 

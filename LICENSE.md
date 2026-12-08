@@ -15,7 +15,7 @@
 
 - 仓库：<https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts>
 - 协议：CC0
-- 提取内容：电商与广告创意案例
+- 提取内容：电商、广告创意、角色、对比、人像、海报、UI 七类案例与提示词
 
 ## buluslan/gpt-image2-ecommerce
 
@@ -29,4 +29,6 @@
 - 协议：MIT
 - 参考内容：分段式提示词写法
 
-上游原始文件放在 `_vendor/`，只读且已 gitignore，不随本仓库分发。进入 `catalog/entries.csv` 的条目是重新编号、重新分类后的版本，`original_id` 与 `source` 字段保留出处。
+上游完整原始副本放在 `_vendor/`，只读且已 gitignore，不随本仓库分发。筛选后的提示词原文放在 `prompts/`，参考图按新编号放在 `assets/`，两者随仓库分发并在此保留署名。
+
+进入 `catalog/*.csv` 的条目是重新编号、重新分类后的版本，`original_id` / `aliases` 与 `source` 字段保留出处。二次开发请保留上述作者与原仓库地址。
