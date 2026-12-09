@@ -18,6 +18,7 @@ then adds a two-mode workflow on top.
 | Call | Brand assets | `PP` | 40 | 36 |
 | Call | Campaign templates | `YM` | 21 | 20 |
 | Retrieval | Fused catalogue A–I | `V` | 588 | 582 |
+| Cases | awesome cases (7 + 14 categories) | `EV` / `FS` / `BL` | 1431 | 1430 |
 
 `catalog/*.csv` is the single source of truth. `GALLERY.md`, `INDEX.md`, the
 `*.md` catalogues and `references/*.json` are generated artifacts.
@@ -40,6 +41,8 @@ Keep the repository root intact: `SKILL.md`, `images/`, `prompts/` and
 - **Mode B+C**: six-item intake → three differentiated plans → pick a number →
   confirm before generation → seven-section review sheet.
 - **Retrieval**: call `V-185` or a category such as `E` and get bilingual prompts.
+- **Cases**: ask for `EV-0001`, or "three awesome poster cases", and get the
+  reference image plus its full prompt from `references/awesome_prompts.json`.
 
 Open `gallery/index.html` for an offline searchable gallery, or
 `gallery/upstream/index.html` for the original six-page handraw-style gallery

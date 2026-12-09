@@ -15,7 +15,7 @@
 
 - 仓库：<https://github.com/EvoLinkAI/awesome-gpt-image-2-API-and-Prompts>
 - 协议：CC0
-- 提取内容：电商、广告创意、角色、对比、人像、海报、UI 七类案例与提示词
+- 提取内容：电商、广告创意、角色、对比、人像、海报、UI 七类案例与提示词，884 张案例效果图（转 512px WebP 后入库）
 
 ## buluslan/gpt-image2-ecommerce
 

@@ -198,7 +198,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <header>
   <h1>我的视觉参考库</h1>
   <div class="sub">__COUNT__ 条 · 编号 V-001～V-__LAST__ · 小林审美 × awesome 场景融合分类 · 生成物，请勿手改</div>
-  <div class="sub"><a href="upstream/index.html">打开上游原版画廊（6 页：风格 / 版式 / 色彩 / 资产 / 教程 / 角色）</a></div>
+  <div class="sub"><a href="awesome.html">Awesome 案例资产（1431 条，按类别归档）</a> · <a href="upstream/index.html">上游原版画廊（6 页：风格 / 版式 / 色彩 / 资产 / 教程 / 角色）</a></div>
 </header>
 <div class="toolbar">
   <input id="q" type="search" placeholder="搜编号 / 名称 / 提示词 / 上游原编号，例如 V-373、胶片、hero">

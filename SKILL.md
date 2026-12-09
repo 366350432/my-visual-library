@@ -1,20 +1,21 @@
 ---
 name: my-visual-library
-description: 个人视觉参考库与出图工作流。支持模式 A 专业反推、模式 B+C 一站式策划、按四库编号调用或按 V-编号/A~I 类目检索，输出中英双语提示词与分区评审表。当用户说反推、拆解、一站式、帮我选方案、做图、更新参考库，或给出 BS/FG/PP/YM/V 编号时使用。
+description: 个人视觉参考库与出图工作流。支持模式 A 专业反推、模式 B+C 一站式策划、按四库编号调用、按 V-编号/A~I 类目检索，以及按类别查 awesome 案例库（EV/FS/BL 编号），输出中英双语提示词与分区评审表。当用户说反推、拆解、一站式、帮我选方案、做图、找案例、更新参考库，或给出 BS/FG/PP/YM/V/EV/FS 编号时使用。
 ---
 
 # 我的视觉参考库（调用规则）
 
 给 AI 读的规则。人类入口见 `README.md`。
 
-## 0. 两层结构：先分清再动手
+## 0. 三层结构：先分清再动手
 
-这个库有两层，**互不改写**：
+这个库有三层，**互不改写**：
 
 | 层 | 内容 | 什么时候用 |
 | :--- | :--- | :--- |
 | **调用层** | 你的四分类：版式结构库 `BS`、风格质感库 `FG`、品牌资产库 `PP`、运营场景模板库 `YM` | 真正出图、垫图、套模板、保证品牌一致性 |
 | **检索层** | 融合目录 `V-001`～`V-588`，类目 A～I | 找灵感、按风格族/场景族交叉筛选 |
+| **案例层** | `EV-xxxx` / `FS-xxxx` / `BL-xxxx`，1431 条 awesome 案例，按来源 + 类别归档 | 按现成案例找参考图与配套提示词 |
 
 对应用户的四分类与文件：
 
@@ -27,7 +28,8 @@ description: 个人视觉参考库与出图工作流。支持模式 A 专业反�
 
 - 用户说"版式结构库/风格质感库/品牌资产库/运营场景模板库"，走调用层。
 - 用户说 `V-185` 或 `E 类国潮`，走检索层。
-- 用户只说"参考库"：先按第 2 节判断模式，再决定要不要同时用两层。
+- 用户说"awesome 案例 / 海报案例 / 人像案例 / EV-0001"，走案例层（第 8 节）。
+- 用户只说"参考库"：先按第 2 节判断模式，再决定要不要同时用几层。
 
 ## 1. 数据源与生成物
 
@@ -35,6 +37,7 @@ description: 个人视觉参考库与出图工作流。支持模式 A 专业反�
 
 - 检索层：`GALLERY.md`、`references/entries.json`、`gallery/index.html` ← `scripts/build.py`
 - 调用层：`STYLES.md`、`LAYOUTS.md`、`COLORS.md`、`TEMPLATES.md`、`INDEX.md`、`references/{styles,layouts,colors,templates}.json` ← `scripts/build_catalog.py`
+- 案例层：`AWESOME_GALLERY.md`、`references/awesome_cases.json`、`gallery/awesome.html` ← `scripts/build_awesome.py`（提示词全文在 `references/awesome_prompts.json`）
 
 `prompts/` 存四个上游来源的提示词原文，`images/` 存按新编号命名的参考图；两者都是只读素材，新增走第 7 节归档流程，不要手改已有文件。
 
@@ -45,6 +48,7 @@ description: 个人视觉参考库与出图工作流。支持模式 A 专业反�
 ```bash
 python scripts/build.py
 python scripts/build_catalog.py
+python scripts/build_awesome.py
 ```
 
 ## 2. 入口：先判断模式
@@ -54,6 +58,7 @@ python scripts/build_catalog.py
 | 反推、拆解、只反推光影/构图/质感、发来一张参考图要提示词 | **模式 A**（专业反推） |
 | 一站式、傻瓜模式、帮我策划、选方案、做图、母婴快消主图 | **模式 B+C**（一站式） |
 | 只给 `V-xxx` 或 A～I 类目 | 先按检索层出提示词；用户要出图再转 B+C |
+| 找案例、按海报/人像/UI 挑案例、给我 `EV-xxxx` | 第 8 节（案例层） |
 | 更新参考库、归档、把这张收进库 | 第 7 节 |
 | 判断不了 | 只问一句："走专业反推（A），还是一站式策划（B+C）？" |
 
@@ -190,3 +195,28 @@ Same structure, model-facing.
 4. 只改 `catalog/*.csv`；参考图放 `images/`，文件名与编号一致。
 5. 跑 `python scripts/build.py` 与 `python scripts/build_catalog.py`，确认校验通过。
 6. 提交 Git 前让用户确认；废弃条目只标 `deprecated`，不删除行。
+
+## 8. Awesome 案例库
+
+独立于四库和 V 编号的第三层。**1431 条**，数据源 `catalog/awesome_cases.csv`，唯一可写。
+
+| 前缀 | 来源 | 条目 | 类别 |
+| :--- | :--- | ---: | :--- |
+| `EV-xxxx` | EvoLinkAI/awesome-gpt-image-2-API-and-Prompts | 884 | 电商主图 35 / 广告创意 54 / 角色与 IP 33 / 对比与信息图 81 / 人像摄影 229 / 海报与传播 328 / UI 与界面 124 |
+| `FS-xxxx` | freestylefly/awesome-gpt-image-2 | 546 | Posters & Typography / Photography & Realism / UI & Interfaces / Illustration & Art / Charts & Infographics / Products & E-commerce 等 14 类 |
+| `BL-xxxx` | buluslan/gpt-image2-ecommerce | 1 | 品牌与横幅 |
+
+**调用方式**
+
+- 按类别：`从 awesome 的「海报与传播」里挑 3 个案例，主题：母婴新品`
+- 按编号：`EV-0001，把它的提示词改成我的产品`
+- 按源仓库：`给我 freestylefly 里 Products & E-commerce 的案例`
+
+每条记录有 `image`（512px WebP，在 `images/awesome/<repo>/<category_slug>/`）和 `prompt_file`；提示词全文在 `references/awesome_prompts.json`，按 `id` 取，不要凭标题编造。
+
+**规则**
+
+- 案例图是**参考与灵感**，不是品牌资产；垫图优先级仍按第 6 节。
+- 1 条上游原图损坏的条目标记为 `status=draft` 且 `image` 为空，调用时明确说"该案例暂无参考图"。
+- 新增案例从 `EV-0885` / `FS-0547` 起，只改 CSV，改完跑 `python scripts/build_awesome.py`。
+- 浏览页：`gallery/awesome.html`（按类别筛选 + 搜索），或 `AWESOME_GALLERY.md`。

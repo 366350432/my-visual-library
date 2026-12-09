@@ -20,6 +20,7 @@
 | 套模板还得从零构思 | **21 套运营模板**：白底合规基线、电商主图、广告创意，换产品换文案就能用。 |
 | 看到好图不知道怎么拆成提示词 | **模式 A 专业反推**：九维拆解，支持只反推光影/构图/质感。 |
 | 一站式出图不知道选什么 | **模式 B+C**：六项采集 → 三套差异化方案 → 你只回序号 → 说"生成"才出图。 |
+| 想抄现成好案例，还得翻三个 GitHub 仓库 | **1431 条 awesome 案例**：EvoLinkAI 七类 + freestylefly 14 类，图与配套提示词按类别码好，报类别就行。 |
 | 改图牵一发动全身 | **七分区评审表**：改动按"分区 + 要求"定位，不破坏已通过的部分。 |
 
 ## 效果预览
@@ -32,9 +33,9 @@
 | :---: | :---: |
 | <img src="images/styles/FG-001.webp" width="220" alt="FG-001"> | <img src="images/templates/YM-018.jpg" width="220" alt="YM-018"> |
 
-以上图片都在仓库 `images/` 目录里，GitHub 上可直接点开。全部 693 张按编号存放，路径规则见 [`MANIFEST.md`](MANIFEST.md)。
+以上图片都在仓库 `images/` 目录里，GitHub 上可直接点开。全库共 **2123 张图**（小林系 693 + awesome 案例 1430），路径规则见 [`MANIFEST.md`](MANIFEST.md)。
 
-## 两层结构
+## 三层结构
 
 | 层 | 分类 | 库码 | 数据源 | 条目 | 参考图 |
 | :--- | :--- | :--- | :--- | ---: | ---: |
@@ -43,6 +44,7 @@
 | 调用层 | 品牌资产库 | `PP` | `catalog/colors.csv` | 40 | 36 |
 | 调用层 | 运营场景模板库 | `YM` | `catalog/templates.csv` | 21 | 20 |
 | 检索层 | 融合目录 A～I | `V` | `catalog/entries.csv` | 588 | 582 |
+| 案例层 | awesome 案例（7 类 + 14 类） | `EV` / `FS` / `BL` | `catalog/awesome_cases.csv` | 1431 | 1430 |
 
 品牌资产库目前只有 36 个标准色 + 4 条 draft 占位（产品多角度、人物形象、品牌字体、卖点图标）。真实产品精修图、LOGO、固定人物形象需要你提供后归档进去——Skill 会明确提示"需用真实素材垫图"，不会假装库里有。
 
@@ -81,22 +83,33 @@ V-185，主题：一只猫在窗台晒太阳
 从 E 类国潮文化与传统里挑一个风格，主题：中秋礼盒
 ```
 
+**案例层 · 抄现成好案例**
+
+```text
+从 awesome 的「海报与传播」里挑 3 个案例，主题：母婴新品
+EV-0001，把它的提示词改成我的产品
+给我 freestylefly 里 Products & E-commerce 的案例
+```
+
+1431 条按来源 + 类别归档，每条都有 512px 参考图和配套提示词全文。详见 [`AWESOME_GALLERY.md`](AWESOME_GALLERY.md)。
+
 ## 本地画廊怎么看
 
 先说明一件事：**GitHub 网页不会执行 `gallery/*.html`**。你点开只会看到 HTML 源码，图片也不会渲染——这不是图没上传，是 GitHub 的 blob 页面本来就不跑网页。
 
-仓库里实际有 **693 张图**，都在 `images/`，在 GitHub 上直接点文件就能看。要看完整画廊，三种方式：
+仓库里实际有 **2123 张图**，都在 `images/`，在 GitHub 上直接点文件就能看。要看完整画廊，三种方式：
 
-1. **克隆到本地，双击** `gallery/index.html` 或 `gallery/upstream/index.html`，不需要起服务。
+1. **克隆到本地，双击** `gallery/index.html`、`gallery/awesome.html` 或 `gallery/upstream/index.html`，不需要起服务。
 2. **开启 GitHub Pages**：仓库 `Settings → Pages → Source: Deploy from a branch → main / (root) → Save`。根目录的 `index.html` 会自动跳到检索页，之后访问 `https://366350432.github.io/my-visual-library/` 即可在线看。
 3. 直接在 GitHub 上浏览 `images/` 目录，按编号找图。
 
-两个画廊的分工：
+三个画廊的分工：
 
 - `gallery/index.html`：本库融合检索页，按 A～I 类目切换、搜编号/名称/提示词/上游原编号。
+- `gallery/awesome.html`：awesome 案例库，1431 条按来源 + 类别筛选，带缩略图。
 - `gallery/upstream/index.html`：上游小林原版画廊，6 页——风格总览、版式、色彩、资产、教程、角色。图片路径已改指本库 `images/`，587 处引用全部校验存在；缩略图内嵌 base64，离线可刷。
 
-四库图鉴入口在 [`INDEX.md`](INDEX.md)。
+四库图鉴入口在 [`INDEX.md`](INDEX.md)，案例图鉴在 [`AWESOME_GALLERY.md`](AWESOME_GALLERY.md)。
 
 ## 仓库结构
 
@@ -108,20 +121,25 @@ my-visual-library/
 ├─ MANIFEST.md                   # 覆盖率账本
 ├─ DEPENDENCIES.md               # 包内资源与外部依赖边界
 ├─ RELEASE_AUDIT.md / version.json
-├─ GALLERY.md / INDEX.md
+├─ GALLERY.md / INDEX.md / AWESOME_GALLERY.md
 ├─ STYLES.md / LAYOUTS.md / COLORS.md / TEMPLATES.md
 ├─ catalog/
 │  ├─ entries.csv                # 检索层唯一数据源
+│  ├─ awesome_cases.csv          # 案例层唯一数据源
 │  ├─ styles.csv / layouts.csv / colors.csv / templates.csv
 │  └─ schema.md
 ├─ references/
 │  ├─ TAXONOMY.md
-│  └─ entries.json + {styles,layouts,colors,templates}.json
+│  ├─ awesome_prompts.json       # 1430 条案例提示词全文
+│  └─ entries.json + {styles,layouts,colors,templates,awesome_cases}.json
 ├─ scripts/
-│  ├─ build.py / build_catalog.py
-├─ images/                       # 582 张按新编号命名的参考图
-│  ├─ styles/ layouts/ brand/ templates/
-│  └─ grids/ extra/
+│  ├─ build.py / build_catalog.py / build_awesome.py
+├─ gallery/
+│  ├─ index.html / awesome.html / upstream/
+├─ images/                       # 2123 张图
+│  ├─ styles/ layouts/ brand/ templates/ grids/ extra/
+│  └─ awesome/                   # 1430 张案例图，按来源 + 类别分目录
+│     ├─ evolink/{7 类}/  freestylefly/{14 类}/  buluslan/
 ├─ prompts/                      # 上游提示词原文，随仓库走
 │  ├─ handraw-style/ awesome/ buluslan/ freestylefly/
 ├─ _vendor/                      # 上游完整只读副本，gitignore
@@ -130,10 +148,10 @@ my-visual-library/
 
 ## 怎么改
 
-1. 判断归档到哪层：四库走 `catalog/{styles,layouts,colors,templates}.csv`，检索层走 `catalog/entries.csv`；
-2. 新编号取该类最大值 +1：`BS-152`、`FG-377`、`PP-041`、`YM-021`、`V-589`；已发布编号不复用；
-3. 参考图放进 `images/` 对应子目录，文件名用编号，如 `images/styles/FG-377.webp`；
-4. 两个脚本都跑一遍：`python scripts/build.py` 和 `python scripts/build_catalog.py`，加 `--check` 可只校验；
+1. 判断归档到哪层：四库走 `catalog/{styles,layouts,colors,templates}.csv`，检索层走 `catalog/entries.csv`，案例层走 `catalog/awesome_cases.csv`；
+2. 新编号取该类最大值 +1：`BS-152`、`FG-377`、`PP-041`、`YM-021`、`V-589`、`EV-0885`、`FS-0547`；已发布编号不复用；
+3. 参考图放进 `images/` 对应子目录，文件名用编号，如 `images/styles/FG-377.webp` 或 `images/awesome/evolink/poster/EV-0885.webp`；案例图统一转 512px WebP；
+4. 三个脚本都跑一遍：`python scripts/build.py`、`python scripts/build_catalog.py`、`python scripts/build_awesome.py`，加 `--check` 可只校验；
 5. 确认无误后提交 Git。
 
 校验会检查编号格式与重复、类目 A～I 一致性、必填字段、状态值、色值、画幅比例、参考图是否存在、中英提示词不双空。
@@ -141,8 +159,8 @@ my-visual-library/
 ## 来源与署名
 
 - `yang0/handraw-style`（MIT + 署名要求）— 风格、版式、色彩、参考图与图鉴文档
-- `EvoLinkAI/awesome-gpt-image-2-API-and-Prompts`（CC0）— 七类提示词与案例图
-- `buluslan/gpt-image2-ecommerce`（MIT）— 平台合规与主图场景
-- `freestylefly/awesome-gpt-image-2`（MIT）— 分段写法参考
+- `EvoLinkAI/awesome-gpt-image-2-API-and-Prompts`（CC0）— 七类提示词 + 884 张案例图
+- `buluslan/gpt-image2-ecommerce`（MIT）— 平台合规、主图场景与项目横幅
+- `freestylefly/awesome-gpt-image-2`（MIT）— 546 个案例的提示词与图片、14 类场景
 
 仓库自身许可证是 `LICENSE`（MIT）；`LICENSE.md` 记录上游署名，两者不冲突。详见 [`LICENSE.md`](LICENSE.md)、[`DEPENDENCIES.md`](DEPENDENCIES.md)、[`MANIFEST.md`](MANIFEST.md)。

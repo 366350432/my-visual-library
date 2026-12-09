@@ -2,14 +2,17 @@
 
 ## 随仓库提供的内容
 
-安装入口 `SKILL.md`、调用层与检索层 CSV、中英提示词原文、图鉴 Markdown、机器索引、离线检索页，以及按编号命名的参考图，全部随仓库提供。仅阅读提示词、图鉴，或直接双击 `gallery/index.html` 与 `gallery/upstream/index.html` 两个本地画廊时，不需要任何运行时或账号。上游画廊的图片路径已改到本库 `images/`，缩略图脚本内嵌 base64，不依赖网络。
+安装入口 `SKILL.md`、调用层/检索层/案例层 CSV、中英提示词原文、图鉴 Markdown、机器索引、离线检索页，以及按编号命名的参考图，全部随仓库提供。仅阅读提示词、图鉴，或直接双击 `gallery/index.html`、`gallery/awesome.html`、`gallery/upstream/index.html` 三个本地画廊时，不需要任何运行时或账号。上游画廊的图片路径已改到本库 `images/`，缩略图脚本内嵌 base64，不依赖网络。
 
-重新生成图鉴与索引需要 Python 3.10+，两个脚本只用标准库，不安装第三方包：
+重新生成图鉴与索引需要 Python 3.10+，三个脚本只用标准库，不安装第三方包：
 
 ```bash
 python scripts/build.py
 python scripts/build_catalog.py
+python scripts/build_awesome.py
 ```
+
+只有**新增案例图**时才需要本地 Pillow 把原图转成 512px WebP；日常使用与重建索引不依赖它。
 
 ## 不属于本包能力的东西
 
