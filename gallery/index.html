@@ -25,9 +25,15 @@
   .chip.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
   main { padding: 0 32px 40px; }
   #count { color: var(--muted); margin: 4px 0 14px; }
-  .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
-  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
-  .card h3 { margin: 0 0 4px; font-size: 15px; }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .thumb-wrap { display: block; background: #efefec; aspect-ratio: 1 / 1; overflow: hidden; }
+  .thumb { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .thumb-wrap:hover .thumb { opacity: .88; }
+  .nothumb { display: flex; height: 100%; align-items: center; justify-content: center;
+    color: var(--muted); font-size: 12px; }
+  .body { padding: 12px 14px 14px; }
+  .card h3 { margin: 0 0 4px; font-size: 14px; }
   .meta { color: var(--muted); font-size: 12px; margin-bottom: 8px; }
   .prompt { color: #44443f; font-size: 13px; max-height: 5.2em; overflow: hidden; }
   .ref { color: var(--accent); text-decoration: none; font-size: 12px; }
@@ -81,10 +87,16 @@ function render() {
   count.textContent = "显示 " + list.length + " / " + ENTRIES.length + " 条";
   grid.innerHTML = list.map(e => {
     const tags = [e.style_family, e.layout_family, e.scenario_family].filter(Boolean).map(t => "<code>" + esc(t) + "</code>").join(" ");
-    const ref = e.reference_image ? '<a class="ref" href="../' + esc(e.reference_image) + '" target="_blank">参考图 ↗</a>' : "";
-    return '<article class="card"><h3><code>' + esc(e.id) + '</code> ' + esc(e.name) + '</h3>' +
+    const p = e.reference_image;
+    const thumb = p
+      ? '<a class="thumb-wrap" href="../' + esc(p) + '" target="_blank" title="点击查看原图">' +
+        '<img class="thumb" src="../' + esc(p) + '" loading="lazy" alt="' + esc(e.id) + ' 参考图"></a>'
+      : '<div class="thumb-wrap"><div class="nothumb">暂无参考图</div></div>';
+    const ref = p ? '<a class="ref" href="../' + esc(p) + '" target="_blank">原图 ↗</a>' : "";
+    return '<article class="card">' + thumb + '<div class="body">' +
+      '<h3><code>' + esc(e.id) + '</code> ' + esc(e.name) + '</h3>' +
       '<div class="meta">' + esc(e.fused_category + " · " + e.category_name) + " · 原编号 " + esc(e.original_id) + " · " + tags + " " + ref + '</div>' +
-      '<div class="prompt">' + esc(e.prompt_cn || e.prompt_en || "") + '</div></article>';
+      '<div class="prompt">' + esc(e.prompt_cn || e.prompt_en || "") + '</div></div></article>';
   }).join("");
 }
 
