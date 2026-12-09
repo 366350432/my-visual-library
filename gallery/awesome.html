@@ -159,10 +159,10 @@ function render(reset){
     return [e.id, e.title, e.category, e.case_no, e.source_repo, e.prompt]
       .join(" ").toLowerCase().includes(term);
   });
-  count.textContent = "匹配 " + current.length + " / " + ENTRIES.length + " 条 · 已显示 " + Math.min(shown, current.length) + " 条";
   const batch = current.slice(shown, shown + PAGE);
   grid.insertAdjacentHTML("beforeend", batch.map(cardHtml).join(""));
   shown += batch.length;
+  count.textContent = "匹配 " + current.length + " / " + ENTRIES.length + " 条 · 已显示 " + shown + " 条";
   more.hidden = shown >= current.length;
   more.textContent = "加载更多（剩余 " + (current.length - shown) + " 条）";
 }
@@ -207,8 +207,15 @@ function copyPrompt(btn){
   if (!e || !has(e)) return;
   const ok = () => { btn.textContent = "已复制 ✓"; btn.classList.add("ok");
     setTimeout(() => { btn.textContent = "复制提示词"; btn.classList.remove("ok"); }, 1600); };
-  const fail = () => { btn.textContent = "请手动选中复制";
-    setTimeout(() => { btn.textContent = "复制提示词"; }, 1800); };
+  const fail = () => {
+    const box = document.getElementById("d-prompt");
+    try {
+      const sel = window.getSelection(), range = document.createRange();
+      range.selectNodeContents(box); sel.removeAllRanges(); sel.addRange(range);
+    } catch (err) {}
+    btn.textContent = "已选中，按 Ctrl+C";
+    setTimeout(() => { btn.textContent = "复制提示词"; }, 2600);
+  };
   if (navigator.clipboard && window.isSecureContext) {
     navigator.clipboard.writeText(e.prompt).then(ok).catch(() => fallbackCopy(e.prompt, ok, fail));
   } else fallbackCopy(e.prompt, ok, fail);

@@ -369,8 +369,15 @@ function copyText(btn) {
   const label = btn.dataset.label;
   const ok = () => { btn.textContent = "已复制 ✓"; btn.classList.add("ok");
     setTimeout(() => { btn.textContent = label; btn.classList.remove("ok"); }, 1600); };
-  const fail = () => { btn.textContent = "请手动选中复制";
-    setTimeout(() => { btn.textContent = label; }, 1800); };
+  const fail = () => {
+    const box = document.getElementById(kind === "en" ? "d-en" : "d-cn");
+    try {
+      const sel = window.getSelection(), range = document.createRange();
+      range.selectNodeContents(box); sel.removeAllRanges(); sel.addRange(range);
+    } catch (err) {}
+    btn.textContent = "已选中，按 Ctrl+C";
+    setTimeout(() => { btn.textContent = label; }, 2600);
+  };
   if (navigator.clipboard && window.isSecureContext) {
     navigator.clipboard.writeText(text).then(ok).catch(() => fallbackCopy(text, ok, fail));
   } else fallbackCopy(text, ok, fail);
