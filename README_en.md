@@ -42,7 +42,7 @@ Keep the repository root intact: `SKILL.md`, `images/`, `prompts/` and
   confirm before generation → seven-section review sheet.
 - **Retrieval**: call `V-185` or a category such as `E` and get bilingual prompts.
 - **Cases**: ask for `EV-0001`, or "three awesome poster cases", and get the
-  reference image plus its full prompt from `references/awesome_prompts.json`.
+  reference image plus its full prompt from `references/awesome_prompts.json`; open a card in `gallery/awesome.html` to read and copy it.
 
 Open `gallery/index.html` for an offline searchable gallery, or
 `gallery/upstream/index.html` for the original six-page handraw-style gallery
@@ -52,8 +52,10 @@ were rewritten to this library's numbered assets and work offline.
 ## Rebuild
 
 ```bash
+python scripts/build_prompts.py
 python scripts/build.py
 python scripts/build_catalog.py
+python scripts/build_awesome.py
 ```
 
 ## Sources

@@ -4,7 +4,8 @@
 
 - `python scripts/build.py --check`：检索层 588 条通过，编号 V-001～V-588 连续且唯一，类目 A～I 与名称一致，582 条参考图路径存在。
 - `python scripts/build_catalog.py --check`：调用层 588 条通过，0 警告；FG/BS/PP/YM 编号格式正确，无重复，参考图路径全部存在。
-- `python scripts/build_awesome.py --check`：案例层 1431 条通过，EV/FS/BL 编号格式正确无重复，1430 条 active 参考图全部存在；1 条上游原图损坏的条目明确标为 `draft` 且无图。
+- `python scripts/build_prompts.py --check`：提示词索引 1431 条通过，1425 条含全文，6 条上游本身为空，无误吞其他案例段落。
+- `python scripts/build_awesome.py --check`：案例层 1431 条通过，EV/FS/BL 编号格式正确无重复，1430 条 active 参考图全部存在；1 条上游原图损坏的条目明确标为 `draft` 且无图；1425 条提示词全文已内嵌进卡片检索页。
 - 六个无图条目已明确标注：BS-151、YM-000、PP-037～040。
 
 ## 资产核对

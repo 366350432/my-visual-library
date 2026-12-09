@@ -37,7 +37,8 @@ description: 个人视觉参考库与出图工作流。支持模式 A 专业反�
 
 - 检索层：`GALLERY.md`、`references/entries.json`、`gallery/index.html` ← `scripts/build.py`
 - 调用层：`STYLES.md`、`LAYOUTS.md`、`COLORS.md`、`TEMPLATES.md`、`INDEX.md`、`references/{styles,layouts,colors,templates}.json` ← `scripts/build_catalog.py`
-- 案例层：`AWESOME_GALLERY.md`、`references/awesome_cases.json`、`gallery/awesome.html` ← `scripts/build_awesome.py`（提示词全文在 `references/awesome_prompts.json`）
+- 案例层：`AWESOME_GALLERY.md`、`references/awesome_cases.json`、`gallery/awesome.html` ← `scripts/build_awesome.py`；`references/awesome_prompts.json` ← `scripts/build_prompts.py`（从 `prompts/` 上游原文重建）
+- 两个画廊的卡片均可点开查看提示词全文并一键复制；`gallery/index.html` 提供中文 / 英文 / 中英双语三个复制按钮。
 
 `prompts/` 存四个上游来源的提示词原文，`images/` 存按新编号命名的参考图；两者都是只读素材，新增走第 7 节归档流程，不要手改已有文件。
 
@@ -46,6 +47,7 @@ description: 个人视觉参考库与出图工作流。支持模式 A 专业反�
 改完数据必须跑：
 
 ```bash
+python scripts/build_prompts.py
 python scripts/build.py
 python scripts/build_catalog.py
 python scripts/build_awesome.py
@@ -212,7 +214,7 @@ Same structure, model-facing.
 - 按编号：`EV-0001，把它的提示词改成我的产品`
 - 按源仓库：`给我 freestylefly 里 Products & E-commerce 的案例`
 
-每条记录有 `image`（512px WebP，在 `images/awesome/<repo>/<category_slug>/`）和 `prompt_file`；提示词全文在 `references/awesome_prompts.json`，按 `id` 取，不要凭标题编造。
+每条记录有 `image`（512px WebP，在 `images/awesome/<repo>/<category_slug>/`）和 `prompt_file`；1431 条中 1425 条有提示词全文，存于 `references/awesome_prompts.json`，按 `id` 取，不要凭标题编造。用户要复制时，引导其打开 `gallery/awesome.html` 点开卡片使用「复制提示词」按钮；6 条上游无提示词的案例不得编造。
 
 **规则**
 

@@ -7,6 +7,7 @@
 重新生成图鉴与索引需要 Python 3.10+，三个脚本只用标准库，不安装第三方包：
 
 ```bash
+python scripts/build_prompts.py
 python scripts/build.py
 python scripts/build_catalog.py
 python scripts/build_awesome.py

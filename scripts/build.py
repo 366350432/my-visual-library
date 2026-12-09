@@ -186,18 +186,55 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   main { padding: 0 32px 40px; }
   #count { color: var(--muted); margin: 4px 0 14px; }
   .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
-  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    overflow: hidden; cursor: pointer; outline: none; }
+  .card:hover, .card:focus { border-color: var(--accent); }
   .thumb-wrap { display: block; background: #efefec; aspect-ratio: 1 / 1; overflow: hidden; }
   .thumb { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .thumb-wrap:hover .thumb { opacity: .88; }
+  .card:hover .thumb { opacity: .9; }
   .nothumb { display: flex; height: 100%; align-items: center; justify-content: center;
     color: var(--muted); font-size: 12px; }
   .body { padding: 12px 14px 14px; }
   .card h3 { margin: 0 0 4px; font-size: 14px; }
   .meta { color: var(--muted); font-size: 12px; margin-bottom: 8px; }
-  .prompt { color: #44443f; font-size: 13px; max-height: 5.2em; overflow: hidden; }
+  .prompt { color: #44443f; font-size: 13px; line-height: 1.5;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .foot { margin-top: 9px; display: flex; justify-content: space-between; align-items: center; }
+  .open { color: var(--accent); font-size: 12px; }
+  .tagline { color: var(--muted); font-size: 11.5px; }
   .ref { color: var(--accent); text-decoration: none; font-size: 12px; }
   code { background: var(--accent-soft); color: var(--accent); padding: 1px 6px; border-radius: 4px; }
+  .overlay { position: fixed; inset: 0; background: rgba(20,20,18,.55); z-index: 50;
+    display: flex; align-items: center; justify-content: center; padding: 24px; }
+  .overlay[hidden] { display: none; }
+  .sheet { background: var(--panel); border-radius: 12px; width: min(940px,100%); max-height: 88vh;
+    overflow: auto; box-shadow: 0 18px 60px rgba(0,0,0,.22); }
+  .sheet-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+    padding: 18px 22px 14px; border-bottom: 1px solid var(--line); }
+  .sheet-top h2 { margin: 0 0 4px; font-size: 17px; }
+  .close { border: 0; background: transparent; font-size: 26px; line-height: 1;
+    cursor: pointer; color: var(--muted); padding: 0 4px; }
+  .sheet-grid { display: grid; grid-template-columns: 260px 1fr; }
+  .sheet-img { padding: 22px; border-right: 1px solid var(--line); }
+  .sheet-img img { width: 100%; border-radius: 8px; display: block; }
+  .sheet-img img[hidden] { display: none; }
+  .sheet-img .hint { margin-top: 8px; font-size: 11.5px; color: var(--muted); text-align: center; }
+  .sheet-body { padding: 18px 22px 26px; min-width: 0; }
+  .phead { display: flex; justify-content: space-between; align-items: center; margin: 16px 0 8px; gap: 10px; }
+  .phead span { font-weight: 500; }
+  .copy { padding: 6px 13px; border: 1px solid var(--accent); background: var(--accent-soft);
+    color: var(--accent); border-radius: 7px; cursor: pointer; font: inherit; font-size: 12px; }
+  .copy.ok { background: var(--accent); color: #fff; }
+  .copy[hidden] { display: none; }
+  .pbox { margin: 0; padding: 13px 15px; background: #fafaf8; border: 1px solid var(--line);
+    border-radius: 8px; font: 12.5px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;
+    white-space: pre-wrap; word-break: break-word; max-height: 26vh; overflow: auto; user-select: text; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+  .src { margin-top: 14px; font-size: 12px; color: var(--muted); }
+  @media (max-width:720px) {
+    .sheet-grid { grid-template-columns: 1fr; }
+    .sheet-img { border-right: 0; border-bottom: 1px solid var(--line); }
+  }
 </style>
 </head>
 <body>
@@ -205,6 +242,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   <h1>我的视觉参考库</h1>
   <div class="sub">__COUNT__ 条 · 编号 V-001～V-__LAST__ · 小林审美 × awesome 场景融合分类 · 生成物，请勿手改</div>
   <div class="sub"><a href="awesome.html">Awesome 案例资产（1431 条，按类别归档）</a> · <a href="upstream/index.html">上游原版画廊（6 页：风格 / 版式 / 色彩 / 资产 / 教程 / 角色）</a></div>
+  <div class="sub">点击任意卡片查看中英提示词全文并一键复制</div>
 </header>
 <div class="toolbar">
   <input id="q" type="search" placeholder="搜编号 / 名称 / 提示词 / 上游原编号，例如 V-373、胶片、hero">
@@ -214,6 +252,32 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   <div id="count"></div>
   <div class="grid" id="grid"></div>
 </main>
+<div class="overlay" id="ov" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="d-title">
+    <div class="sheet-top">
+      <div><h2 id="d-title"></h2><div class="meta" id="d-meta"></div></div>
+      <button class="close" id="d-close" aria-label="关闭">&times;</button>
+    </div>
+    <div class="sheet-grid">
+      <div class="sheet-img">
+        <a id="d-img-link" href="#" target="_blank" rel="noopener"><img id="d-img" alt=""></a>
+        <div class="hint">点击图片查看原图</div>
+      </div>
+      <div class="sheet-body">
+        <div class="phead"><span>中文提示词</span>
+          <button class="copy" id="copy-cn" data-kind="cn" data-label="复制中文">复制中文</button></div>
+        <pre class="pbox" id="d-cn"></pre>
+        <div class="phead"><span>English prompt</span>
+          <button class="copy" id="copy-en" data-kind="en" data-label="复制英文">复制英文</button></div>
+        <pre class="pbox" id="d-en"></pre>
+        <div class="actions">
+          <button class="copy" id="copy-both" data-kind="both" data-label="复制中英双语">复制中英双语</button>
+        </div>
+        <div class="src" id="d-src"></div>
+      </div>
+    </div>
+  </div>
+</div>
 <script>
 const ENTRIES = __DATA__;
 const CATS = __CATS__;
@@ -249,17 +313,84 @@ function render() {
     const tags = [e.style_family, e.layout_family, e.scenario_family].filter(Boolean).map(t => "<code>" + esc(t) + "</code>").join(" ");
     const p = e.reference_image;
     const thumb = p
-      ? '<a class="thumb-wrap" href="../' + esc(p) + '" target="_blank" title="点击查看原图">' +
-        '<img class="thumb" src="../' + esc(p) + '" loading="lazy" alt="' + esc(e.id) + ' 参考图"></a>'
+      ? '<div class="thumb-wrap"><img class="thumb" src="../' + esc(p) + '" loading="lazy" alt="' + esc(e.id) + ' 参考图"></div>'
       : '<div class="thumb-wrap"><div class="nothumb">暂无参考图</div></div>';
     const ref = p ? '<a class="ref" href="../' + esc(p) + '" target="_blank">原图 ↗</a>' : "";
-    return '<article class="card">' + thumb + '<div class="body">' +
+    return '<article class="card" data-id="' + esc(e.id) + '" tabindex="0">' + thumb + '<div class="body">' +
       '<h3><code>' + esc(e.id) + '</code> ' + esc(e.name) + '</h3>' +
       '<div class="meta">' + esc(e.fused_category + " · " + e.category_name) + " · 原编号 " + esc(e.original_id) + " · " + tags + " " + ref + '</div>' +
-      '<div class="prompt">' + esc(e.prompt_cn || e.prompt_en || "") + '</div></div></article>';
+      '<div class="prompt">' + esc(e.prompt_cn || e.prompt_en || "") + '</div>' +
+      '<div class="foot"><span class="tagline">中英双提示词</span><span class="open">点开复制 →</span></div>' +
+      '</div></article>';
   }).join("");
 }
 
+const ov = document.getElementById("ov");
+
+function openDetail(id) {
+  const e = ENTRIES.find(x => x.id === id);
+  if (!e) return;
+  document.getElementById("d-title").textContent = e.id + " · " + e.name;
+  document.getElementById("d-meta").textContent =
+    e.fused_category + " · " + e.category_name + " · 原编号 " + e.original_id +
+    " · " + [e.style_family, e.layout_family, e.scenario_family].filter(Boolean).join(" / ");
+  const img = document.getElementById("d-img"), link = document.getElementById("d-img-link");
+  if (e.reference_image) {
+    img.src = "../" + e.reference_image; img.hidden = false; link.href = "../" + e.reference_image;
+  } else { img.hidden = true; link.removeAttribute("href"); }
+  document.getElementById("d-cn").textContent = e.prompt_cn || "（无中文提示词）";
+  document.getElementById("d-en").textContent = e.prompt_en || "（无英文提示词）";
+  document.getElementById("d-src").textContent = "来源：" + (e.source || "—");
+  ["copy-cn", "copy-en", "copy-both"].forEach(k => {
+    const b = document.getElementById(k);
+    b.dataset.id = e.id; b.textContent = b.dataset.label; b.classList.remove("ok");
+  });
+  ov.hidden = false; document.body.style.overflow = "hidden";
+  document.getElementById("d-close").focus();
+}
+function closeDetail() { ov.hidden = true; document.body.style.overflow = ""; }
+function fallbackCopy(text, ok, fail) {
+  const ta = document.createElement("textarea");
+  ta.value = text; ta.setAttribute("readonly", "");
+  ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, ta.value.length);
+  let done = false;
+  try { done = document.execCommand("copy"); } catch (err) { done = false; }
+  document.body.removeChild(ta);
+  done ? ok() : fail();
+}
+function copyText(btn) {
+  const e = ENTRIES.find(x => x.id === btn.dataset.id);
+  if (!e) return;
+  const kind = btn.dataset.kind;
+  const text = kind === "cn" ? e.prompt_cn
+    : kind === "en" ? e.prompt_en
+    : ["【中文】", e.prompt_cn, "", "【English】", e.prompt_en].join(String.fromCharCode(10));
+  const label = btn.dataset.label;
+  const ok = () => { btn.textContent = "已复制 ✓"; btn.classList.add("ok");
+    setTimeout(() => { btn.textContent = label; btn.classList.remove("ok"); }, 1600); };
+  const fail = () => { btn.textContent = "请手动选中复制";
+    setTimeout(() => { btn.textContent = label; }, 1800); };
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(ok).catch(() => fallbackCopy(text, ok, fail));
+  } else fallbackCopy(text, ok, fail);
+}
+grid.addEventListener("click", ev => {
+  if (ev.target.closest("a")) return;
+  const c = ev.target.closest(".card"); if (c) openDetail(c.dataset.id);
+});
+grid.addEventListener("keydown", ev => {
+  if (ev.key === "Enter" || ev.key === " ") {
+    const c = ev.target.closest(".card");
+    if (c) { ev.preventDefault(); openDetail(c.dataset.id); }
+  }
+});
+ov.addEventListener("click", ev => { if (ev.target === ov) closeDetail(); });
+document.getElementById("d-close").addEventListener("click", closeDetail);
+document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !ov.hidden) closeDetail(); });
+["copy-cn", "copy-en", "copy-both"].forEach(k => {
+  document.getElementById(k).addEventListener("click", function(){ copyText(this); });
+});
 q.addEventListener("input", render);
 renderChips();
 render();

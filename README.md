@@ -91,7 +91,7 @@ EV-0001，把它的提示词改成我的产品
 给我 freestylefly 里 Products & E-commerce 的案例
 ```
 
-1431 条按来源 + 类别归档，每条都有 512px 参考图和配套提示词全文。详见 [`AWESOME_GALLERY.md`](AWESOME_GALLERY.md)。
+1431 条按来源 + 类别归档，其中 **1425 条含提示词全文**（6 条上游本身未提供）。打开 `gallery/awesome.html` 点开任意卡片即可查看全文并**一键复制**，卡片上也直接显示提示词摘要。详见 [`AWESOME_GALLERY.md`](AWESOME_GALLERY.md)。
 
 ## 本地画廊怎么看
 
@@ -130,10 +130,10 @@ my-visual-library/
 │  └─ schema.md
 ├─ references/
 │  ├─ TAXONOMY.md
-│  ├─ awesome_prompts.json       # 1430 条案例提示词全文
+│  ├─ awesome_prompts.json       # 1431 条案例提示词全文（1425 条有内容）
 │  └─ entries.json + {styles,layouts,colors,templates,awesome_cases}.json
 ├─ scripts/
-│  ├─ build.py / build_catalog.py / build_awesome.py
+│  ├─ build.py / build_catalog.py / build_awesome.py / build_prompts.py
 ├─ gallery/
 │  ├─ index.html / awesome.html / upstream/
 ├─ images/                       # 2123 张图
@@ -151,7 +151,7 @@ my-visual-library/
 1. 判断归档到哪层：四库走 `catalog/{styles,layouts,colors,templates}.csv`，检索层走 `catalog/entries.csv`，案例层走 `catalog/awesome_cases.csv`；
 2. 新编号取该类最大值 +1：`BS-152`、`FG-377`、`PP-041`、`YM-021`、`V-589`、`EV-0885`、`FS-0547`；已发布编号不复用；
 3. 参考图放进 `images/` 对应子目录，文件名用编号，如 `images/styles/FG-377.webp` 或 `images/awesome/evolink/poster/EV-0885.webp`；案例图统一转 512px WebP；
-4. 三个脚本都跑一遍：`python scripts/build.py`、`python scripts/build_catalog.py`、`python scripts/build_awesome.py`，加 `--check` 可只校验；
+4. 四个脚本都跑一遍：`python scripts/build_prompts.py`、`python scripts/build.py`、`python scripts/build_catalog.py`、`python scripts/build_awesome.py`，加 `--check` 可只校验；
 5. 确认无误后提交 Git。
 
 校验会检查编号格式与重复、类目 A～I 一致性、必填字段、状态值、色值、画幅比例、参考图是否存在、中英提示词不双空。
